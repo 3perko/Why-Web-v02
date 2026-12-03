@@ -177,6 +177,9 @@ body[data-level="3"] .about-choose { font-weight: 600; font-size: 12px; letter-s
 .level-card[data-level="3"] .level-card-art { background-color: #000; background-image: url(cards/level-3.webp); }
 
 /* ---------------------------------------------------------------- categories */
+/* the categories open the page (no hero): room for the bar above them, the levels follow below */
+main > .browse:not(:last-child) { padding-top: calc(var(--bar-full) + clamp(26px, 4vw, 56px)); padding-bottom: clamp(24px, 3vw, 44px); }
+main > .browse + .about { padding-top: clamp(32px, 4vw, 60px); padding-bottom: clamp(56px, 7vw, 100px); }
 .browse-head { margin-bottom: clamp(28px, 4vw, 48px); text-align: center; }
 .cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: clamp(16px, 1.800vw, 24px); }
 .cat-card { --cat: var(--accent); display: flex; flex-direction: column; padding: 22px 22px 12px; border-radius: var(--radius); color: var(--ink);

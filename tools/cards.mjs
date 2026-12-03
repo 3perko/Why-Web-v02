@@ -19,7 +19,7 @@ const page = await browser.newPage({ width: W, height: H, scale: 1 });
 mkdirSync(OUT, { recursive: true });
 let failed = false;
 for (const level of [1, 2, 3]) {
-  await page.goto(`http://localhost:${server.address().port}/index.html?level=${level}&lang=en&shot=1`);
+  await page.goto(`http://localhost:${server.address().port}/index.html?level=${level}&lang=en&shot=1&hero=1`);
   const ready = await page.waitFor('document.documentElement.dataset.ready === "1"', 45000);
   await page.eval(`document.head.append(Object.assign(document.createElement('style'), { textContent: ${JSON.stringify(HIDE)} }))`);
   await browser.sleep(900);

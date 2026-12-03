@@ -1,6 +1,7 @@
-// The catalogue page: the front door of the portal. A top bar (brand, search, level switch, language), the featured
-// topic running in 3D, the three levels explained, all 25 categories with their topics, and the search results.
-// Address: index.html?lang=<code>&level=1|2|3   (+ shot=1 for screenshots, fx=low for the weak-device path)
+// The catalogue page: the front door of the portal. A top bar (brand, search, level switch, language), all 25 categories
+// with their topics, the three levels explained, and the search results. No topic is open when the page loads.
+// Address: index.html?lang=<code>&level=1|2|3   (+ shot=1 for screenshots, fx=low for the weak-device path,
+// hero=1 puts the featured topic running in 3D on top: tools/cards.mjs takes the level pictures from it)
 import { content, initContent, loadContent, setLanguage, ui, format, num, missing, pick, timeOfDay, dayOfYearName } from './content.js';
 import { prefs, savePrefs } from './prefs.js';
 import { el, icon, brandMark } from './dom.js';
@@ -10,6 +11,7 @@ import { categories } from '../catalogue.js';
 const params = new URLSearchParams(location.search);
 const SHOT = params.get('shot') === '1';
 const LOW = params.get('fx') === 'low';
+const HERO = params.get('hero') === '1';
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // the same boundary as in core/ui.css: below it the picture sits above the text and the search moves under the bar
 const NARROW = matchMedia('(max-width: 720px), (orientation: portrait)');
@@ -335,7 +337,7 @@ function buildPage() {
     el('div.foot-brand', { html: brandMark(40) }, el('span.brand-name', { text: ui('brand') }), el('span.foot-tagline', { text: ui('tagline') })),
     el('div.foot-text', el('p', { text: ui('catalogue.footer.about') }), el('p', { text: ui('catalogue.footer.imagery') })));
   dom.veil = el('div.veil.on', { 'aria-hidden': 'true' }, el('div.veil-mark', { html: brandMark(84) }), el('div.veil-text', { text: ui('loading') }));
-  document.body.append(el('a.skip', { href: '#main', text: ui('nav.skip') }), dom.bar, el('main', { id: 'main', tabindex: '-1' }, dom.hero, about, dom.browse), foot, dom.veil);
+  document.body.append(el('a.skip', { href: '#main', text: ui('nav.skip') }), dom.bar, el('main', { id: 'main', tabindex: '-1' }, ...(HERO ? [dom.hero, about, dom.browse] : [el('h1.sr-only', { text: ui('tagline') }), dom.browse, about])), foot, dom.veil);
   if (SHOT) document.body.dataset.shot = '1';
 
   addEventListener('keydown', (e) => {
@@ -360,7 +362,7 @@ function placeSearch() {
 
 /** The bar floats over the hero's picture and gets a backdrop of its own as soon as other content passes under it. */
 function measure() {
-  if (!dom.stage || !dom.stage.isConnected) return;
+  if (!dom.stage || !dom.stage.isConnected) { page.clearUntil = 2; return onScroll(); }   /* no hero: the categories open the page */
   const top = dom.stage.getBoundingClientRect().top + scrollY, bar = dom.bar.offsetHeight;
   page.clearUntil = top < bar - 1 ? top + dom.stage.offsetHeight - bar - 16 : 2;
   onScroll();
