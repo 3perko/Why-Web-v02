@@ -27,6 +27,8 @@ export const page = {
 let dom = {}, building = 0, autoTimer = 0;
 // on a wide screen the Simulation controls of levels 2 and 3 sit in their own card beside the model, not below the step text
 const WIDE = matchMedia('(min-width: 1340px) and (min-height: 560px) and (orientation: landscape)');
+// narrow and portrait screens stack the scene above the text; a phone on its side keeps the text beside it (as core/ui.css does)
+const STACKED = matchMedia('(max-width: 860px) and (min-height: 501px), (orientation: portrait)');
 
 /** Puts the Simulation controls where the screen has room for them and tells the stage how much of the screen is free. */
 function placeSim() {
@@ -50,7 +52,7 @@ function hostFor(level) {
     mediaUrl: (file) => new URL(`../topics/${topicId}/media/${file}`, import.meta.url).href,
     control: (spec) => makeControl(spec, (k, p) => T('strings', k, p)),
     readout: (spec) => {
-      const value = el('output.readout-value'), row = el('div.readout', el('span.readout-label', { text: T('strings', spec.label) }), value);
+      const value = el('output.readout-value', { 'aria-live': 'off' }), row = el('div.readout', el('span.readout-label', { text: T('strings', spec.label) }), value);
       dom.sim.append(row); dom.sim.hidden = false;
       return { el: row, set: (text) => { value.textContent = text; } };
     },
@@ -63,7 +65,7 @@ function makeControl(spec, t) {
   const id = 'ctl-' + spec.id, label = spec.label ? t(spec.label) : '';
   let api;
   if (spec.kind === 'range') {
-    const out = el('output.ctl-value', { for: id });
+    const out = el('output.ctl-value', { for: id, 'aria-live': 'off' });   // the slider itself speaks its value; a running one must not flood a screen reader
     const input = el('input', { type: 'range', id, min: spec.min, max: spec.max, step: spec.step ?? 1, value: spec.value });
     const paint = () => {
       const v = +input.value; out.textContent = spec.show ? spec.show(v) : num(v);
@@ -77,7 +79,7 @@ function makeControl(spec, t) {
   } else if (spec.kind === 'choice') {
     const buttons = spec.options.map((o) => el('button.chip', { type: 'button', 'aria-pressed': String(o.value === spec.value), text: o.text ?? t(o.label),
       onclick: () => { api.set(o.value); spec.onInput && spec.onInput(o.value, true); } }));
-    dom.sim.append(el('div.ctl.ctl-choice', { role: 'group', 'aria-label': label }, label && el('span.ctl-label', { text: label }), el('div.chips', buttons)));
+    dom.sim.append(el('div.ctl.ctl-choice', { role: label ? 'group' : null, 'aria-label': label || null }, label && el('span.ctl-label', { text: label }), el('div.chips', buttons)));
     api = { value: spec.value, set(v) { api.value = v; buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(spec.options[i].value === v))); } };
   } else {                                                   // 'button' and 'toggle'
     const toggle = spec.kind === 'toggle';
@@ -92,27 +94,31 @@ function makeControl(spec, t) {
 
 /* ------------------------------------------------------------------ narration */
 /** Speaks items [{ text, el }]: a matching Recording first, else the Browser voice. The current item is highlighted. */
-page.say = async (slot, fullText, items, { onEnd } = {}) => {
+page.say = async (slot, fullText, items, { onEnd, asked = false } = {}) => {
   const n = page.narrator; n.stop();
   const token = page._sayToken = (page._sayToken || 0) + 1;
-  const mark = (i) => items.forEach((it, k) => it.el && it.el.classList.toggle('speaking', k === i));
+  // several items may share one element (the sentences of a paragraph), so the highlight goes by element
+  const mark = (i) => { const cur = items[i] ? items[i].el : null; for (const it of items) if (it.el) it.el.classList.toggle('speaking', it.el === cur); };
   await n.ready;
   const recording = slot ? await n.recording(topicId, slot, fullText) : null;
   if (token !== page._sayToken) return;
   const rate = ((content.meta.narration || {}).rate || {})[page.level] ?? 1;
   n.speak(items, { recording, settings: prefs.narration, rate: rate * (prefs.narration.rate || 1), onItem: mark, onEnd,
-    onNoVoice: () => toast(ui('narration.noVoice', { language: content.meta.name })) });
+    // said every time the reader asks for the voice, but only once when the page starts to read by itself
+    onNoVoice: () => { if (asked || !page._noVoiceTold) toast(ui('narration.noVoice', { language: content.meta.name })); page._noVoiceTold = true; } });
 };
 page.hush = () => { page._sayToken = (page._sayToken || 0) + 1; clearTimeout(autoTimer); page.narrator.stop(); document.querySelectorAll('.speaking').forEach((e) => e.classList.remove('speaking')); };
 
-function listenToStep() {
+function listenToStep(byReader) {
   const n = page.narrator;
   if (n.state === 'speaking') return n.pause();
   if (n.state === 'paused') return n.resume();
   const step = page.steps[page.index], t = page.levelTexts().steps[step.id];
   const items = [{ text: t.title, el: dom.title }, ...(t.say ? sentences(t.say).map((s) => ({ text: s, el: dom.text })) : dom.sentences)];
-  page.say(`l${page.level}-${step.id}`, spokenStepText(t), items, { onEnd: () => {
-    if (prefs.narration.cont && page.index < page.steps.length - 1) autoTimer = setTimeout(() => go(page.index + 1), 900);
+  page.say(`l${page.level}-${step.id}`, spokenStepText(t), items, { asked: !!byReader, onEnd: () => {
+    if (!prefs.narration.cont || page.index >= page.steps.length - 1) return;
+    // going on by itself only makes sense with the voice: the next step is read too, whatever "read each step aloud" says
+    autoTimer = setTimeout(() => { go(page.index + 1); if (!prefs.narration.auto) autoTimer = setTimeout(listenToStep, 500); }, 900);
   } });
 }
 
@@ -121,19 +127,39 @@ function setUrl() {
   const q = new URLSearchParams();
   q.set('t', topicId); q.set('level', page.level);
   q.set('step', page.index >= page.steps.length ? 'quiz' : page.steps[page.index].id);
+  if (page.index >= page.steps.length && page.question > 0) q.set('q', page.question + 1);
   q.set('lang', content.lang);
   for (const k of ['shot', 'fx']) if (params.get(k)) q.set(k, params.get(k));
   history.replaceState(null, '', '?' + q);
 }
+/** The quiz tells the page which question is shown (the summary counts as none), so that the address can say it. */
+page.atQuestion = (i) => { page.question = i; setUrl(); };
+
+/**
+ * After a change of view: when the control that had the focus is gone (removed, hidden or disabled), the focus moves
+ * to the heading of the new view instead of falling back to the top of the page. Returns true when it moved.
+ */
+page.keepFocus = (was, heading) => {
+  const now = document.activeElement;
+  if (!was || was === document.body || (now !== was && now !== document.body)) return false;
+  if (was.isConnected && !was.disabled && was.getClientRects().length) return false;
+  heading.focus({ preventScroll: true });
+  return true;
+};
+let liveTimer = 0;
+/** Says a text to screen readers through the page's one live region (emptied first, so that a repeated text is said again). */
+page.announce = (text) => { dom.live.textContent = ''; clearTimeout(liveTimer); liveTimer = setTimeout(() => { dom.live.textContent = text; }, 60); };
 
 function renderNav() {
   const n = page.steps.length, quiz = page.index >= n;
+  const focused = [...dom.dots.children].indexOf(document.activeElement);    // the dots are rebuilt: the focus stays on its dot
   dom.dots.textContent = '';
   page.steps.forEach((s, i) => {
     const title = page.levelTexts().steps[s.id].title;
     dom.dots.append(el('button.dot', { type: 'button', 'aria-label': ui('step.goto', { i: i + 1, title }), title, 'aria-current': i === page.index ? 'step' : null, onclick: () => go(i) }));
   });
   dom.dots.append(el('button.dot.dot-quiz', { type: 'button', 'aria-label': ui('quiz.title'), title: ui('quiz.title'), 'aria-current': quiz ? 'step' : null, text: '?', onclick: () => go(n) }));
+  if (focused >= 0 && dom.dots.children[focused]) dom.dots.children[focused].focus({ preventScroll: true });
   dom.prev.disabled = page.index === 0;
   dom.next.hidden = quiz;
   dom.nextLabel.textContent = page.index === n - 1 ? ui('quiz.title') : ui('step.next');
@@ -141,14 +167,15 @@ function renderNav() {
 
 /** Shows step i (i = number of steps means the quiz). Entering a step sets the complete state of the scene. */
 export function go(i, { instant = false, question = 0 } = {}) {
-  const L = page.L, n = page.steps.length;
-  page.index = Math.max(0, Math.min(n, i));
+  const L = page.L, n = page.steps.length, focused = document.activeElement;
+  page.index = Math.max(0, Math.min(n, i)); page.question = 0;
   page.hush();
   L.beginStep(instant);
   dom.sim.textContent = ''; dom.sim.hidden = true;
   document.body.dataset.mode = page.index >= n ? 'quiz' : 'step';
+  dom.panel.setAttribute('aria-labelledby', page.index >= n ? 'quiz-title' : 'step-title');
   renderNav(); setUrl();
-  if (page.index >= n) { dom.step.hidden = true; dom.actions.hidden = true; dom.quiz.hidden = false; placeSim(); showQuiz(page, dom.quiz, question); dom.scroll.scrollTop = 0; moreBelow(); return; }
+  if (page.index >= n) { dom.step.hidden = true; dom.actions.hidden = true; dom.quiz.hidden = false; placeSim(); showQuiz(page, dom.quiz, question, focused); dom.scroll.scrollTop = 0; moreBelow(); return; }
   dom.step.hidden = false; dom.actions.hidden = false; dom.quiz.hidden = true; dom.quiz.textContent = '';
 
   const step = page.steps[page.index], t = page.levelTexts().steps[step.id];
@@ -165,7 +192,8 @@ export function go(i, { instant = false, question = 0 } = {}) {
   mountFigures(dom.deepBody, page);
   dom.scroll.scrollTop = 0; moreBelow();
   page.stage.canvas.setAttribute('aria-label', t.alt || t.title);
-  dom.live.textContent = `${ui('step.count', { i: page.index + 1, n })}. ${t.title}. ${t.text}`;
+  page.announce(`${ui('step.count', { i: page.index + 1, n })}. ${t.title}. ${t.text}`);
+  page.keepFocus(focused, dom.title);
   if (!instant) { dom.step.classList.remove('enter'); void dom.step.offsetWidth; dom.step.classList.add('enter'); }
   if (prefs.narration.auto && !SHOT && !instant) autoTimer = setTimeout(listenToStep, 500);
 }
@@ -288,7 +316,9 @@ function buildPage() {
   dom.veil = el('div.veil.on', { 'aria-hidden': 'true' }, el('div.veil-mark', { html: brandMark(84) }), el('div.veil-text', { text: ui('loading') }));
   dom.live = el('div.sr-only', { 'aria-live': 'polite', 'aria-atomic': 'true' });
   dom.toast = el('div.toast', { role: 'status' });
-  document.body.append(el('a.skip', { href: '#panel', text: ui('nav.skip') }), dom.stage, bar, dom.panel, dom.dock, dom.nav, dom.settings, dom.toast, dom.live, dom.veil);
+  // the order here is the order of the Tab key and of a screen reader: settings right after their button, the scene
+  // (its Labels and the tap targets of the level 1 quiz) after the text that explains it; every layer has its own z-index
+  document.body.append(el('a.skip', { href: '#panel', text: ui('nav.skip') }), bar, dom.settings, dom.panel, dom.stage, dom.dock, dom.nav, dom.toast, dom.live, dom.veil);
   if (SHOT) document.body.dataset.shot = '1';
 
   attachTerms(dom.deepBody, page);
@@ -312,7 +342,7 @@ function wireStage() {
   // the picture is centred in the part of the screen that the panel leaves free
   stage.onFree = () => {
     const W = innerWidth, H = innerHeight, top = dom.bar.getBoundingClientRect().bottom, p = dom.panel.getBoundingClientRect();
-    if (matchMedia('(max-width: 860px), (orientation: portrait)').matches) return { x: 0, y: top, w: W, h: Math.max(140, p.top - top - 6) };
+    if (STACKED.matches) return { x: 0, y: top, w: W, h: Math.max(140, p.top - top - 6) };
     const right = dom.dock.hidden ? W : dom.dock.getBoundingClientRect().left;
     return { x: p.right, y: top, w: Math.max(200, right - p.right), h: Math.max(200, dom.nav.getBoundingClientRect().top - top) };
   };

@@ -42,11 +42,12 @@ const PATHS = {
 export const icon = (name, size = 20) =>
   `<svg class="icon" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${PATHS[name] || ''}</svg>`;
 
+let marks = 0;
 /** The portal's mark: a sun-coloured disc with a question mark, half in shadow like a planet. */
-export const brandMark = (size = 34) => `<svg class="brand-mark" width="${size}" height="${size}" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-  <defs><clipPath id="bm-c"><circle cx="20" cy="20" r="17"/></clipPath></defs>
+export const brandMark = (size = 34, id = `bm-c${++marks}`) => `<svg class="brand-mark" width="${size}" height="${size}" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <defs><clipPath id="${id}"><circle cx="20" cy="20" r="17"/></clipPath></defs>
   <circle cx="20" cy="20" r="17" fill="#ffb627"/>
-  <path d="M20 3a17 17 0 010 34a26 26 0 000-34z" fill="#e8870f" clip-path="url(#bm-c)" opacity=".55"/>
+  <path d="M20 3a17 17 0 010 34a26 26 0 000-34z" fill="#e8870f" clip-path="url(#${id})" opacity=".55"/>
   <path d="M14.800 15.600c.300-3 2.500-4.900 5.500-4.900 3.100 0 5.300 1.900 5.300 4.600 0 2.100-1.100 3.300-2.700 4.400-1.300.900-1.800 1.600-1.800 3.100" fill="none" stroke="#fff" stroke-width="3.400" stroke-linecap="round"/>
   <circle cx="21" cy="28.700" r="2.200" fill="#fff"/>
 </svg>`;

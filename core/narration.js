@@ -52,9 +52,11 @@ export class Narrator {
   }
   /** Voices of the current language, best first. A text is never read by a voice of another language. */
   voices() {
-    const want = content.meta.voices || [content.lang];
-    return (this._all || []).filter((v) => v.lang && want.some((w) => v.lang.toLowerCase().replace('_', '-').startsWith(w.toLowerCase())))
-      .sort((a, b) => score(b) - score(a));
+    const want = (content.meta.voices || [content.lang]).map((w) => w.toLowerCase());
+    // the first prefix in the language file is the preferred accent: it wins between voices of about the same quality
+    const rank = (v) => want.findIndex((w) => v.lang.toLowerCase().replace('_', '-').startsWith(w));
+    const worth = (v) => score(v) + (rank(v) === 0 ? 2 : 0);
+    return (this._all || []).filter((v) => v.lang && rank(v) >= 0).sort((a, b) => worth(b) - worth(a));
   }
   pick(settings = {}) {
     const pool = this.voices(), want = (settings.voices || {})[content.lang];

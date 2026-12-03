@@ -258,6 +258,7 @@ export class Stage {
     this.canvas.setAttribute('role', 'img');
     this.labelsEl = document.createElement('div'); this.labelsEl.className = 'labels';
     this.svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    this.svg.setAttribute('aria-hidden', 'true');                  // the leader lines are decoration
     this.labelsEl.append(this.svg);
     this.hotspotsEl = document.createElement('div'); this.hotspotsEl.className = 'hotspots';
     this.cutEl = document.createElement('div'); this.cutEl.className = 'cut';
@@ -386,6 +387,13 @@ export class Stage {
     for (let pass = 0; pass < 3; pass++) for (let i = 0; i < act.length; i++) for (let j = i + 1; j < act.length; j++) {
       const a = act[i], b = act[j];
       if (a.bx < b.bx + b.w + 8 && b.bx < a.bx + a.w + 8 && b.by < a.by + a.h + 6) b.by = a.by + a.h + 6;
+    }
+    // the passes above only push down: a caption that left the free area (under the panel) comes back up and lifts those above it
+    const floor = f.y + f.h - 6;
+    for (let i = act.length - 1; i >= 0; i--) {
+      const b = act[i];
+      if (b.by + b.h > floor) b.by = floor - b.h;
+      for (let j = i - 1; j >= 0; j--) { const a = act[j]; if (a.bx < b.bx + b.w + 8 && b.bx < a.bx + a.w + 8 && a.by <= b.by && a.by + a.h + 6 > b.by) a.by = b.by - a.h - 6; }
     }
     for (const l of act) {
       l.el.style.transform = `translate(${l.bx.toFixed(1)}px,${l.by.toFixed(1)}px)`;
