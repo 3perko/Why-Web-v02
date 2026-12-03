@@ -112,7 +112,7 @@ void main() { float k = smoothstep(-0.1, 0.14, -dot(normalize(vN), normalize(uSu
  * (set it, or set .speed in radians per second). .setSun(worldDirection) places the night shade.
  * .dayAt(lon) tells how much daylight (−1…1) a longitude on the house latitude has right now.
  */
-export function earth(L, { tilt = .42, mood = 'half', meridian = -80 } = {}) {
+export function earth(L, { tilt = .42, mood = 'smile', meridian = -80 } = {}) {
   const g = group(); g.name = 'earth';
   const axis = g.axis = group(g); axis.rotation.x = tilt;
   const surface = g.surface = group(axis);

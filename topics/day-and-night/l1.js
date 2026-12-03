@@ -64,7 +64,7 @@ export default function build(L) {
   // angle of the Earth at which my house is in the middle of the day side
   const NOON = 0;
   const turnTo = (angle, dur = 1.6) => { world.speed = 0; L.tween(world, { angle: world.angle + Math.atan2(Math.sin(angle - world.angle), Math.cos(angle - world.angle)) }, { dur }); };
-  const spaceState = ({ earthOn = true, moonOn = false, friendOn = false, badgesOn = false, beamOn = true, sunMood = 'smile', earthMood = 'half' }) => {
+  const spaceState = ({ earthOn = true, moonOn = false, friendOn = false, badgesOn = false, beamOn = true, sunMood = 'smile', earthMood = 'smile' }) => {
     L.env('space', { dur: 1 }); L.sunFrom(toSun.x, toSun.y + .12, toSun.z + .25, 0);
     L.shadowCenter.copy(EARTH_POS); L.shadowSize = 5;
     world.visible = earthOn; moonB.visible = moonOn; friend.visible = friendOn; mine.visible = earthOn;
@@ -104,7 +104,7 @@ export default function build(L) {
       enter() { at('space', () => {
         spaceState({ badgesOn: true });
         world.speed = .55;
-        L.control({ id: 'turn', kind: 'button', label: 'turn', icon: 'retry', onInput: () => { world.speed = 3.4; L.instant = false; L.tween(world, { speed: .55 }, { dur: 2.4, ease: 'out' }); world.setMood('happy'); L.after(2.2, () => world.setMood('half')); } });
+        L.control({ id: 'turn', kind: 'button', label: 'turn', icon: 'retry', onInput: () => { world.speed = 3.4; L.instant = false; L.tween(world, { speed: .55 }, { dur: 2.4, ease: 'out' }); world.setMood('happy'); L.after(2.2, () => world.setMood('smile')); } });
         const hint = document.createElement('p'); hint.className = 'sim-note'; hint.textContent = L.t('turnHint'); L.widget(hint);
       }); } },
     { id: 'friends', cam: { pos: [.2, 4.4, 16.6], look: [-.5, .5, 0], narrow: { pos: [-.3, 4.6, 20.5], look: [-.55, .4, 0] } },
