@@ -664,18 +664,11 @@ function checkLanguageSettings(lang, reg, enMeta) {
   if (!isFile(file)) { R.error(`content/${lang.code}/lang.json is missing (name, locale, voices, fonts, subsets, narration rate, pronunciation list; written by hand)`); return null; }
   const own = json(file);
   if (!own) return null;
-  const meta = en ? own : merge(enMeta || {}, own);
-  for (const field of ['name', 'locale', 'voices']) if (own[field] == null || own[field] === '' || (Array.isArray(own[field]) && !own[field].length)) R.error(`lang.json has no "${field}"${en ? '' : ' (it would be taken from English)'}`);
+  const meta = own;                                            // every language's settings stand alone: nothing is taken from English
+  for (const field of ['name', 'locale', 'voices', 'fonts', 'subsets']) if (own[field] == null || own[field] === '' || (Array.isArray(own[field]) && !own[field].length)) R.error(`lang.json has no "${field}"`);
   if (isText(own.name) && own.name !== lang.name) R.warn(`lang.json calls the language "${own.name}", content/languages.json calls it "${lang.name}"`);
   if (isText(own.locale)) { try { new Intl.NumberFormat(own.locale); } catch { R.error(`lang.json: "${own.locale}" is not a locale`); } }
-  if (!en && enMeta) {
-    // core/content.js merges lang.json over the English one key by key, and arrays index by index
-    if (Array.isArray(own.voices) && Array.isArray(enMeta.voices) && own.voices.length && own.voices.length < enMeta.voices.length) {
-      R.error(`lang.json: "voices" has ${count(own.voices.length, 'entry', 'entries')}, the English list has ${enMeta.voices.length}; lists are merged index by index, so the page would also accept the voice${enMeta.voices.length - own.voices.length > 1 ? 's' : ''} ${enMeta.voices.slice(own.voices.length).map(quote).join(', ')}. Give at least ${enMeta.voices.length} entries (for example ["${lang.code}-${lang.code.toUpperCase()}", "${lang.code}"])`);
-    }
-    if (!Array.isArray(own.pronunciation)) R.warn('lang.json has no "pronunciation" list: the Browser voice would use the English one (units and symbols spoken in English words)');
-    else if (Array.isArray(enMeta.pronunciation) && own.pronunciation.length < enMeta.pronunciation.length) R.warn(`lang.json: "pronunciation" has ${own.pronunciation.length} entries, the English list has ${enMeta.pronunciation.length}; lists are merged index by index, so the English entries ${own.pronunciation.length + 1}–${enMeta.pronunciation.length} stay active`);
-  }
+  if (!Array.isArray(own.pronunciation)) R.warn('lang.json has no "pronunciation" list: the Browser voice reads units and symbols as it pleases');
   for (const [pattern] of Array.isArray(own.pronunciation) ? own.pronunciation.filter(Array.isArray) : []) { try { new RegExp(pattern, 'gu'); } catch (e) { R.error(`lang.json: pronunciation pattern ${JSON.stringify(pattern)} is not a regular expression (${e.message})`); } }
   if (!reg) return meta;
   const subsets = Array.isArray(meta.subsets) && meta.subsets.length ? meta.subsets : ['latin'];

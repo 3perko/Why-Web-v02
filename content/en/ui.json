@@ -51,6 +51,9 @@
     "labels": "Labels in the scene",
     "private": "Your settings and quiz results stay in this browser. Nothing is sent anywhere."
   },
+  "sim": {
+    "title": "Try it yourself"
+  },
   "hint": {
     "rotate": "Drag the scene to look around."
   },

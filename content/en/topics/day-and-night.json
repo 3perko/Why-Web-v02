@@ -302,7 +302,7 @@
         "north": "{deg}° N",
         "south": "{deg}° S",
         "equatorName": "Equator",
-        "hoursMinutes": "{h} h {m} min",
+        "hoursMinutes": "{h} h {m} min",
         "daylight": "Daylight",
         "noonAltitude": "Sun at noon",
         "sunriseSunset": "Sunrise · sunset",

@@ -25,6 +25,22 @@ export const page = {
 };
 
 let dom = {}, building = 0, autoTimer = 0;
+// on a wide screen the Simulation controls of levels 2 and 3 sit in their own card beside the model, not below the step text
+const WIDE = matchMedia('(min-width: 1340px) and (min-height: 560px) and (orientation: landscape)');
+
+/** Puts the Simulation controls where the screen has room for them and tells the stage how much of the screen is free. */
+function placeSim() {
+  const dock = WIDE.matches && page.level > 1;
+  if (dock && dom.sim.parentNode !== dom.dock) dom.dock.append(dom.sim);
+  else if (!dock && dom.sim.parentNode !== dom.step) dom.text.after(dom.sim);
+  dom.dock.hidden = !dock || dom.sim.hidden;
+  document.body.classList.toggle('sim-docked', !dom.dock.hidden);
+  if (page.stage) page.stage.setFree(page.stage.onFree());
+  moreBelow();
+}
+
+/** A soft fade at the lower edge of the panel while there is more to scroll to. */
+function moreBelow() { const s = dom.scroll; dom.panel.classList.toggle('more-below', s.scrollHeight - s.scrollTop - s.clientHeight > 6); }
 
 /* ------------------------------------------------------------------ what a scene may ask of the page */
 function hostFor(level) {
@@ -132,13 +148,14 @@ export function go(i, { instant = false, question = 0 } = {}) {
   dom.sim.textContent = ''; dom.sim.hidden = true;
   document.body.dataset.mode = page.index >= n ? 'quiz' : 'step';
   renderNav(); setUrl();
-  if (page.index >= n) { dom.step.hidden = true; dom.actions.hidden = true; dom.quiz.hidden = false; showQuiz(page, dom.quiz, question); dom.scroll.scrollTop = 0; return; }
+  if (page.index >= n) { dom.step.hidden = true; dom.actions.hidden = true; dom.quiz.hidden = false; placeSim(); showQuiz(page, dom.quiz, question); dom.scroll.scrollTop = 0; moreBelow(); return; }
   dom.step.hidden = false; dom.actions.hidden = false; dom.quiz.hidden = true; dom.quiz.textContent = '';
 
   const step = page.steps[page.index], t = page.levelTexts().steps[step.id];
   if (!t) { missing(`${topicId}:levels.${page.level}.steps.${step.id}`); return; }
   L.goCam(step.cam);
   step.enter();
+  placeSim();
 
   dom.count.textContent = ui('step.count', { i: page.index + 1, n });
   dom.title.textContent = t.title;
@@ -146,7 +163,7 @@ export function go(i, { instant = false, question = 0 } = {}) {
   dom.sentences = sentences(t.text).map((s) => { const span = el('span.sentence', { text: s }); dom.text.append(span); return { text: s, el: span }; });
   dom.deepBody.innerHTML = renderMarkup(t.deep || '', { cite: (id) => citations(page).get(id) ?? null });
   mountFigures(dom.deepBody, page);
-  dom.scroll.scrollTop = 0;
+  dom.scroll.scrollTop = 0; moreBelow();
   page.stage.canvas.setAttribute('aria-label', t.alt || t.title);
   dom.live.textContent = `${ui('step.count', { i: page.index + 1, n })}. ${t.title}. ${t.text}`;
   if (!instant) { dom.step.classList.remove('enter'); void dom.step.offsetWidth; dom.step.classList.add('enter'); }
@@ -158,6 +175,7 @@ function setDeep(on) {
   document.body.classList.toggle('deep-open', on);
   dom.deep.hidden = !on;
   dom.deepBtn.setAttribute('aria-expanded', String(on));
+  requestAnimationFrame(moreBelow);
 }
 
 /* ------------------------------------------------------------------ levels */
@@ -171,7 +189,8 @@ async function showLevel(n, stepId, question) {
   for (const b of dom.levelButtons) b.setAttribute('aria-pressed', String(+b.dataset.level === n));
   const deepName = ui(n === 1 ? 'deep.parentGuide' : 'deep.title');
   dom.deepLabel.textContent = deepName; dom.deepHead.textContent = deepName;
-  dom.articleLabel.textContent = ui(n === 1 ? 'deep.openGuide' : 'deep.openArticle');
+  const articleName = ui(n === 1 ? 'deep.openGuide' : 'deep.openArticle');
+  dom.article.setAttribute('aria-label', articleName); dom.article.title = articleName; dom.deepMoreLabel.textContent = articleName;
   await new Promise((r) => setTimeout(r, SHOT ? 0 : 60));                       // let the veil paint before the build blocks the thread
   let L = page.stage.levels[n];
   if (!L) {
@@ -246,16 +265,18 @@ function buildPage() {
 
   dom.count = el('div.kicker'); dom.title = el('h2.step-title', { id: 'step-title', tabindex: '-1' }); dom.text = el('p.step-text'); dom.sim = el('div.sim', { hidden: true });
   dom.deepHead = el('h3.deep-head'); dom.deepBody = el('div.prose');
-  dom.deep = el('section.deep', { id: 'deep', hidden: true }, dom.deepHead, dom.deepBody);
+  dom.deepMoreLabel = el('span');
+  dom.deepMore = el('button.action.deep-more', { type: 'button', onclick: () => openReader(page), html: icon('book', 20) }, dom.deepMoreLabel, el('span', { html: icon('arrow', 18) }));
+  dom.deep = el('section.deep', { id: 'deep', hidden: true }, dom.deepHead, dom.deepBody, dom.deepMore);
   dom.step = el('div.step', dom.count, dom.title, dom.text, dom.sim, dom.deep);
+  dom.dock = el('aside.sim-dock', { hidden: true, 'aria-label': ui('sim.title') }, el('div.kicker.sim-dock-title', { html: icon('hand', 18) }, el('span', { text: ui('sim.title') })));
   dom.quiz = el('div.quiz', { hidden: true });
-  dom.scroll = el('div.panel-scroll', dom.step, dom.quiz);
+  dom.scroll = el('div.panel-scroll', { onscroll: moreBelow }, dom.step, dom.quiz);
   dom.listenLabel = el('span', { text: ui('narration.listen') });
   dom.listen = el('button.action.listen', { type: 'button', onclick: listenToStep, html: icon('speaker', 22) }, dom.listenLabel);
   dom.deepLabel = el('span');
   dom.deepBtn = el('button.action.deep-toggle', { type: 'button', 'aria-expanded': 'false', 'aria-controls': 'deep', onclick: () => setDeep(!prefs.deep), html: icon('more', 20) }, dom.deepLabel);
-  dom.articleLabel = el('span');
-  dom.article = el('button.action.article', { type: 'button', onclick: () => openReader(page), html: icon('book', 20) }, dom.articleLabel);
+  dom.article = el('button.action.article', { type: 'button', onclick: () => openReader(page), html: icon('book', 20) });
   dom.actions = el('div.panel-actions', dom.listen, dom.deepBtn, dom.article);
   dom.panel = el('main.panel', { id: 'panel', 'aria-labelledby': 'step-title' }, dom.scroll, dom.actions);
 
@@ -267,7 +288,7 @@ function buildPage() {
   dom.veil = el('div.veil.on', { 'aria-hidden': 'true' }, el('div.veil-mark', { html: brandMark(84) }), el('div.veil-text', { text: ui('loading') }));
   dom.live = el('div.sr-only', { 'aria-live': 'polite', 'aria-atomic': 'true' });
   dom.toast = el('div.toast', { role: 'status' });
-  document.body.append(el('a.skip', { href: '#panel', text: ui('nav.skip') }), dom.stage, bar, dom.panel, dom.nav, dom.settings, dom.toast, dom.live, dom.veil);
+  document.body.append(el('a.skip', { href: '#panel', text: ui('nav.skip') }), dom.stage, bar, dom.panel, dom.dock, dom.nav, dom.settings, dom.toast, dom.live, dom.veil);
   if (SHOT) document.body.dataset.shot = '1';
 
   attachTerms(dom.deepBody, page);
@@ -292,9 +313,11 @@ function wireStage() {
   stage.onFree = () => {
     const W = innerWidth, H = innerHeight, top = dom.bar.getBoundingClientRect().bottom, p = dom.panel.getBoundingClientRect();
     if (matchMedia('(max-width: 860px), (orientation: portrait)').matches) return { x: 0, y: top, w: W, h: Math.max(140, p.top - top - 6) };
-    return { x: p.right, y: top, w: Math.max(200, W - p.right), h: Math.max(200, dom.nav.getBoundingClientRect().top - top) };
+    const right = dom.dock.hidden ? W : dom.dock.getBoundingClientRect().left;
+    return { x: p.right, y: top, w: Math.max(200, right - p.right), h: Math.max(200, dom.nav.getBoundingClientRect().top - top) };
   };
-  new ResizeObserver(() => stage.setFree(stage.onFree())).observe(dom.panel);
+  new ResizeObserver(() => { stage.setFree(stage.onFree()); moreBelow(); }).observe(dom.panel);
+  WIDE.addEventListener('change', placeSim);
   const n = page.narrator;
   stage.onFrame = (L, dt) => { n.tick(L.time, dt); L.talking = n.state === 'speaking'; L.talk = n.level; };
   n.onState = (s) => {

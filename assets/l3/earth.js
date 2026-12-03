@@ -23,7 +23,7 @@ uniform float uCloudShift, uCloudAmt, uLights, uSunI, uShadows;
 varying vec2 vUv;
 varying vec3 vN, vW, vO;
 const vec3 SKY = vec3(0.24, 0.50, 1.0);          // Rayleigh-scattered daylight
-const vec3 DUSK = vec3(1.0, 0.50, 0.24);         // sunlight after a long path through the air
+const vec3 DUSK = vec3(1.0, 0.60, 0.37);         // sunlight after a long path through the air
 void main() {
   vec3 N = normalize(vN), V = normalize(cameraPosition - vW), S = uSun;
   float ndl = dot(N, S), ndv = max(dot(N, V), 0.0);
@@ -43,12 +43,12 @@ void main() {
   }
 
   float day = max(ndl, 0.0);
-  float low = smoothstep(-0.03, 0.18, ndl);                       // 0 at the terminator, 1 where the Sun is high
+  float low = smoothstep(-0.03, 0.13, ndl);                       // 0 at the terminator, 1 where the Sun is high
   vec3 sunC = mix(DUSK, vec3(1.0, 0.975, 0.94), low) * uSunI;     // the light reddens towards the terminator
   vec3 col = alb * day * shadow * sunC;
   // diffuse skylight keeps the ground visible through the twilight band
   float twilight = smoothstep(-0.14, 0.02, ndl) * (1.0 - smoothstep(0.02, 0.34, ndl));
-  col += alb * mix(vec3(0.34, 0.36, 0.62), vec3(0.9, 0.5, 0.36), smoothstep(-0.10, 0.05, ndl)) * twilight * 0.11 * uSunI;
+  col += alb * mix(vec3(0.34, 0.36, 0.62), vec3(0.78, 0.52, 0.42), smoothstep(-0.10, 0.05, ndl)) * twilight * 0.085 * uSunI;
 
   // the Sun's glint on the oceans
   vec3 H = normalize(S + V);

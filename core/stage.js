@@ -180,7 +180,7 @@ class Level {
         const text = this.host.text ? this.host.text('labels', lab.key, params) : lab.key;
         if (text !== lab.text) {
           lab.text = text;
-          const [first, ...rest] = String(text).split('\n');
+          const [first, ...rest] = bindUnits(String(text)).split('\n');
           el.textContent = ''; const b = document.createElement('span'); b.textContent = first; el.append(b);
           if (rest.length) { const s = document.createElement('small'); s.textContent = rest.join(' '); el.append(s); }
           lab.w = 0;
@@ -408,6 +408,9 @@ export class Stage {
     }
   }
 }
+
+/** Keeps a number and its unit, and a degree sign and its compass letter, on one line of a Label ("16 h", "465 m/s", "50° N"). */
+const bindUnits = (text) => text.replace(/(\d) (?=(?:\p{L}{1,3}|km\/h|m\/s)(?![\p{L}\/]))/gu, '$1\u00a0').replace(/° (?=\p{Lu}(?!\p{L}))/gu, '°\u00a0');
 
 /** A small stage without the topic page around it (the catalogue's featured topic). */
 export async function miniStage(container, level, builder, host = {}, opts = {}) {

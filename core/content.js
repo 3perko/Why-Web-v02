@@ -62,7 +62,7 @@ export async function initContent() {
   const [enMeta, enUi, fonts] = await Promise.all([loadJson(`content/${SOURCE}/lang.json`), loadJson(`content/${SOURCE}/ui.json`), loadJson('fonts/fonts.json')]);
   content.meta = enMeta; content.ui = enUi;
   if (content.lang !== SOURCE) {
-    content.meta = merge(enMeta, await loadJson(`content/${content.lang}/lang.json`));
+    content.meta = await loadJson(`content/${content.lang}/lang.json`);     // settings stand alone: nothing is taken from English
     content.ui = merge(enUi, await loadJson(`content/${content.lang}/ui.json`, { optional: true }));
   }
   document.documentElement.lang = content.lang;
