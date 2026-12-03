@@ -82,8 +82,8 @@
     "estimate": {
       "label": "Deine Schätzung",
       "check": "Meine Schätzung prüfen",
-      "close": "Nah dran! Es sind etwa {answer} {unit}.",
-      "far": "Es sind etwa {answer} {unit}."
+      "close": "Nah dran! Die Antwort: etwa {answer} {unit}.",
+      "far": "Die Antwort: etwa {answer} {unit}."
     },
     "done": {
       "title": "Das war das Quiz",

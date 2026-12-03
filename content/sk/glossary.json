@@ -62,7 +62,7 @@
     },
     "utc": {
       "term": "UTC (koordinovaný svetový čas)",
-      "l2": "Jednotný čas pre celý svet, ktorý udržiavajú veľmi presné atómové hodiny. Každá krajina má hodiny nastavené o pevný počet hodín napred alebo pozadu oproti UTC.",
+      "l2": "Jednotný čas pre celý svet, ktorý udržiavajú veľmi presné atómové hodiny. Každé časové pásmo je oproti UTC o pevne daný čas napred alebo pozadu.",
       "l3": "Koordinovaný svetový čas, od roku 1972 základ občianskeho času na celom svete. Plynie v sekundách SI, ktoré odpočítavajú atómové hodiny, a vkladaním priestupných sekúnd sa udržiava v rozmedzí 0,9 s od času UT1, daného uhlom rotácie Zeme. Je veľmi blízky strednému slnečnému času na nultom poludníku."
     },
     "solar-day": {

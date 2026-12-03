@@ -62,7 +62,7 @@
     },
     "utc": {
       "term": "UTC (koordinierte Weltzeit)",
-      "l2": "Die Standardzeit der ganzen Welt; sehr genaue Atomuhren geben sie vor. In jedem Land gehen die Uhren um eine feste Zahl von Stunden gegenüber UTC vor oder nach.",
+      "l2": "Die Standardzeit der ganzen Welt; sehr genaue Atomuhren geben sie vor. Jede Zeitzone geht gegenüber UTC um einen festen Betrag vor oder nach.",
       "l3": "Die koordinierte Weltzeit, seit 1972 weltweit die Grundlage der bürgerlichen Zeit. Sie schreitet in SI-Sekunden fort, die von Atomuhren gezählt werden, und wird durch das Einfügen von Schaltsekunden auf höchstens 0,9 s Abstand zu UT1 gehalten, der Zeit, die sich aus dem Drehwinkel der Erde ergibt. Sie entspricht nahezu der mittleren Sonnenzeit am Nullmeridian."
     },
     "solar-day": {

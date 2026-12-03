@@ -62,7 +62,7 @@
     },
     "utc": {
       "term": "UTC (Coordinated Universal Time)",
-      "l2": "The standard time of the whole world, kept by very precise atomic clocks. Every country sets its clocks a fixed number of hours ahead of UTC or behind it.",
+      "l2": "The standard time of the whole world, kept by very precise atomic clocks. Each time zone is a fixed amount ahead of UTC or behind it.",
       "l3": "Coordinated Universal Time, the basis of civil time worldwide since 1972. It advances in SI seconds counted by atomic clocks and is kept within 0.9 s of UT1, the time given by the Earth's rotation angle, by the insertion of leap seconds. It corresponds closely to mean solar time on the prime meridian."
     },
     "solar-day": {
