@@ -1,0 +1,29 @@
+{
+  "name": "Deutsch",
+  "locale": "de-DE",
+  "voices": ["de-DE", "de"],
+  "fonts": { "l1": "Baloo 2", "l2": "Nunito", "l3": "Inter", "reading": "Source Serif 4", "brand": "Fraunces" },
+  "subsets": ["latin", "latin-ext", "greek"],
+  "narration": { "rate": { "1": 0.86, "2": 0.95, "3": 1 } },
+  "pronunciation": [
+    ["km/h", "Kilometer pro Stunde"],
+    ["m/s", "Meter pro Sekunde"],
+    ["(\\d)\\s?°", "$1 Grad"],
+    ["(\\d)\\s?km\\b", "$1 Kilometer"],
+    ["(\\d)\\s?cm\\b", "$1 Zentimeter"],
+    ["(\\d)\\s?kg\\b", "$1 Kilogramm"],
+    ["(\\d)\\s?ms\\b", "$1 Millisekunden"],
+    ["(\\d)\\s?h\\b", "$1 Stunden"],
+    ["(\\d)\\s?min\\b", "$1 Minuten"],
+    ["(\\d)\\s?s\\b", "$1 Sekunden"],
+    ["(\\d)\\s?m\\b", "$1 Meter"],
+    ["−", " minus "],
+    ["×", " mal "],
+    ["·", " "],
+    ["φ", "Phi"],
+    ["δ", "Delta"],
+    ["ω", "Omega"],
+    ["\\bv\\. Chr\\.", "vor Christus"],
+    ["\\bn\\. Chr\\.", "nach Christus"]
+  ]
+}

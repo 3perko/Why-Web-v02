@@ -11,11 +11,23 @@
     "topic": "This topic could not be opened."
   },
   "level": {
+    "1": {
+      "name": "Picture book",
+      "age": "ages 3–6",
+      "blurb": "A story to watch and listen to together."
+    },
+    "2": {
+      "name": "Explorer",
+      "age": "ages 7–15",
+      "blurb": "How it works, with models you can try."
+    },
+    "3": {
+      "name": "In depth",
+      "age": "16 and up",
+      "blurb": "The mechanism, the numbers and the history."
+    },
     "label": "Level",
-    "switch": "Level {n}: {name}, {age}",
-    "1": { "name": "Picture book", "age": "ages 3–6", "blurb": "A story to watch and listen to together." },
-    "2": { "name": "Explorer", "age": "ages 7–15", "blurb": "How it works, with models you can try." },
-    "3": { "name": "In depth", "age": "16 and up", "blurb": "The mechanism, the numbers and the history." }
+    "switch": "Level {n}: {name}, {age}"
   },
   "step": {
     "count": "Step {i} of {n}",
@@ -94,6 +106,29 @@
     "title": "Related topics"
   },
   "catalogue": {
-    "soon": "Coming soon"
+    "soon": "Coming soon",
+    "featured": "Featured question",
+    "explore": "Explore the answer",
+    "intro": "Big questions, answered in 3D at three levels: a picture book for the youngest, models to try for schoolchildren, and the whole story for adults.",
+    "chooseLevel": "Who is reading?",
+    "levelNote": "You can change the level at any time, on every page.",
+    "categories": "All categories",
+    "growing": "The encyclopedia is growing. One topic is complete; the others are on their way.",
+    "topicCount": "{n, plural, one {# question} other {# questions}}",
+    "open": "Open: {title}",
+    "search": {
+      "label": "Search",
+      "placeholder": "Search questions and words…",
+      "clear": "Clear the search",
+      "results": "{n, plural, =0 {Nothing found for “{query}”.} one {# result for “{query}”} other {# results for “{query}”}}",
+      "hint": "Try a shorter word, or browse the categories below.",
+      "topic": "Topic",
+      "step": "Step in: {topic}",
+      "term": "Glossary"
+    },
+    "footer": {
+      "about": "Why? has no accounts, no adverts and no tracking. Everything runs in your browser.",
+      "imagery": "Photographs of the Earth and the Moon: NASA."
+    }
   }
 }

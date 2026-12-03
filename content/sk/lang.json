@@ -1,0 +1,29 @@
+{
+  "name": "Slovenčina",
+  "locale": "sk-SK",
+  "voices": ["sk-SK", "sk"],
+  "fonts": { "l1": "Baloo 2", "l2": "Nunito", "l3": "Inter", "reading": "Source Serif 4", "brand": "Fraunces" },
+  "subsets": ["latin", "latin-ext", "greek"],
+  "narration": { "rate": { "1": 0.86, "2": 0.95, "3": 1 } },
+  "pronunciation": [
+    ["km/h", "kilometrov za hodinu"],
+    ["m/s", "metrov za sekundu"],
+    ["(\\d)\\s?°", "$1 stupňov"],
+    ["(\\d)\\s?km\\b", "$1 kilometrov"],
+    ["(\\d)\\s?cm\\b", "$1 centimetrov"],
+    ["(\\d)\\s?kg\\b", "$1 kilogramov"],
+    ["(\\d)\\s?ms\\b", "$1 milisekúnd"],
+    ["(\\d)\\s?h\\b", "$1 hodín"],
+    ["(\\d)\\s?min\\b", "$1 minút"],
+    ["(\\d)\\s?s\\b", "$1 sekúnd"],
+    ["(\\d)\\s?m\\b", "$1 metrov"],
+    ["−", " mínus "],
+    ["×", " krát "],
+    ["·", " "],
+    ["φ", "fí"],
+    ["δ", "delta"],
+    ["ω", "omega"],
+    ["\\bpred n\\. l\\.", "pred naším letopočtom"],
+    ["\\bn\\. l\\.", "nášho letopočtu"]
+  ]
+}
