@@ -28,13 +28,15 @@ const MOODS = {
 
 /**
  * opts: r (radius of the head), size (scale of the features), spread (half the angle between the eyes, radians),
- * eyeY, mouthY (angles above the middle, radians), cheek (colour or false), mood, talks (mouth follows the Narration).
+ * eyeY, mouthY (angles above the middle, radians), cheek (colour or false), mood, talks (mouth follows the Narration),
+ * keyline (colour or false): a pale rim behind the dark lines, for a face that must also read on a dark ground.
  * Returns a group with .setMood(name), .mood, .look(x, y) and .talks.
  */
-export function face(L, { r = 1, size = 1, spread = .4, eyeY = .16, mouthY = -.24, cheek = '#ff9aa8', mood = 'smile', talks = true, seed = 1 } = {}) {
+export function face(L, { r = 1, size = 1, spread = .4, eyeY = .16, mouthY = -.24, cheek = '#ff9aa8', mood = 'smile', talks = true, keyline = false, seed = 1 } = {}) {
   const g = group(); g.name = 'face';
   const e = .17 * size * r, dark = L.mat('glow', { color: '#34204f', outline: false });
   const eyeMat = L.mat('glow', { color: '#ffffff', map: eyeTex(), outline: false });
+  const rim = keyline ? L.mat('glow', { color: keyline, outline: false }) : null;
   const put = (o, yaw, pitch, lift = 0) => {
     const R = r + lift;
     o.position.set(Math.sin(yaw) * Math.cos(pitch) * R, Math.sin(pitch) * R, Math.cos(yaw) * Math.cos(pitch) * R);
@@ -46,6 +48,11 @@ export function face(L, { r = 1, size = 1, spread = .4, eyeY = .16, mouthY = -.2
     const a = group(parent);
     mesh(arcGeo(rad, tube), dark, { parent: a, cast: false, receive: false });
     for (const s of [-1, 1]) mesh(ball(12), dark, { parent: a, pos: [s * rad, 0, 0], scale: tube, cast: false, receive: false });
+    if (rim) {                                               // the same line, fatter and a little behind
+      const w = tube * 1.4, back = -tube * .66;
+      mesh(arcGeo(rad, w), rim, { parent: a, pos: [0, 0, back], cast: false, receive: false });
+      for (const s of [-1, 1]) mesh(ball(12), rim, { parent: a, pos: [s * rad, 0, back], scale: w, cast: false, receive: false });
+    }
     return a;
   };
 

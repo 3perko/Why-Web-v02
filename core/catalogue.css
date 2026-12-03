@@ -170,33 +170,11 @@ body[data-level="3"] .about-choose { font-weight: 600; font-size: 12px; letter-s
 .level-card[data-level="3"] .level-card-num { border-radius: 10px; font-weight: 700; font-size: 19px; box-shadow: 0 0 22px -4px #ffb627; }
 .level-card[data-level="3"] .level-card-age { border-radius: 7px; font-weight: 600; font-size: 13px; }
 .level-card[data-level="3"] .level-card-blurb { font-size: 15.500px; line-height: 1.55; }
-/* a small drawing of each level's scene, made of gradients only */
-.level-card-art { position: relative; isolation: isolate; display: block; height: clamp(118px, 12vw, 156px); overflow: hidden; }
-.level-card-art i { position: absolute; display: block; }
-.level-card[data-level="1"] .level-card-art { background: linear-gradient(#63b9f5, #c7e4f7 55%, #fff0d4); }
-.level-card[data-level="1"] .level-card-art i:nth-child(1) { left: 14%; top: 16%; width: 66px; height: 66px; border-radius: 50%; background: radial-gradient(circle at 36% 32%, #ffe37a, #ffc02e 70%); border: 3px solid #f0a218; box-shadow: 0 0 0 12px rgba(255, 221, 120, .32), 0 0 46px 12px rgba(255, 236, 170, .8); }
-.level-card[data-level="1"] .level-card-art i:nth-child(2) { left: 16%; right: -12%; bottom: -74px; height: 124px; border-radius: 50%; background: linear-gradient(#a2df7c, #86cf62 40%); border: 3px solid #58ab3c; }
-.level-card[data-level="1"] .level-card-art i:nth-child(3) { right: 24%; top: 40%; width: 84px; height: 28px; border-radius: 16px; background: #fffaf2; box-shadow: inset 0 -6px 0 #f6dff0; filter: drop-shadow(0 0 0 #cdb8ee) drop-shadow(0 3px 0 rgba(160, 130, 210, .35)); }
-.level-card[data-level="1"] .level-card-art i:nth-child(3)::before, .level-card[data-level="1"] .level-card-art i:nth-child(3)::after { content: ""; position: absolute; border-radius: 50%; background: #fffaf2; }
-.level-card[data-level="1"] .level-card-art i:nth-child(3)::before { left: 12px; top: -15px; width: 32px; height: 32px; }
-.level-card[data-level="1"] .level-card-art i:nth-child(3)::after { left: 34px; top: -24px; width: 40px; height: 40px; }
-.level-card[data-level="2"] .level-card-art { background: radial-gradient(ellipse 60% 90% at 24% 40%, rgba(255, 217, 160, .32), transparent 70%), linear-gradient(#1b2443, #33406b 70%, #2a3460); --lamp: 64px; --globe: 50px; }
-.level-card[data-level="2"] .level-card-art::after { content: ""; position: absolute; left: calc(20% + 36px); right: calc(22% + 52px); bottom: calc(var(--lamp) + 20px); height: 3px; border-radius: 2px; background: repeating-linear-gradient(90deg, #ffe2a0 0 14px, transparent 14px 23px); opacity: .85; }
-.level-card[data-level="2"] .level-card-art i:nth-child(1) { left: calc(20% - 22px); bottom: var(--lamp); width: 44px; height: 44px; border-radius: 50%; background: radial-gradient(circle, #fffbe8 30%, #ffd88a); box-shadow: 0 0 34px 10px rgba(255, 214, 140, .6); }
-.level-card[data-level="2"] .level-card-art i:nth-child(2) { right: calc(22% - 39px); bottom: var(--globe); width: 78px; height: 78px; border-radius: 50%;
-  background: radial-gradient(ellipse 30% 22% at 34% 36%, #8ccc6a 60%, transparent 62%), radial-gradient(ellipse 16% 24% at 44% 68%, #8ccc6a 60%, transparent 62%), linear-gradient(90deg, #58a9ea 0 46%, #1b3470 60%); box-shadow: inset -22px 0 26px -6px #101e4a; }
-.level-card[data-level="2"] .level-card-art i:nth-child(1)::before, .level-card[data-level="2"] .level-card-art i:nth-child(2)::before { content: ""; position: absolute; z-index: -1; left: 50%; top: 92%; width: 4px; height: calc(var(--lamp) - 24px); margin-left: -2px; border-radius: 2px; background: linear-gradient(90deg, #e9c36c, #a97d2c); }
-.level-card[data-level="2"] .level-card-art i:nth-child(2)::before { height: calc(var(--globe) - 24px); }
-.level-card[data-level="2"] .level-card-art i:nth-child(3) { z-index: 1; left: 8%; right: 8%; bottom: 12px; height: 30px; border-radius: 50%; background: linear-gradient(#fbf6ee, #e6ddd0); box-shadow: 0 6px 0 #cdc3b4, 0 14px 20px rgba(8, 12, 40, .5); }
-.level-card[data-level="3"] .level-card-art { background: radial-gradient(1px 1px at 8% 20%, #fff 50%, transparent 52%), radial-gradient(1.500px 1.500px at 19% 62%, #dfe6ff 50%, transparent 52%), radial-gradient(1px 1px at 31% 30%, #fff 50%, transparent 52%), radial-gradient(1px 1px at 12% 86%, #fff 50%, transparent 52%),
-  radial-gradient(1.500px 1.500px at 40% 78%, #ffe9c4 50%, transparent 52%), radial-gradient(1px 1px at 47% 12%, #fff 50%, transparent 52%), radial-gradient(1px 1px at 92% 10%, #dfe6ff 50%, transparent 52%), #020308; }
-.level-card[data-level="3"] .level-card-art i:nth-child(1) { right: -6%; top: 14%; width: 230px; height: 230px; border-radius: 50%;
-  background: radial-gradient(ellipse 26% 12% at 30% 24%, rgba(255, 255, 255, .85) 40%, transparent 70%), radial-gradient(ellipse 20% 9% at 22% 44%, rgba(255, 255, 255, .7) 40%, transparent 70%), linear-gradient(98deg, #6fb4f2 0, #2f74c8 26%, #123066 44%, #060a16 58%);
-  box-shadow: 0 0 0 1.500px rgba(140, 190, 255, .55), -8px 0 34px -4px rgba(90, 160, 255, .7); }
-.level-card[data-level="3"] .level-card-art i:nth-child(2) { right: 2%; top: 30%; width: 110px; height: 90px;
-  background: radial-gradient(2px 2px at 20% 30%, #ffc56b 50%, transparent 55%), radial-gradient(2.500px 2.500px at 44% 52%, #ffd58f 50%, transparent 55%), radial-gradient(1.500px 1.500px at 62% 24%, #ffc56b 50%, transparent 55%), radial-gradient(2px 2px at 70% 66%, #ffb84d 50%, transparent 55%),
-  radial-gradient(1.500px 1.500px at 34% 78%, #ffc56b 50%, transparent 55%), radial-gradient(3px 3px at 54% 40%, #ffe2ae 40%, transparent 60%), radial-gradient(1.500px 1.500px at 84% 44%, #ffc56b 50%, transparent 55%); filter: drop-shadow(0 0 3px #ffb84d); }
-.level-card[data-level="3"] .level-card-art i:nth-child(3) { display: none; }
+/* the scene of the featured topic as each level draws it (pictures made by tools/cards.mjs) */
+.level-card-art { display: block; aspect-ratio: 16 / 9; background: #cfe6f6 center / cover no-repeat; }
+.level-card[data-level="1"] .level-card-art { background-image: url(cards/level-1.webp); }
+.level-card[data-level="2"] .level-card-art { background-color: #15275f; background-image: url(cards/level-2.webp); }
+.level-card[data-level="3"] .level-card-art { background-color: #000; background-image: url(cards/level-3.webp); }
 
 /* ---------------------------------------------------------------- categories */
 .browse-head { margin-bottom: clamp(28px, 4vw, 48px); text-align: center; }
@@ -307,8 +285,16 @@ body[data-level="3"] .result-note { color: color-mix(in srgb, var(--card) 62%, v
 .motion .reveal.in { opacity: 1; animation: rise-in .7s cubic-bezier(.2, .7, .2, 1) backwards; animation-delay: calc(var(--i, 0) * 70ms); }
 @keyframes rise-in { from { opacity: 0; transform: translateY(22px); } }
 
+/* ---------------------------------------------------------------- a small window on its side: the bar keeps one row, levels show their numbers */
+@media (orientation: landscape) and (min-width: 721px) and (max-width: 1040px) {
+  .cat-bar .level-name { display: none; } .cat-bar .level-tab { padding: 3px; }
+  .cat-bar .search { flex: 1 1 200px; min-width: 170px; }
+  .lang-name { display: none; } .lang-code { display: inline; }
+  .hero-copy { width: min(47%, 620px); margin-left: clamp(20px, 4vw, 60px); }
+  .hero-title { font-size: clamp(34px, 4.600vw, 48px); }
+}
 /* ---------------------------------------------------------------- narrow and portrait screens: the picture above, the text below */
-@media (max-width: 860px), (orientation: portrait) {
+@media (max-width: 720px), (orientation: portrait) {
   body.catalogue-page { --bar-full: calc(var(--bar-h) + 50px); --gut: clamp(16px, 4.500vw, 40px); --cta: var(--primary); --on-cta: var(--on-primary); }
   body.catalogue-page[data-level="3"] { --cta: var(--accent); --on-cta: #2a1c00; }
   .cat-bar { flex-wrap: wrap; align-content: flex-start; row-gap: 6px; padding-top: 6px; padding-bottom: 6px; }
@@ -333,7 +319,7 @@ body[data-level="3"] .result-note { color: color-mix(in srgb, var(--card) 62%, v
   body[data-level="1"] .action.hero-cta { font-size: 21px; min-height: 64px; }
   .level-cards { grid-template-columns: 1fr; max-width: 520px; }
   .level-card { flex-direction: row; align-items: stretch; }
-  .level-card-art { flex: none; width: 34%; height: auto; min-height: 132px; }
+  .level-card-art { flex: none; width: 40%; aspect-ratio: auto; min-height: 132px; }
   .level-card-body { padding: 16px 18px 18px; gap: 7px; }
   .level-card-name, .level-card[data-level="1"] .level-card-name, .level-card[data-level="3"] .level-card-name { font-size: 21px; }
   .level-card[data-level="1"] .level-card-name { font-size: 24px; }
@@ -342,16 +328,6 @@ body[data-level="3"] .result-note { color: color-mix(in srgb, var(--card) 62%, v
   .level-card[data-level="1"] .level-card-blurb { font-size: 17px; }
   .level-card-check { top: auto; right: auto; left: 10px; bottom: 10px; width: 32px; height: 32px; }
   .about-choose { gap: 12px; }
-  .level-card[data-level="1"] .level-card-art i:nth-child(1) { left: 12%; top: 12%; width: 48px; height: 48px; }
-  .level-card[data-level="1"] .level-card-art i:nth-child(3) { display: none; }
-  .level-card[data-level="2"] .level-card-art { --lamp: 84px; --globe: 46px; }
-  .level-card[data-level="2"] .level-card-art i:nth-child(1) { left: 12%; width: 32px; height: 32px; }
-  .level-card[data-level="2"] .level-card-art i:nth-child(2) { right: 8%; width: 58px; height: 58px; }
-  .level-card[data-level="2"] .level-card-art::after { display: none; }
-  .level-card[data-level="2"] .level-card-art i:nth-child(3) { left: -34%; right: -34%; }
-  .level-card[data-level="1"] .level-card-art i:nth-child(2) { left: -30%; right: -30%; bottom: -80px; }
-  .level-card[data-level="3"] .level-card-art i:nth-child(1) { right: -60%; top: 12%; width: 190px; height: 190px; }
-  .level-card[data-level="3"] .level-card-art i:nth-child(2) { right: -8%; width: 70px; }
   .foot { flex-direction: column; align-items: flex-start; padding-bottom: 40px; }
   .foot-text { flex: none; }
   .foot .brand-name { display: inline; }
@@ -363,7 +339,7 @@ body[data-level="3"] .result-note { color: color-mix(in srgb, var(--card) 62%, v
   .result-icon, body[data-level="1"] .result-icon { width: 44px; height: 44px; font-size: 24px; }
 }
 /* a tablet held upright has room for the names in the bar */
-@media (min-width: 620px) and (orientation: portrait), (min-width: 620px) and (max-width: 860px) {
+@media (min-width: 620px) and (orientation: portrait), (min-width: 620px) and (max-width: 720px) {
   .cat-bar .brand { padding: 5px 16px 5px 6px; } .cat-bar .brand-name { display: inline; }
   .cat-bar .level-name { display: inline; } .cat-bar .level-tab { padding: 4px 14px 4px 4px; }
   .lang-name { display: inline; } .lang-code { display: none; }

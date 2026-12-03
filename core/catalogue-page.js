@@ -12,7 +12,7 @@ const SHOT = params.get('shot') === '1';
 const LOW = params.get('fx') === 'low';
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // the same boundary as in core/ui.css: below it the picture sits above the text and the search moves under the bar
-const NARROW = matchMedia('(max-width: 860px), (orientation: portrait)');
+const NARROW = matchMedia('(max-width: 720px), (orientation: portrait)');
 
 const page = {
   level: 0, texts: null,          // content/<lang>/catalogue.json
@@ -310,7 +310,7 @@ function buildPage() {
   buildHero();
 
   dom.levelCards = [1, 2, 3].map((n) => el('button.level-card.reveal', { type: 'button', 'data-level': n, 'aria-pressed': 'false', style: `--i:${n - 1}`, onclick: () => setLevel(n) },
-    el('span.level-card-art', { 'aria-hidden': 'true' }, el('i'), el('i'), el('i')),
+    el('span.level-card-art', { 'aria-hidden': 'true' }),
     el('span.level-card-body',
       el('span.level-card-head', el('span.level-card-num', { text: String(n) }), el('span.level-card-name', { text: ui(`level.${n}.name`) })),
       el('span.level-card-age', { text: ui(`level.${n}.age`) }),

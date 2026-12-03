@@ -1,6 +1,6 @@
 // The topic page: one topic, one level at a time. Steps with their texts, the scene, Labels, Simulation controls,
 // Narration, the per-step Deep dive, and doors to the article (core/reader.js) and the Quiz (core/quiz.js).
-// Address: topic.html?t=<topic-id>&level=1|2|3&step=<step-id>|quiz&lang=<code>   (+ shot=1 for screenshots)
+// Address: topic.html?t=<topic-id>&level=1|2|3&step=<step-id>|<number>|quiz&lang=<code>   (+ shot=1 for screenshots)
 import { Stage } from './stage.js';
 import { content, initContent, loadContent, setLanguage, ui, format, num, missing, sentences, pick, timeOfDay, dayOfYearName } from './content.js';
 import { prefs, savePrefs } from './prefs.js';
@@ -26,13 +26,14 @@ export const page = {
 
 let dom = {}, building = 0, autoTimer = 0;
 // on a wide screen the Simulation controls of levels 2 and 3 sit in their own card beside the model, not below the step text
-const WIDE = matchMedia('(min-width: 1340px) and (min-height: 560px) and (orientation: landscape)');
+const WIDE = matchMedia('(min-width: 1180px) and (min-height: 560px) and (orientation: landscape)');
 // narrow and portrait screens stack the scene above the text; a phone on its side keeps the text beside it (as core/ui.css does)
-const STACKED = matchMedia('(max-width: 860px) and (min-height: 501px), (orientation: portrait)');
+const STACKED = matchMedia('(max-width: 720px) and (min-height: 501px), (orientation: portrait)');
 
 /** Puts the Simulation controls where the screen has room for them and tells the stage how much of the screen is free. */
 function placeSim() {
-  const dock = WIDE.matches && page.level > 1;
+  // only something to operate is worth a card of its own; a lone note stays under the text
+  const dock = WIDE.matches && page.level > 1 && !!dom.sim.querySelector('input, button, select');
   if (dock && dom.sim.parentNode !== dom.dock) dom.dock.append(dom.sim);
   else if (!dock && dom.sim.parentNode !== dom.step) dom.text.after(dom.sim);
   dom.dock.hidden = !dock || dom.sim.hidden;
@@ -231,7 +232,8 @@ async function showLevel(n, stepId, question) {
   page.steps = page.topic.levels[n].steps.map((id) => L.built.steps.find((s) => s.id === id) || { id, cam: { pos: [0, 3, 12] }, enter() { console.error(`[scene] level ${n} has no step "${id}"`); } });
   page.stage.use(L);
   page.stage.resize();
-  const at = stepId === 'quiz' ? page.steps.length : Math.max(0, page.steps.findIndex((s) => s.id === stepId));
+  // step=<id>, step=quiz, or a plain number counted from 1 (handy when typing an address by hand)
+  const at = stepId === 'quiz' ? page.steps.length : /^\d+$/.test(stepId || '') ? Math.min(page.steps.length - 1, Math.max(0, +stepId - 1)) : Math.max(0, page.steps.findIndex((s) => s.id === stepId));
   go(at, { instant: true, question });
   if (params.get('view') === 'article' && !page._viewDone) { page._viewDone = true; openReader(page); }
   await Promise.all([document.fonts.ready, new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))]);

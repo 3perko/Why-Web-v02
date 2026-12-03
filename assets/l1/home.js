@@ -89,6 +89,8 @@ export function house(L, { roof = '#f26d4d', wall = '#fff0d2', door = '#8f6cf0',
   g.lit = false;
   g.setLit = (on) => { g.lit = !!on; for (const m of dark) m.visible = !on; for (const m of lit) m.visible = !!on; return g; };
   g.setLit(false);
+  // a tiny house is read as a silhouette: shadows of its own roof would only smudge it
+  if (simple) g.traverse((o) => { if (o.isMesh) { o.castShadow = false; o.receiveShadow = false; } });
   return g;
 }
 

@@ -15,11 +15,12 @@ node tools/figure-shots.mjs <topic-id> [--lang=en,sk] [--only=top-view] [--mobil
 node tools/check.mjs [--lang=sk] [--topic=<id>] [--quiet]   # content and structure checks; must pass before a topic is called complete
 node tools/i18n.mjs status | export | import | back | compare | record   # translation workflow and safeguard (README, "Translations")
 node tools/search.mjs                       # rebuilds content/<lang>/search.json; run it after any change of titles, steps or terms
+node tools/cards.mjs                        # pictures of the three level cards of the catalogue (core/cards/); run it after the look of a level changes
 ```
 
 There are no unit tests and no linter. Verification = `check` passes + screenshots that somebody has **looked at** + a clean console. Screenshots land in `shots/<target>/<lang>/<size>/` (not committed). `shots.mjs` drives the Chrome or Edge installed on the machine over the DevTools protocol (no dependencies), starts its own server on a free port, and exits non-zero on any console error or warning, failed request or request to another host. A page reports that it is ready with `document.documentElement.dataset.ready = '1'`. `shot=1` in the address disables transitions and the loading veil, so changes to transitions and loading must also be checked with `--live`.
 
-Address of one step: `topic.html?t=day-and-night&level=2&step=spin&lang=sk` (`step=quiz&q=2` = second quiz question, `view=article` opens the article, `deep=1` opens the per-step Deep dive, `fx=low` forces the weak-device path). Browser storage: one key, `why:v2` (`core/prefs.js`).
+Address of one step: `topic.html?t=day-and-night&level=2&step=spin&lang=sk` (`step=3` = the third step, `step=quiz&q=2` = second quiz question, `view=article` opens the article, `deep=1` opens the per-step Deep dive, `fx=low` forces the weak-device path). Browser storage: one key, `why:v2` (`core/prefs.js`).
 
 ## Layout
 
@@ -133,9 +134,10 @@ export default function build(L) {            // may be async
 
 ## The two pages
 
-**Topic page** (`core/topic-page.js`, `core/ui.css`). The scene fills the window; the text panel sits on the left. Three layouts, chosen by media queries that must stay in step between the CSS and the script:
-- *wide* (`WIDE`: at least 1340 × 560, landscape): at levels 2 and 3 the Simulation controls leave the panel and dock as a card on the right (`aside.sim-dock`, `--dock-w`); the camera is centred in what panel and dock leave free (`stage.onFree`).
-- *stacked* (`STACKED`: narrow or portrait): the scene on top, the panel below it, the step bar at the bottom edge. The panel scrolls; a fade at its lower edge (`.more-below`) says there is more.
+**Topic page** (`core/topic-page.js`, `core/ui.css`). The scene fills the window; the text panel sits on the left. The layouts are chosen by media queries that must stay in step between the CSS and the script:
+- *wide* (`WIDE`: at least 1180 × 560, landscape): at levels 2 and 3 the Simulation controls leave the panel and dock as a card on the right (`aside.sim-dock`, `--dock-w`), so they never hide below the text; the camera is centred in what panel and dock leave free (`stage.onFree`). Between 1180 and 1339 px the step buttons between the two cards are compact and "Next" shows only its arrow (`body.sim-docked`).
+- *small window on its side* (721–1040 px wide, landscape, taller than 500 px): the same side-by-side layout with a narrower panel, level tabs as numbers and compact step buttons.
+- *stacked* (`STACKED`: at most 720 px wide, or portrait): the scene on top, the panel below it, the step bar at the bottom edge. The panel scrolls; a fade at its lower edge (`.more-below`) says there is more.
 - *short landscape* (a phone on its side, `max-height: 500px`): panel beside the scene, everything smaller. The block at the end of `ui.css` undoes the stacked rules; `STACKED` in the script excludes this case in the same way.
 
 Theme colours are CSS variables set per level on `body[data-level]`; besides the obvious ones: `--line` (edges of form controls, 3:1 against the panel), `--term` (glossary underline), `--star-edge`, `--focus` and `--focus-halo` (the two-tone focus ring). Things the page offers other modules: `page.keepFocus(was, heading)` (focus survives re-rendering, otherwise it goes to the heading), `page.announce(text)` (the polite live region), `page.atQuestion(i)` (the quiz question in the address, `q=N`). DOM order is reading order: skip link, bar, settings, panel, stage, dock, step bar.

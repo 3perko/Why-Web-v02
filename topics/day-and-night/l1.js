@@ -42,11 +42,12 @@ export default function build(L) {
     s.userData = { u: i / 16, a: i * 2.4, r: .25 + (i * .37 % 1) * .95 }; space.add(s); return s;
   });
   // two tiny houses ride on the Earth; a badge above each shows whether it has day or night
-  const HOUSE_LAT = 50;
+  const HOUSE_LAT = 56, HOUSE_LEAN = -.5;    // leaning back, the houses show the reader their door
   const mine = house(L, { simple: true }), friend = house(L, { simple: true, roof: '#4f8ff7', wall: '#ffe9f0', door: '#ff7eb6' });
   const badges = [mine, friend].map((h, i) => {
-    h.scale.setScalar(.1); world.place(h, HOUSE_LAT, i ? 100 : -80);
-    const b = dayNightBadge(L); b.position.set(0, 4.6, 0); b.scale.setScalar(3.6); h.add(b); return b;
+    h.scale.setScalar(.135); world.place(h, HOUSE_LAT, i ? 100 : -80, HOUSE_LEAN);
+    // the badge floats straight above the house, not along its lean
+    const b = dayNightBadge(L); b.position.set(0, 4.7 * Math.cos(HOUSE_LEAN), -4.7 * Math.sin(HOUSE_LEAN)); b.scale.setScalar(2.9); h.add(b); return b;
   });
   L.anim(space, (t) => {
     [mine, friend].forEach((h, i) => { if (!h.visible) return; const d = world.daylight(h); h.setLit(d < -.05); badges[i].set(d); });
@@ -125,8 +126,8 @@ export default function build(L) {
       targets: { sun: { anchor: sunB, r: 1.6 }, moon: { anchor: moonB, r: 1.7 } },
       enter() { at('space', () => { spaceState({ earthOn: false, moonOn: true, sunMood: 'smile' }); moonB.setMood('sleepy'); }); },
       onAnswer(id, right) { if (right) sunB.setMood('happy').cheer(); else moonB.setMood('surprised'); } },
-    'where-night': { cam: { pos: [2.5, 3.6, 11], look: [2.5, .7, 0], narrow: { pos: [2.6, 4.2, 14], look: [2.6, .5, 0] } },
-      targets: { dark: { anchor: friend.top, r: .5 }, light: { anchor: mine.top, r: .5 } },
+    'where-night': { cam: { pos: [.3, 4.2, 15.4], look: [-.35, .6, 0], narrow: { pos: [2.6, 4.2, 14], look: [2.6, .5, 0] } },
+      targets: { dark: { anchor: anchor(friend, [0, 1.5, 0]), r: .62 }, light: { anchor: anchor(mine, [0, 1.5, 0]), r: .62 } },
       enter() { at('space', () => { spaceState({ friendOn: true }); turnTo(NOON + .12, .8); }); },
       onAnswer(id, right) { if (right) { world.setMood('happy'); badges.forEach((b) => L.show(b)); } } },
     'what-turns': { cam: { pos: [-.5, 1.4, 16.2], look: [-.55, .3, 0], narrow: { pos: [-.5, 2, 21], look: [-.55, .2, 0] } },

@@ -21,7 +21,7 @@ node tools/serve.mjs          # http://localhost:8123
 That is everything. The site is static files: no build step, no `package.json`, no server code, no accounts, and **no request to any other host at run time**. Three.js and the fonts are in the repository. Any static server will do; `file://` will not (ES modules need http). Node 22 or newer is needed only for the tools.
 
 - `index.html` is the catalogue. `index.html?lang=sk&level=2`
-- `topic.html?t=day-and-night` is a topic. Useful parameters: `level=1|2|3`, `step=<step-id>` (or `step=quiz&q=2`), `lang=en|sk|de`, `deep=1` (Deep dive of the step open), `view=article` (the article open), `fx=low` (the path for weak devices), `shot=1` (no transitions and no loading veil, for screenshots).
+- `topic.html?t=day-and-night` is a topic. Useful parameters: `level=1|2|3`, `step=<step-id>` (or a number such as `step=3`, or `step=quiz&q=2`), `lang=en|sk|de`, `deep=1` (Deep dive of the step open), `view=article` (the article open), `fx=low` (the path for weak devices), `shot=1` (no transitions and no loading veil, for screenshots).
 
 The language comes from the address, then from the reader's earlier choice, then from the browser. Level, language, narration settings and quiz stars are remembered in one `localStorage` key, `why:v2`; nothing leaves the device.
 
@@ -59,6 +59,7 @@ Scene code contains no reader-facing prose, only content keys. A scene file of l
 | `node tools/check.mjs` | content and structure of the whole site; exit code 1 on any error. `--lang=sk`, `--topic=<id>`, `--quiet`, `--verbose` |
 | `node tools/i18n.mjs …` | the translation workflow, see below |
 | `node tools/search.mjs` | rebuilds `content/<lang>/search.json` |
+| `node tools/cards.mjs` | renders the pictures of the three level cards of the catalogue into `core/cards/` |
 
 The screenshot tools drive the Chrome or Edge installed on the machine over the DevTools protocol (set `BROWSER` to another executable if needed), start their own server on a free port and stop it again. Pictures go to `shots/<target>/<lang>/<size>/`, which is not committed. **Screenshots are there to be looked at**; a clean console only proves that nothing crashed.
 

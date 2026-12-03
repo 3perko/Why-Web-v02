@@ -108,7 +108,7 @@ void main() { float k = smoothstep(-0.1, 0.14, -dot(normalize(vN), normalize(uSu
 
 /**
  * The Earth. opts: tilt (radians, the spin axis leans towards the reader so that the houses on top stay in view).
- * .surface is the turning part: add houses to it with earth.place(obj, lat, lon). .angle is the turn in radians
+ * .surface is the turning part: add houses to it with earth.place(obj, lat, lon, lean). .angle is the turn in radians
  * (set it, or set .speed in radians per second). .setSun(worldDirection) places the night shade.
  * .dayAt(lon) tells how much daylight (−1…1) a longitude on the house latitude has right now.
  */
@@ -123,21 +123,35 @@ export function earth(L, { tilt = .42, mood = 'half', meridian = -80 } = {}) {
   const shade = new THREE.Mesh(ball(48), new THREE.ShaderMaterial({ uniforms: { uSun: { value: new THREE.Vector3(-1, 0, 0) }, uColor: { value: new THREE.Color('#1a1660') }, uAmount: { value: .62 } },
     vertexShader: SHADE_VERT, fragmentShader: SHADE_FRAG, transparent: true, depthWrite: false }));
   shade.scale.setScalar(1.006); g.add(shade);
-  g.face = face(L, { r: 1.01, size: 1.0, mood, seed: 9, eyeY: -.02, mouthY: -.4, spread: .36 }); g.add(g.face);
+  g.face = face(L, { r: 1.01, size: 1.0, mood, seed: 9, eyeY: -.02, mouthY: -.4, spread: .36, keyline: '#f3eeff' }); g.add(g.face);
   g.top = anchor(g, [0, 1.5, 0]);
   g.angle = 0; g.speed = 0; g.shade = shade.material.uniforms.uAmount;
   const sunDir = shade.material.uniforms.uSun.value, v = new THREE.Vector3();
   g.setSun = (dir) => { sunDir.copy(dir).normalize(); return g; };
   g.setMood = (m) => { g.face.setMood(m); return g; };
-  /** Puts an object on the surface, standing upright, at a latitude and longitude in degrees. */
-  g.place = (obj, lat, lon) => {
-    latLon(lat, lon + offset, 1, obj.position);
-    obj.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), obj.position.clone().normalize());
-    surface.add(obj); return obj;
+  /** Puts an object on the surface at a latitude and longitude in degrees. It stands upright and keeps turning its
+   *  front (+Z) to the reader, as things do in a picture book; lean (radians) tips it forwards, or backwards if negative. */
+  const placed = [], bx = new THREE.Vector3(), bz = new THREE.Vector3(), basis = new THREE.Matrix4();
+  g.place = (obj, lat, lon, lean = 0) => {
+    latLon(lat, lon + offset, 1 - Math.abs(lean) * .05, obj.position);
+    obj.userData.up = obj.position.clone().normalize(); obj.userData.lean = lean;
+    surface.add(obj); placed.push(obj); return obj;
+  };
+  const turnToReader = () => {
+    surface.updateWorldMatrix(true, false);
+    for (const o of placed) {
+      const up = o.userData.up;
+      surface.worldToLocal(bz.copy(L.camera.position)).sub(o.position);
+      bz.addScaledVector(up, -bz.dot(up));                   // the way to the reader, laid flat on the ground
+      if (bz.lengthSq() < 1e-8) continue;
+      bz.normalize();
+      o.quaternion.setFromRotationMatrix(basis.makeBasis(bx.crossVectors(up, bz), up, bz));
+      if (o.userData.lean) o.rotateX(o.userData.lean);
+    }
   };
   /** Daylight at a point of the turning surface: > 0 day, < 0 night (the cosine of the Sun's distance from overhead). */
   g.daylight = (obj) => { g.updateWorldMatrix(true, true); return obj.getWorldPosition(v).sub(g.getWorldPosition(new THREE.Vector3())).normalize().dot(sunDir); };
-  L.anim(g, (t, dt) => { g.angle += g.speed * dt; surface.rotation.y = g.angle; });
+  L.anim(g, (t, dt) => { g.angle += g.speed * dt; surface.rotation.y = g.angle; turnToReader(); });
   return g;
 }
 

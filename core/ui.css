@@ -81,7 +81,7 @@ button { cursor: pointer; }
 .label small { font-size: 12.500px; font-weight: 500; opacity: .86; margin-top: 1px; }
 .label-dot { width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 2.500px var(--label-bg), 0 1px 4px rgba(0, 0, 0, .3); }
 body[data-level="1"] .label { font-size: 18px; border-radius: 18px; padding: 6px 15px; box-shadow: 0 5px 0 -2px rgba(120, 90, 180, .22), 0 8px 18px rgba(90, 60, 150, .2); }
-body[data-level="3"] .label { font-size: 13.500px; font-weight: 600; border-radius: 8px; border: 1px solid rgba(255, 255, 255, .14); backdrop-filter: blur(8px); box-shadow: 0 6px 22px rgba(0, 0, 0, .5); letter-spacing: .01em; }
+body[data-level="3"] .label { font-size: 13.5px; font-weight: 600; border-radius: 8px; border: 1px solid rgba(255, 255, 255, .14); backdrop-filter: blur(8px); box-shadow: 0 6px 22px rgba(0, 0, 0, .5); letter-spacing: .01em; }
 body[data-level="3"] .label small { font-size: 12px; font-weight: 400; font-variant-numeric: tabular-nums; opacity: .8; }
 body[data-level="3"] .label-dot { width: 8px; height: 8px; margin: -4px 0 0 -4px; box-shadow: 0 0 0 2px rgba(12, 14, 22, .8), 0 0 12px var(--accent); }
 
@@ -115,7 +115,7 @@ body[data-level="3"] .bar-title { font-weight: 600; }
 .settings { position: fixed; z-index: 40; top: calc(var(--bar-h) + 2px); right: var(--gap); width: min(330px, calc(100vw - 24px)); max-height: calc(100% - var(--bar-h) - 10px); overflow-y: auto; padding: 18px; border-radius: var(--radius); background: var(--panel-solid); color: var(--ink);
   border: 1px solid var(--edge); box-shadow: var(--shadow); display: grid; gap: 12px; font-size: 15.500px; }
 .field { display: grid; gap: 5px; }
-.field label, .field-title { font-weight: 700; font-size: 13.500px; color: var(--muted); }
+.field label, .field-title { font-weight: 700; font-size: 13.5px; color: var(--muted); }
 .field-title { margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--soft-2); text-transform: uppercase; letter-spacing: .06em; font-size: 12px; }
 select { width: 100%; padding: 9px 12px; border-radius: var(--radius-s); border: 1.500px solid var(--line); background: var(--panel-solid); color: var(--ink); }
 .switch { display: flex; align-items: center; gap: 11px; cursor: pointer; font-weight: 600; }
@@ -191,7 +191,7 @@ tr:last-child td { border-bottom: 0; }
 .fig { margin: 1.3em 0; padding: 12px 12px 10px; background: var(--fig-paper); border-radius: var(--radius-s); border: 1px solid var(--soft-2); font-family: var(--font-ui); }
 .fig svg { display: block; width: 100%; height: auto; }
 .fig svg text { font-family: var(--font-ui); }
-.fig figcaption { margin-top: 8px; padding: 0 6px; font-size: 13.500px; line-height: 1.4; color: var(--fig-muted); font-family: var(--font-ui); }
+.fig figcaption { margin-top: 8px; padding: 0 6px; font-size: 13.5px; line-height: 1.4; color: var(--fig-muted); font-family: var(--font-ui); }
 .term-pop { position: fixed; z-index: 70; left: 0; top: 0; width: min(350px, calc(100vw - 16px)); padding: 15px 44px 15px 17px; border-radius: var(--radius-s); background: var(--panel-solid); color: var(--ink); border: 1px solid var(--soft-2); box-shadow: var(--shadow); font-family: var(--font-ui); font-size: 14.500px; line-height: 1.5; }
 .term-pop .kicker { margin-bottom: 3px; font-size: 11px; }
 .term-name { display: block; font-size: 17px; margin-bottom: 4px; }
@@ -214,8 +214,8 @@ input[type="range"]:focus-visible { outline: none; }
 input[type="range"]:focus-visible::-webkit-slider-thumb { outline: 3px solid var(--focus); outline-offset: 3px; }
 input[type="range"]:focus-visible::-moz-range-thumb { outline: 3px solid var(--focus); outline-offset: 3px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.chip { min-height: 36px; padding: 5px 13px; border-radius: 999px; border: 1.500px solid var(--soft-2); background: transparent; color: var(--ink); font-size: 13.500px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; transition: background .2s; }
-button.chip:hover { background: var(--soft-2); }
+.chip { min-height: 36px; padding: 5px 13px; border-radius: 999px; border: 1.500px solid var(--soft-2); background: transparent; color: var(--ink); font-size: 13.5px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; transition: background .2s; }
+button.chip:hover:not([aria-pressed="true"]) { background: var(--soft-2); }
 .chip[aria-pressed="true"] { background: var(--primary); color: var(--on-primary); border-color: transparent; }
 .readout { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 14.500px; }
 .readout-label { color: var(--muted); font-weight: 600; }
@@ -247,6 +247,7 @@ body.deep-open[data-mode="step"] .steps { --panel-w: 500px; }
 .dot { width: 26px; height: 36px; padding: 0; border: 0; background: none; display: grid; place-items: center; color: var(--muted); font-weight: 800; font-size: 15px; }
 .dot::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--soft-2); box-shadow: inset 0 0 0 1.500px var(--muted); transition: transform .2s, background .2s, width .2s; }
 .dot:hover::before { transform: scale(1.25); }
+.dot[aria-current] { width: 34px; flex: none; }
 .dot[aria-current]::before { width: 22px; border-radius: 8px; background: var(--primary); box-shadow: none; }
 .dot-quiz::before { display: none; }
 .dot-quiz { width: 30px; height: 30px; margin-left: 4px; border-radius: 50%; background: var(--soft-2); color: var(--ink); }
@@ -286,7 +287,7 @@ body[data-level="3"] .dot[aria-current]::before { box-shadow: 0 0 12px var(--acc
 .quiz-end { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .related-mini { margin-top: 22px; padding-top: 16px; border-top: 1.500px solid var(--soft-2); }
 .related { display: inline-flex; align-items: center; gap: 8px; }
-.chips .related { min-height: 36px; padding: 5px 13px; border-radius: 999px; border: 1.500px solid var(--soft-2); font-size: 13.500px; font-weight: 700; color: var(--ink); text-decoration: none; }
+.chips .related { min-height: 36px; padding: 5px 13px; border-radius: 999px; border: 1.500px solid var(--soft-2); font-size: 13.5px; font-weight: 700; color: var(--ink); text-decoration: none; }
 .chips .related .badge { display: none; }
 .chips .related.soon { color: var(--muted); border-style: dashed; }
 .badge { font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; background: var(--soft-2); color: var(--muted); white-space: nowrap; }
@@ -335,14 +336,14 @@ body[data-shot] .veil { display: none; }
 .fatal { min-height: 100%; display: grid; place-content: center; justify-items: center; gap: 16px; padding: 30px; text-align: center; font-size: 19px; }
 
 /* ---------------------------------------------------------------- narrow and portrait screens: the scene above, the text below */
-@media (max-width: 860px), (orientation: portrait) {
+@media (max-width: 720px), (orientation: portrait) {
   :root, body[data-level] { --gap: 12px; --bar-h: 56px; }
   body[data-level="1"] { --text: 20px; --title: 27px; }
   body[data-level="2"] { --text: 16.500px; --title: 23px; }
   body[data-level="3"] { --text: 15.500px; --title: 22px; }
   .bar { gap: 8px; }
   .brand { padding: 4px; } .brand-name { display: none; } .brand-mark { width: 34px; height: 34px; }
-  .bar-title { font-size: 13.500px; padding: 8px 13px; }
+  .bar-title { font-size: 13.5px; padding: 8px 13px; }
   .level-name { display: none; } .level-tab { padding: 3px; } .level-num { width: 34px; height: 34px; }
   .panel, body.deep-open[data-mode="step"] .panel { left: 0; right: 0; top: auto; bottom: 68px; transform: none; width: auto; max-height: 43%; border-radius: var(--radius) var(--radius) 0 0; border-width: 1px 0 0; box-shadow: 0 -10px 40px rgba(20, 30, 60, .16); }
   body.deep-open[data-mode="step"] .panel, body[data-mode="quiz"] .panel { max-height: 64%; }
@@ -350,13 +351,19 @@ body[data-shot] .veil { display: none; }
   .panel-actions { padding: 8px 16px 10px; gap: 6px; }
   .action { min-height: 44px; padding: 6px 13px; font-size: 14px; }
   .sim-dock { display: none; }
+  /* levels 2 and 3: what can be operated comes right under the title, so it is in view without scrolling the text */
+  body:not([data-level="1"]) .step { display: flex; flex-direction: column; }
+  body:not([data-level="1"]) .step > .sim.sim:has(input, button, select) { order: 1; margin: 4px 0 14px; padding: 12px 14px; gap: 10px; }
+  body:not([data-level="1"]) .step > .step-text { order: 2; }
+  body:not([data-level="1"]) .step > .sim { order: 3; }
+  body:not([data-level="1"]) .step > .deep { order: 4; }
   body[data-level="1"] .action { min-height: 48px; font-size: 16.500px; padding: 6px 15px; }
   .steps, body.deep-open[data-mode="step"] .steps { left: 0; right: 0; bottom: 0; height: 68px; padding: 0 12px; background: var(--panel-solid); justify-content: space-between; gap: 8px; z-index: 11; border-top: 1px solid var(--soft-2); }
   .nav-btn, body[data-level="1"] .nav-btn { height: 48px; min-width: 48px; box-shadow: none; font-size: 15px; border-color: var(--soft-2); }
   body[data-level="1"] .nav-next, .nav-next { padding: 0 8px 0 16px; box-shadow: none; }
   .dots, body[data-level="1"] .dots { box-shadow: none; border: 0; background: none; padding: 0; height: 48px; gap: 0; backdrop-filter: none; }
   .dots { flex: 0 1 auto; min-width: 0; } .nav-btn { flex: none; }
-  .dot { flex: 0 1 auto; width: 20px; min-width: 13px; } .dot[aria-current]::before { width: 18px; } .dot-quiz { flex: none; width: 28px; height: 28px; }
+  .dot { flex: 0 1 auto; width: 20px; min-width: 13px; } .dot[aria-current] { width: 26px; flex: none; } .dot[aria-current]::before { width: 18px; } .dot-quiz { flex: none; width: 28px; height: 28px; }
   .toast { bottom: 50%; }
   .label { font-size: 12.500px; padding: 4px 9px 5px; max-width: 44vw; }
   .label small { font-size: 11.500px; }
@@ -364,6 +371,37 @@ body[data-shot] .veil { display: none; }
   .reader-page { padding: 28px 20px 70px; }
   .article-body { font-size: 17.500px; } .lead { font-size: 18.500px; }
   .words { grid-template-columns: 1fr; gap: 2px; } .words dd { margin-bottom: 10px; }
+}
+/* ---------------------------------------------------------------- a laptop-sized window with the Simulation card on the right:
+   the step buttons have little room between the two cards, so they are compact and "Next" keeps only its arrow */
+@media (min-width: 1180px) and (max-width: 1339px) {
+  body.sim-docked { --dock-w: 296px; }
+  body.sim-docked .steps { gap: 6px; }
+  body.sim-docked .dots { padding: 0 6px; gap: 0; }
+  body.sim-docked .dot { width: 18px; } body.sim-docked .dot[aria-current] { width: 26px; } body.sim-docked .dot[aria-current]::before { width: 18px; } body.sim-docked .dot-quiz { width: 28px; height: 28px; }
+  body.sim-docked .nav-next { padding: 0 14px; }
+  body.sim-docked .nav-next .nav-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+/* ---------------------------------------------------------------- the topic page in a small window on its side (about 720–1040 px wide):
+   the text stays beside the scene, a little narrower, and the bar and the step buttons are compact so that everything fits */
+@media (orientation: landscape) and (min-width: 721px) and (max-width: 1040px) and (min-height: 501px) {
+  body.topic-page[data-level] { --gap: 14px; --bar-h: 60px; --panel-w: clamp(300px, 40vw, 380px); }
+  body.topic-page[data-level="1"] { --text: 19px; --title: 25px; }
+  body.topic-page[data-level="2"] { --text: 16px; --title: 22px; }
+  body.topic-page[data-level="3"] { --text: 15px; --title: 21px; }
+  body.topic-page.deep-open[data-mode="step"] .panel, body.topic-page.deep-open[data-mode="step"] .steps { --panel-w: clamp(300px, 46vw, 440px); }
+  .topic-page .level-name { display: none; } .topic-page .level-tab { padding: 3px; } .topic-page .level-num { width: 34px; height: 34px; }
+  .topic-page .panel-scroll { padding: 20px 22px 8px; }
+  .topic-page .panel-actions { padding: 8px 10px 12px; gap: 5px; }
+  .topic-page .action { min-height: 42px; padding: 6px 10px; font-size: 13.5px; }
+  body.topic-page[data-level="1"] .action { min-height: 46px; font-size: 15.500px; padding: 6px 12px; }
+  .topic-page .steps { gap: 6px; bottom: 12px; }
+  body.topic-page[data-level] .nav-btn { height: 46px; min-width: 46px; font-size: 15px; }
+  body.topic-page[data-level] .nav-next { padding: 0 8px 0 14px; }
+  body.topic-page[data-level] .dots { height: 46px; padding: 0 6px; gap: 0; }
+  .topic-page .dot { width: 18px; } .topic-page .dot[aria-current] { width: 26px; } .topic-page .dot[aria-current]::before { width: 18px; } .topic-page .dot-quiz { width: 28px; height: 28px; }
+  .topic-page .label { font-size: 12.500px; padding: 4px 9px 5px; } .topic-page .label small { font-size: 11.500px; }
+  body.topic-page[data-level="1"] .label { font-size: 15px; }
 }
 /* ---------------------------------------------------------------- the topic page on a short landscape screen (a phone on its side):
    the text stays beside the scene instead of below it, and everything is smaller. This undoes the stacked layout of the block
@@ -375,7 +413,7 @@ body[data-shot] .veil { display: none; }
   body.topic-page[data-level="3"] { --text: 14.500px; --title: 20px; }
   .topic-page .bar { gap: 8px; }
   .topic-page .brand { padding: 4px; } .topic-page .brand-name { display: none; } .topic-page .brand-mark { width: 34px; height: 34px; }
-  .topic-page .bar-title { font-size: 13.500px; padding: 8px 13px; }
+  .topic-page .bar-title { font-size: 13.5px; padding: 8px 13px; }
   .topic-page .level-name { display: none; } .topic-page .level-tab { padding: 3px; } .topic-page .level-num { width: 34px; height: 34px; }
   body.topic-page[data-level][data-mode] .panel { --panel-w: min(360px, 46vw); left: var(--gap); right: auto; top: calc(var(--bar-h) + 2px); bottom: auto; transform: none; width: var(--panel-w);
     max-height: calc(100% - var(--bar-h) - 12px); border-radius: var(--radius); border-width: 1px; box-shadow: var(--shadow); }
@@ -389,7 +427,7 @@ body[data-shot] .veil { display: none; }
   body.topic-page[data-level] .nav-btn { height: 46px; min-width: 46px; font-size: 15px; border-color: var(--edge); box-shadow: var(--shadow); }
   body.topic-page[data-level] .nav-next { padding: 0 6px 0 12px; border-color: transparent; }
   body.topic-page[data-level] .dots { height: 46px; padding: 0 6px; gap: 0; background: var(--panel); border: 1px solid var(--edge); box-shadow: var(--shadow); backdrop-filter: blur(14px); }
-  .topic-page .dot { width: 18px; } .topic-page .dot-quiz { width: 28px; height: 28px; }
+  .topic-page .dot { width: 18px; } .topic-page .dot[aria-current] { width: 26px; } .topic-page .dot-quiz { width: 28px; height: 28px; }
   .topic-page .toast { bottom: 64px; }
   .topic-page .label { font-size: 12.500px; padding: 4px 9px 5px; } .topic-page .label small { font-size: 11.500px; }
   body.topic-page[data-level="1"] .label { font-size: 15px; }
