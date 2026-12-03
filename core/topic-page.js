@@ -2,7 +2,7 @@
 // Narration, the per-step Deep dive, and doors to the article (core/reader.js) and the Quiz (core/quiz.js).
 // Address: topic.html?t=<topic-id>&level=1|2|3&step=<step-id>|quiz&lang=<code>   (+ shot=1 for screenshots)
 import { Stage } from './stage.js';
-import { content, initContent, loadContent, setLanguage, ui, format, num, missing, sentences, pick } from './content.js';
+import { content, initContent, loadContent, setLanguage, ui, format, num, missing, sentences, pick, timeOfDay, dayOfYearName } from './content.js';
 import { prefs, savePrefs } from './prefs.js';
 import { Narrator } from './narration.js';
 import { spokenStepText } from './fingerprint.js';
@@ -30,7 +30,7 @@ let dom = {}, building = 0, autoTimer = 0;
 function hostFor(level) {
   const T = (kind, key, p) => { const s = pick(page.texts, `levels.${level}.${kind}.${key}`); return typeof s === 'string' ? format(s, p) : missing(`${topicId}:levels.${level}.${kind}.${key}`); };
   return {
-    accent: page.topic.accent, text: T, num,
+    accent: page.topic.accent, text: T, num, clock: timeOfDay, dayName: dayOfYearName,
     mediaUrl: (file) => new URL(`../topics/${topicId}/media/${file}`, import.meta.url).href,
     control: (spec) => makeControl(spec, (k, p) => T('strings', k, p)),
     readout: (spec) => {

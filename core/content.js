@@ -196,6 +196,12 @@ export function sentences(text) {
 const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };
 export const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ESC[c]);
 
+/** A time of day from hours (14.5 -> "14:30"), written in the language's own way. */
+export function timeOfDay(hours) {
+  const h = ((hours % 24) + 24) % 24;
+  return new Intl.DateTimeFormat(locale(), { hour: '2-digit', minute: '2-digit', timeZone: 'UTC' }).format(new Date(Date.UTC(2023, 0, 1) + Math.round(h * 60) * 60000));
+}
+
 /** A date of a non-leap year from its day number (1…365), written in the language's own way. */
 export function dayOfYearName(n) {
   const d = new Date(Date.UTC(2023, 0, Math.round(n)));

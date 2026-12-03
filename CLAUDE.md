@@ -102,7 +102,7 @@ export default function build(L) {            // may be async
 | `L.hotspot(anchor, { r, name, onPick })` | a tap target over the scene (a real button). The quiz creates them from `targets` |
 | `L.control(spec)` | Simulation control in the panel; create it in `enter()`. `{ id, kind: 'range', label, min, max, step, value, show: (v) => text, onInput: (v) => … }`, `{ kind: 'choice', label, value, options: [{ value, label }] }`, `{ kind: 'button' | 'toggle', label, icon }`. Returns `{ value, set(v) }` |
 | `L.readout({ label })` → `{ set(text) }`, `L.widget(element)` | a labelled value and a custom element (for example an SVG chart) in the panel |
-| `L.t(key, params)`, `L.num(x, digits)`, `L.media(file)` | string by key, number in the language's format, URL of a file in the topic's `media/` |
+| `L.t(key, params)`, `L.num(x, digits)`, `L.clock(hours)`, `L.dayName(dayOfYear)`, `L.media(file)` | string by key; number, time of day ("14:30") and date ("21 June") in the language's format; URL of a file in the topic's `media/` |
 | `L.env(name, { …overrides, dur })`, `L.envSet(values)`, `L.envState`, `L.sunFrom(x, y, z, dur)`, `L.sunDir`, `L.shadowCenter`, `L.shadowSize`, `L.lights` | sky, light, fog, shadows (`styles/environment.js`). `duskSky(elevation)` gives the values of a real sky for a Sun height in degrees |
 
 ### Assets

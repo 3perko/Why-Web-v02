@@ -80,6 +80,10 @@ class Level {
   /** A run-time string of this level: content key levels.<n>.strings.<key>. */
   t(key, params) { return this.host.text ? this.host.text('strings', key, params) : ''; }
   num(x, digits) { return this.host.num ? this.host.num(x, digits) : String(x); }
+  /** A time of day from hours, e.g. clock(14.5) -> "14:30" in the language's format. */
+  clock(hours) { return this.host.clock ? this.host.clock(hours) : ''; }
+  /** A date from the day of the year (1…365), e.g. dayName(172) -> "21 June". */
+  dayName(n) { return this.host.dayName ? this.host.dayName(n) : ''; }
   /** URL of a file in the topic's media directory (level 3 only). */
   media(file) { return this.host.mediaUrl ? this.host.mediaUrl(file) : file; }
 
