@@ -1,6 +1,7 @@
 // Screenshots of every step of a topic, with a check of the browser console.
 //   node tools/shots.mjs <topic-id>            every step of every level, English, desktop
-//   node tools/shots.mjs index                 the catalogue page (add --levels=1,2,3 for its three themes)
+//   node tools/shots.mjs index                 the catalogue page in its three themes; --sections also scrolls through
+//                                              the levels, the categories, the footer and a search (--query=sun)
 // Options:
 //   --levels=1,3        --steps=spin,clock      --lang=en,sk,de     --mobile (390×844 phone)     --size=1280x800
 //   --quiz              also every quiz question                    --article   also the deep-dive article
@@ -45,6 +46,20 @@ async function shoot(page, url, file, label) {
   for (const b of bad) console.log('    ' + b);
 }
 
+/** The catalogue page below its first screen: the levels, the category grid, the footer and two searches. */
+async function sections(page, dir, lv) {
+  const snap = async (name) => { await browser.sleep(live ? 1200 : 350); writeFileSync(join(dir, `index-l${lv}-${name}.png`), await page.screenshot()); count++; };
+  const scrollTo = (sel, dy = 0) => page.eval(`(() => { const e = document.querySelector(${JSON.stringify(sel)}); scrollTo(0, e.getBoundingClientRect().top + scrollY + ${dy}); })()`);
+  const type = (q) => page.eval(`(() => { const i = document.querySelector('#search'); i.focus(); i.value = ${JSON.stringify(q)}; i.dispatchEvent(new Event('input', { bubbles: true })); })()`);
+  await scrollTo('.about', -40); await snap('2-levels');
+  await scrollTo('.browse', 40); await snap('3-categories');
+  await scrollTo('.cat-grid', height * .9); await snap('4-categories');
+  await page.eval('scrollTo(0, document.documentElement.scrollHeight)'); await snap('5-footer');
+  await page.eval('scrollTo(0, 0)');
+  for (const [name, q] of [['found', opt('query', 'e')], ['nothing', 'qwzzk']]) { await type(q); await snap(`6-search-${name}`); await type(''); await browser.sleep(150); await page.eval('scrollTo(0, 0)'); }
+  for (const p of page.problems.splice(0)) { console.log('    ' + p); problems++; }
+}
+
 try {
   const page = await browser.newPage({ width, height, scale: mobile ? 2 : 1, mobile });
   const size = mobile ? 'mobile' : `${width}x${height}`;
@@ -52,7 +67,10 @@ try {
     const dir = join(outRoot, target, lang, size + (live ? '-live' : ''));
     const common = `lang=${lang}${live ? '' : '&shot=1'}`;
     if (target === 'index' || target === 'glossary') {
-      for (const lv of levels) await shoot(page, `${base}${target}.html?${common}&level=${lv}`, join(dir, `${target}-l${lv}.png`), `${target} · ${lang} · level ${lv}`);
+      for (const lv of levels) {
+        await shoot(page, `${base}${target}.html?${common}&level=${lv}`, join(dir, `${target}-l${lv}.png`), `${target} · ${lang} · level ${lv}`);
+        if (flag('sections') && target === 'index') await sections(page, dir, lv);
+      }
       continue;
     }
     const topic = (await import(pathToFileURL(join(ROOT, 'topics', target, 'topic.js')).href)).default;
