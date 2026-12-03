@@ -1,0 +1,8 @@
+{
+  "note": "The languages the portal offers. Adding one needs only an entry here and a directory content/<code>/ (see README).",
+  "languages": [
+    { "code": "en", "name": "English" },
+    { "code": "sk", "name": "Slovenčina" },
+    { "code": "de", "name": "Deutsch" }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "brand": "Why?",
+  "tagline": "An encyclopedia you can turn in your hands",
+  "loading": "Setting the scene…",
+  "close": "Close",
+  "nav": {
+    "home": "All topics",
+    "skip": "Skip to the text"
+  },
+  "error": {
+    "topic": "This topic could not be opened."
+  },
+  "level": {
+    "label": "Level",
+    "switch": "Level {n}: {name}, {age}",
+    "1": { "name": "Picture book", "age": "ages 3–6", "blurb": "A story to watch and listen to together." },
+    "2": { "name": "Explorer", "age": "ages 7–15", "blurb": "How it works, with models you can try." },
+    "3": { "name": "In depth", "age": "16 and up", "blurb": "The mechanism, the numbers and the history." }
+  },
+  "step": {
+    "count": "Step {i} of {n}",
+    "goto": "Step {i}: {title}",
+    "next": "Next",
+    "previous": "Previous step",
+    "nav": "Steps"
+  },
+  "deep": {
+    "title": "Deep dive",
+    "parentGuide": "Parent guide",
+    "openArticle": "Read the article",
+    "openGuide": "Read the whole guide"
+  },
+  "narration": {
+    "title": "Reading aloud",
+    "listen": "Listen",
+    "pause": "Pause",
+    "resume": "Continue",
+    "voice": "Voice",
+    "speed": "Speed",
+    "slower": "Slower",
+    "normal": "Normal",
+    "faster": "Faster",
+    "auto": "Read each step aloud",
+    "cont": "Go on to the next step by itself",
+    "noVoice": "This device has no voice for {language}. The text stays on screen.",
+    "noVoiceShort": "No voice on this device"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "labels": "Labels in the scene",
+    "private": "Your settings and quiz results stay in this browser. Nothing is sent anywhere."
+  },
+  "hint": {
+    "rotate": "Drag the scene to look around."
+  },
+  "quiz": {
+    "title": "Quiz",
+    "count": "Quiz · question {i} of {n}",
+    "options": "Answers",
+    "next": "Next question",
+    "finish": "Finish",
+    "again": "Try again",
+    "right": "Right!",
+    "notQuite": "Not quite.",
+    "tapHint": "Tap the answer in the picture.",
+    "estimate": {
+      "label": "Your estimate",
+      "check": "Check my estimate",
+      "close": "Close! It is about {answer} {unit}.",
+      "far": "It is about {answer} {unit}."
+    },
+    "done": {
+      "title": "That was the quiz",
+      "title1": "Well done!",
+      "text1": "You know why we have day and night. Shall we play again?",
+      "score": "{right, plural, =0 {None of the {total} answers was right first time. The explanations are the point: try again.} one {You got # of {total} right first time.} other {You got # of {total} right first time.}}",
+      "nextLevel": "Go deeper: {name}"
+    }
+  },
+  "glossary": {
+    "title": "Glossary",
+    "inTopic": "Words in this topic"
+  },
+  "sources": {
+    "title": "Sources",
+    "further": "Further reading",
+    "imagery": "Imagery"
+  },
+  "related": {
+    "title": "Related topics"
+  },
+  "catalogue": {
+    "soon": "Coming soon"
+  }
+}

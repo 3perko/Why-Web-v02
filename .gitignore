@@ -1,0 +1,5 @@
+# screenshots are reviewed, not committed
+/shots/
+node_modules/
+.DS_Store
+Thumbs.db

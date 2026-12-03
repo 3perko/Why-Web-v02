@@ -1,0 +1,29 @@
+{
+  "name": "English",
+  "locale": "en-GB",
+  "voices": ["en-GB", "en"],
+  "fonts": { "l1": "Baloo 2", "l2": "Nunito", "l3": "Inter", "reading": "Source Serif 4", "brand": "Fraunces" },
+  "subsets": ["latin", "greek"],
+  "narration": { "rate": { "1": 0.86, "2": 0.95, "3": 1 } },
+  "pronunciation": [
+    ["km/h", "kilometres per hour"],
+    ["m/s", "metres per second"],
+    ["(\\d)\\s?°", "$1 degrees"],
+    ["(\\d)\\s?km\\b", "$1 kilometres"],
+    ["(\\d)\\s?cm\\b", "$1 centimetres"],
+    ["(\\d)\\s?kg\\b", "$1 kilograms"],
+    ["(\\d)\\s?ms\\b", "$1 milliseconds"],
+    ["(\\d)\\s?h\\b", "$1 hours"],
+    ["(\\d)\\s?min\\b", "$1 minutes"],
+    ["(\\d)\\s?s\\b", "$1 seconds"],
+    ["(\\d)\\s?m\\b", "$1 metres"],
+    ["−", " minus "],
+    ["×", " times "],
+    ["·", " "],
+    ["φ", "phi"],
+    ["δ", "delta"],
+    ["ω", "omega"],
+    ["\\bBCE\\b", "before the common era"],
+    ["\\bCE\\b", "of the common era"]
+  ]
+}

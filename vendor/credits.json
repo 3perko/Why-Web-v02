@@ -1,0 +1,16 @@
+{
+  "note": "Third-party code and fonts served from this repository. Nothing is loaded from another host at run time.",
+  "code": [
+    {
+      "name": "three.js",
+      "version": "0.187.0",
+      "directory": "vendor/three/",
+      "origin": "https://registry.npmjs.org/three/-/three-0.187.0.tgz",
+      "author": "three.js authors (https://threejs.org)",
+      "licence": "MIT (vendor/three/LICENSE)",
+      "retrieved": "2026-12-03",
+      "files": "build/three.module.js, build/three.core.js and, from examples/jsm/: controls/OrbitControls.js, environments/RoomEnvironment.js, geometries/RoundedBoxGeometry.js, utils/BufferGeometryUtils.js, postprocessing/{EffectComposer,RenderPass,UnrealBloomPass,OutputPass,ShaderPass,Pass,MaskPass}.js, shaders/{CopyShader,LuminosityHighPassShader,OutputShader}.js. Copied unchanged with their relative paths, so the add-ons' own imports keep working."
+    }
+  ],
+  "fonts": "See fonts/fonts.json: every family is listed there with its origin, authors, licence and retrieval date."
+}

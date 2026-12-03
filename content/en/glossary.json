@@ -1,0 +1,129 @@
+{
+  "terms": {
+    "axis": {
+      "term": "Axis",
+      "l2": "The imaginary straight line through the middle of a spinning object, around which it turns. The Earth's axis runs from the North Pole to the South Pole.",
+      "l3": "The straight line about which a body rotates; points on it are not carried round by the rotation. The Earth's axis passes through the geographic poles and is inclined by 23.44° to the perpendicular to the orbital plane. It keeps an almost fixed direction in space and drifts only slowly, in a precession with a period of about 26,000 years."
+    },
+    "rotation": {
+      "term": "Rotation",
+      "l2": "The turning of an object around its own axis, like a spinning top. The Earth's rotation gives us day and night.",
+      "l3": "The motion of a body about an axis that passes through it, as distinct from revolution around another body. The Earth rotates eastwards once in 86,164.09 s relative to the stars, an angular velocity of 7.292 × 10⁻⁵ rad/s, which gives a speed of 465 m/s at the equator."
+    },
+    "orbit": {
+      "term": "Orbit",
+      "l2": "The path that one body follows around another in space, held there by gravity. The Earth needs one year for its orbit around the Sun.",
+      "l3": "The path of a body moving under the gravity of another; for two bodies it is an ellipse with their common centre of mass at one focus. Kepler's third law links its period T to its semi-major axis a: T² = 4π²a³ / GM. The Earth's orbit has a mean radius of 149.6 million km and an eccentricity of 0.0167."
+    },
+    "equator": {
+      "term": "Equator",
+      "l2": "The imaginary circle around the middle of a planet, halfway between its two poles. It divides the Earth into a northern half and a southern half.",
+      "l3": "The great circle on a rotating body that lies in the plane perpendicular to its axis, at latitude 0°. The Earth's equator is 40,075 km long, and a point on it moves at 465 m/s because of the rotation. Its projection onto the sky is the celestial equator."
+    },
+    "pole": {
+      "term": "Pole",
+      "l2": "One of the two points where the axis of a planet comes out of its surface. The Earth has a North Pole and a South Pole.",
+      "l3": "Either of the two points where the rotation axis of a body meets its surface, at latitude +90° and −90°. The geographic poles are distinct from the magnetic poles, where the magnetic field is vertical and which move from year to year. Seen from a geographic pole, the Sun circles almost parallel to the horizon and stays up for about half the year."
+    },
+    "hemisphere": {
+      "term": "Hemisphere",
+      "l2": "Half of a ball. The equator divides the Earth into a northern hemisphere and a southern hemisphere.",
+      "l3": "Half of a sphere, bounded by a great circle. The equator separates the northern and southern hemispheres of the Earth, which have opposite seasons; the meridians of 0° and 180° separate the eastern and western hemispheres. At any moment the Sun lights one hemisphere of a planet, its day side."
+    },
+    "latitude": {
+      "term": "Latitude",
+      "l2": "A number that tells how far north or south of the equator a place lies, measured in degrees. The equator has 0° and the poles have 90°.",
+      "l3": "The angular distance of a place north or south of the equator, from 0° to 90°, symbol φ. It equals the altitude of the celestial pole above the horizon, and one degree of latitude corresponds to about 111 km on the ground. Latitude sets the yearly range of day length and the height of the Sun at noon."
+    },
+    "longitude": {
+      "term": "Longitude",
+      "l2": "A number that tells how far east or west a place lies, measured in degrees from the line that runs through Greenwich in London.",
+      "l3": "The angle between the meridian of a place and the prime meridian through Greenwich, measured east or west from 0° to 180°, symbol λ. Because the Earth turns 15° per hour, a difference of 1° in longitude is a difference of 4 minutes in local solar time. On the ground one degree of longitude spans about 111 km × cos φ, where φ is the latitude."
+    },
+    "meridian": {
+      "term": "Meridian",
+      "l2": "An imaginary line on the Earth's surface that runs from the North Pole to the South Pole. All places on the same meridian have noon at the same moment.",
+      "l3": "A half great circle on the Earth's surface that joins the two poles; all its points share one longitude. The local celestial meridian is the corresponding circle in the sky, through the zenith and the celestial poles; the Sun crosses it at local apparent noon, when it stands highest. The prime meridian, longitude 0°, passes through Greenwich."
+    },
+    "terminator": {
+      "term": "Terminator",
+      "l2": "The line between the lit side and the dark side of a planet or a moon. On the Earth it runs through the places where the Sun is just rising or setting.",
+      "l3": "The boundary between the illuminated and the dark hemisphere of a planet or moon; for a distant light source it is close to a great circle. On the Earth it moves westwards at about 1,670 km/h × cos φ (φ = latitude) and is blurred by the atmosphere into a band of twilight. On the airless Moon it is sharp, and the low sunlight along it casts long shadows."
+    },
+    "twilight": {
+      "term": "Twilight",
+      "l2": "The time before sunrise and after sunset when the sky is still partly light, although the Sun is below the horizon.",
+      "l3": "The interval during which the Sun is below the horizon but the upper atmosphere still scatters its light down to the ground. It is divided by the angle of the Sun's centre below the horizon: civil twilight to 6°, nautical twilight to 12°, astronomical twilight to 18°. Its duration increases with latitude, from about 21 minutes of civil twilight at the equator to the whole night at high latitudes in summer."
+    },
+    "time-zone": {
+      "term": "Time zone",
+      "l2": "A region in which all clocks show the same time. Neighbouring zones usually differ by one hour, so that noon everywhere comes when the Sun is high in the sky.",
+      "l3": "A region that keeps one uniform civil time, defined as a fixed offset from UTC. Ideal zones would each be 15° of longitude wide, because the Earth turns 15° per hour, but real boundaries follow political borders. The offsets in use range from UTC−12 to UTC+14, and some include half or quarter hours."
+    },
+    "utc": {
+      "term": "UTC (Coordinated Universal Time)",
+      "l2": "The standard time of the whole world, kept by very precise atomic clocks. Every country sets its clocks a fixed number of hours ahead of UTC or behind it.",
+      "l3": "Coordinated Universal Time, the basis of civil time worldwide since 1972. It advances in SI seconds counted by atomic clocks and is kept within 0.9 s of UT1, the time given by the Earth's rotation angle, by the insertion of leap seconds. It corresponds closely to mean solar time on the prime meridian."
+    },
+    "solar-day": {
+      "term": "Solar day",
+      "l2": "The time from one noon, when the Sun is highest in the sky, to the next noon. On average it lasts 24 hours.",
+      "l3": "The interval between two successive passages of the Sun across the same meridian. The true solar day varies through the year by up to about half a minute, because the orbit is elliptical and the axis is tilted. Its yearly average, the mean solar day, is 86,400 s, which is 3 min 56 s longer than the sidereal day."
+    },
+    "sidereal-day": {
+      "term": "Sidereal day",
+      "l2": "The time the Earth needs to turn once when measured against the distant stars: 23 hours and 56 minutes. It is about 4 minutes shorter than the day our clocks use.",
+      "l3": "The rotation period of the Earth relative to the stars (strictly, relative to the equinox): 23 h 56 min 4.09 s, or 86,164.09 s. It is 3 min 56 s shorter than the mean solar day, because the Earth's orbital motion shifts the direction to the Sun by about 1° per day. A year contains one more sidereal day than solar days."
+    },
+    "axial-tilt": {
+      "term": "Axial tilt",
+      "l2": "The angle by which the axis of a planet leans, compared with standing upright on the path around its star. The Earth's tilt is about 23 degrees, and it causes the seasons.",
+      "l3": "The angle between the rotation axis of a planet and the perpendicular to its orbital plane, also called obliquity. For the Earth it is 23.44°, and it varies between about 22.1° and 24.5° in a cycle of roughly 41,000 years. It causes the seasons and fixes the latitudes of the tropics (23.44°) and the polar circles (66.56°)."
+    },
+    "declination": {
+      "term": "Declination",
+      "l2": "A number that tells how far north or south of the sky's equator the Sun or a star stands, measured in degrees. It works like latitude, but in the sky.",
+      "l3": "The angular distance of a celestial object north (+) or south (−) of the celestial equator, symbol δ; the counterpart of latitude on the sky. The Sun's declination varies through the year between +23.44° and −23.44°. It equals the latitude at which the Sun passes overhead at noon on that day."
+    },
+    "solstice": {
+      "term": "Solstice",
+      "l2": "One of two days in the year, in June and in December, when the noon Sun reaches its highest or its lowest point of the year. These are the longest and the shortest days.",
+      "l3": "Either of the two moments in the year when the Sun's declination reaches an extreme: +23.44° around 21 June and −23.44° around 21 December. The June solstice brings the longest day to the northern hemisphere and the shortest to the southern; in December it is the reverse. Near a solstice the length of the day changes very slowly."
+    },
+    "equinox": {
+      "term": "Equinox",
+      "l2": "One of two days in the year, in March and in September, when the Sun stands directly above the equator. Day and night are then almost equally long everywhere on Earth.",
+      "l3": "Either of the two moments in the year, around 20 March and 22 or 23 September, when the Sun crosses the celestial equator and its declination is 0°. The terminator then passes through both poles, and the Sun rises due east and sets due west everywhere. Daylight on that date is slightly longer than 12 hours because of atmospheric refraction and the width of the solar disc."
+    },
+    "refraction": {
+      "term": "Refraction",
+      "l2": "The bending of light when it passes from one transparent material into another, for example from air into water. It makes a straw in a glass of water look broken.",
+      "l3": "The change in direction of a wave when its speed changes on passing from one medium into another, described by Snell's law: n₁ · sin θ₁ = n₂ · sin θ₂. Atmospheric refraction bends light from the sky towards the ground, so that objects appear higher than they are: by about 34′ (0.57°) at the horizon, decreasing to zero at the zenith."
+    },
+    "tidal-friction": {
+      "term": "Tidal friction",
+      "l2": "The slow braking of a planet's spin by the tides that a moon raises on it. Because of tidal friction, days on Earth are becoming very slightly longer.",
+      "l3": "The loss of energy in the tides that one body raises on another, which transfers angular momentum between rotation and orbit. On the Earth, the tides raised by the Moon lengthen the day by about 2.3 ms per century (1.78 ms observed, after other effects) and move the Moon away by 3.83 cm per year. The end state is tidal locking, in which a body always turns the same face to its partner, as the Moon already does."
+    },
+    "leap-second": {
+      "term": "Leap second",
+      "l2": "An extra second that is sometimes added to the world's clocks. It is needed because the Earth does not turn perfectly evenly, and clocks would otherwise slowly drift away from the Sun.",
+      "l3": "A one-second adjustment applied to UTC at the end of June or December to keep it within 0.9 s of UT1, the time given by the Earth's rotation. Twenty-seven leap seconds were inserted between 1972 and the end of 2016, all of them positive. In 2022 the General Conference on Weights and Measures decided to enlarge the permitted difference by 2035, which will end the practice in its present form."
+    },
+    "foucault-pendulum": {
+      "term": "Foucault pendulum",
+      "l2": "A heavy weight that swings on a very long wire. The direction of its swing slowly turns during the day, which shows that the Earth is rotating beneath it.",
+      "l3": "A pendulum that is free to swing in any vertical plane, first shown in public by Léon Foucault in Paris in 1851. Relative to the ground, its plane of swing turns at 15° × sin φ per hour (φ = latitude): once per sidereal day at the poles and not at all at the equator, clockwise in the northern hemisphere and anticlockwise in the southern. It demonstrates the Earth's rotation without any reference to the sky."
+    },
+    "geostationary-orbit": {
+      "term": "Geostationary orbit",
+      "l2": "A path high above the equator on which a satellite circles the Earth exactly as fast as the Earth turns. Seen from the ground, the satellite seems to stand still in the sky.",
+      "l3": "The circular orbit in the plane of the equator whose period equals the Earth's rotation period of 86,164 s. Kepler's third law gives its radius as 42,164 km from the Earth's centre, an altitude of 35,786 km; a satellite there moves at 3.07 km/s and stays above one point of the equator. It is used for communications and weather satellites."
+    },
+    "circadian-rhythm": {
+      "term": "Circadian rhythm",
+      "l2": "The inner clock of living things, which repeats about every 24 hours. It makes us sleepy at night and awake in the day, even without a watch.",
+      "l3": "A biological cycle of about 24 hours that is generated inside the organism and continues under constant conditions. In humans the central pacemaker lies in the suprachiasmatic nucleus of the hypothalamus; its free-running period averages about 24.2 hours, and it is synchronised to the solar day mainly by light. It governs sleep, body temperature and the release of hormones such as melatonin."
+    }
+  }
+}
