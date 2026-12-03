@@ -10,7 +10,7 @@ const ROOT = new URL('../', import.meta.url);
 
 /** Symbols and units are rewritten into words with the language's pronunciation list (content/<lang>/lang.json). */
 export function pronounce(text) {
-  let t = String(text);
+  let t = String(text).replace(/[­⁠]/g, '');   // soft hyphens and word joiners are for the eye only
   for (const [pattern, to] of content.meta.pronunciation || []) t = t.replace(new RegExp(pattern, 'gu'), to);
   return t.replace(/\s+/g, ' ').trim();
 }

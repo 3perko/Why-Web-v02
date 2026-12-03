@@ -5,6 +5,7 @@
   "fonts": { "l1": "Baloo 2", "l2": "Nunito", "l3": "Inter", "reading": "Source Serif 4", "brand": "Fraunces" },
   "subsets": ["latin", "latin-ext", "greek"],
   "narration": { "rate": { "1": 0.86, "2": 0.95, "3": 1 } },
+  "typography": { "keepWithNext": ["a", "i", "k", "o", "s", "u", "v", "z"] },
   "pronunciation": [
     ["km/h", "kilometrov za hodinu"],
     ["m/s", "metrov za sekundu"],
@@ -23,7 +24,7 @@
     ["φ", "fí"],
     ["δ", "delta"],
     ["ω", "omega"],
-    ["\\bpred n\\. l\\.", "pred naším letopočtom"],
-    ["\\bn\\. l\\.", "nášho letopočtu"]
+    ["\\bpred\\sn\\.\\sl\\.", "pred naším letopočtom"],
+    ["\\bn\\.\\sl\\.", "nášho letopočtu"]
   ]
 }

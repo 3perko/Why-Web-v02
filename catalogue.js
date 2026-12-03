@@ -7,7 +7,7 @@ export const categories = [
     { id: 'black-hole', emoji: '🕳️' }, { id: 'rocket', emoji: '🚀' },
   ] },
   { id: 'planet-earth', emoji: '🌍', accent: '#b8693f', topics: [
-    { id: 'volcano', emoji: '🌋' }, { id: 'earthquake', emoji: '🫨' },
+    { id: 'volcano', emoji: '🌋' }, { id: 'earthquake', emoji: '🏚️' },
     { id: 'crystals', emoji: '💎' }, { id: 'round-earth', emoji: '🙃' },
   ] },
   { id: 'water', emoji: '💧', accent: '#2f8fd3', topics: [

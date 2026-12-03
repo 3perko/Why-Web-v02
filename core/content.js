@@ -40,7 +40,22 @@ export async function loadContent(file) {
   // a translation that does not exist yet is not an error at run time: English shows instead
   const has = content.meta.files ? content.meta.files.includes(file) : true;
   const tr = has ? await loadJson(`content/${content.lang}/${file}`, { optional: true }) : null;
-  return merge(en, tr);
+  return typeset(merge(en, tr));
+}
+
+/**
+ * Typography a language asks for in lang.json. `typography.keepWithNext` lists short words that must not end a line
+ * (Slovak one-letter prepositions and conjunctions); the space after each becomes a no-break space, so translators
+ * need not type them.
+ */
+export function typeset(tree) {
+  const words = content.meta.typography?.keepWithNext;
+  if (!words?.length) return tree;
+  const re = new RegExp(`(^|[\\s(„‚«])(${words.join('|')}) (?=\\S)`, 'giu');
+  const bind = (s) => s.replace(re, '$1$2\u00a0').replace(re, '$1$2\u00a0');   // twice: two short words in a row
+  const walk = (x) => (typeof x === 'string' ? bind(x) : Array.isArray(x) ? x.map(walk)
+    : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, walk(v)])) : x);
+  return walk(tree);
 }
 
 function pickLanguage(langs) {
@@ -63,7 +78,7 @@ export async function initContent() {
   content.meta = enMeta; content.ui = enUi;
   if (content.lang !== SOURCE) {
     content.meta = await loadJson(`content/${content.lang}/lang.json`);     // settings stand alone: nothing is taken from English
-    content.ui = merge(enUi, await loadJson(`content/${content.lang}/ui.json`, { optional: true }));
+    content.ui = typeset(merge(enUi, await loadJson(`content/${content.lang}/ui.json`, { optional: true })));
   }
   document.documentElement.lang = content.lang;
   installFonts(fonts);
