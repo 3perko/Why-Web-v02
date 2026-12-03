@@ -75,6 +75,8 @@ function wireStage(stage) {
   stage.labelsOn = false;                                   // the hero is a picture, not a lesson
   stage.onFree = heroFree;
   new ResizeObserver(() => { stage.setFree(heroFree()); measure(); }).observe(dom.copy);
+  // a picture nobody sees is not drawn: the stage rests while the hero is scrolled away
+  if (!SHOT && 'IntersectionObserver' in window) new IntersectionObserver((list) => stage.run(list[list.length - 1].isIntersecting)).observe(dom.stage);
   // the canvas takes no pointer events (the page must scroll under a finger), so the pointer is handed to the scene from here:
   // level 1 characters glance towards it
   dom.hero.addEventListener('pointermove', (e) => {

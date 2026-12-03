@@ -258,7 +258,7 @@ function buildSettings() {
   n.ready.then(() => {
     const list = n.voices(), chosen = n.pick(prefs.narration);
     if (!list.length) voice.append(el('option', { text: ui('narration.noVoiceShort') }));
-    for (const v of list) voice.append(el('option', { value: v.voiceURI, selected: chosen && v.voiceURI === chosen.voiceURI, text: v.name.replace(/Microsoft |Google | Online \(Natural\)/g, '') }));
+    for (const v of list) voice.append(el('option', { value: v.voiceURI, selected: chosen && v.voiceURI === chosen.voiceURI, text: v.name.replace(/Microsoft |Google | \(Natural\)/g, '') }));   // "Online" stays in the name: such a voice sends the text away
     voice.disabled = !list.length;
   });
   const rate = el('select', { id: 'set-rate', onchange: (e) => { prefs.narration.rate = +e.target.value; savePrefs(); } },
@@ -358,20 +358,22 @@ function wireStage() {
   };
 }
 
+/** The topic cannot be shown (unknown topic, or a browser without WebGL): a plain message and the way home. */
+function fatal(e) {
+  console.error(e);
+  document.body.replaceChildren(el('main.fatal', el('a.brand', { href: 'index.html', html: brandMark(56) }), el('p', { text: ui('error.topic') }), el('a.action', { href: 'index.html', text: ui('nav.home') })));
+  document.documentElement.dataset.ready = '1';
+}
+
 async function boot() {
   await initContent();
   try {
     [page.topic, page.texts, page.catalogue] = await Promise.all([
       import(`../topics/${topicId}/topic.js`).then((m) => m.default), loadContent(`topics/${topicId}.json`), loadContent('catalogue.json')]);
-  } catch (e) {
-    console.error(e);
-    document.body.append(el('main.fatal', el('a.brand', { href: 'index.html', html: brandMark(56) }), el('p', { text: ui('error.topic') }), el('a.action', { href: 'index.html', text: ui('nav.home') })));
-    document.documentElement.dataset.ready = '1';
-    return;
-  }
+  } catch (e) { return fatal(e); }
   document.documentElement.style.setProperty('--accent', page.topic.accent);
   buildPage();
-  wireStage();
+  try { wireStage(); } catch (e) { return fatal(e); }               // no WebGL: say so instead of an empty page
   setDeep(params.get('deep') === '1' ? true : params.get('deep') === '0' ? false : prefs.deep);
   prefs.visited[topicId] = true;
   const level = [1, 2, 3].includes(+params.get('level')) ? +params.get('level') : prefs.level;

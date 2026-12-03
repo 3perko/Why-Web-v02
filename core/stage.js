@@ -280,7 +280,7 @@ export class Stage {
     });
     this.canvas.addEventListener('pointerleave', () => { if (this.cur) this.cur.pointer = null; });
     this.resize();
-    this.renderer.setAnimationLoop(() => this.frame());
+    this.running = false; this.run(true);
   }
 
   /** Builds a level: loads its render style, runs the scene builder once and keeps what it returns. */
@@ -327,6 +327,9 @@ export class Stage {
     }
     this.setFree(this.onFree ? this.onFree() : null);
   }
+
+  /** Stops or restarts drawing, for a stage that is out of sight (the hero of the catalogue page when it is scrolled away). */
+  run(on) { if (on !== this.running) { this.running = on; this.renderer.setAnimationLoop(on ? () => this.frame() : null); } }
 
   frame() {
     const now = performance.now(), dt = Math.min((now - this._last) / 1000, .1); this._last = now;

@@ -15,11 +15,12 @@ export function pronounce(text) {
   return t.replace(/\s+/g, ' ').trim();
 }
 
+// A voice on the device comes first: with it nothing leaves the device. An online voice sends the text to its maker
+// to be spoken, so it is used only when the device has no voice of the language, or when the reader picks it in the settings.
 function score(v) {
   let s = 0;
-  if (/natural|neural|online|premium|enhanced|wavenet/i.test(v.name)) s += 10;
-  if (/google/i.test(v.name)) s += 5;
-  if (v.localService === false) s += 3;
+  if (v.localService !== false) s += 100;
+  if (/natural|neural|premium|enhanced|wavenet/i.test(v.name)) s += 10;
   if (v.default) s += 1;
   return s;
 }

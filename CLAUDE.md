@@ -9,14 +9,15 @@ Use the vocabulary of `CONTEXT.md` (Level, Category, Topic, Step, Label, Simulat
 ```bash
 node tools/serve.mjs [port]                 # static server, http://localhost:8123 (file:// does not work: ES modules)
 node tools/shots.mjs <topic-id>             # screenshots of every step of every level into shots/ + console check
-node tools/shots.mjs <topic-id> --levels=3 --steps=daylight,proof --lang=en,sk,de --mobile --quiz --article --deep --live --wait=800 --out=dir
-node tools/shots.mjs index --levels=1,2,3   # the catalogue page in its three themes
-node tools/check.mjs                        # content and structure checks; must pass before a topic is called complete
-node tools/i18n.mjs …                       # translation jobs, import, back-translation, safeguard record (see README)
-node tools/search.mjs                       # rebuilds the search index of every language
+node tools/shots.mjs <topic-id> --levels=3 --steps=daylight,proof --lang=en,sk,de --mobile --size=1600x900 --quiz --article --deep --live --wait=800 --out=dir
+node tools/shots.mjs index --levels=1,2,3 [--sections --query=sun]   # the catalogue page in its three themes; --sections scrolls through it
+node tools/figure-shots.mjs <topic-id> [--lang=en,sk] [--only=top-view] [--mobile] [--long]   # every Deep dive figure, clipped
+node tools/check.mjs [--lang=sk] [--topic=<id>] [--quiet]   # content and structure checks; must pass before a topic is called complete
+node tools/i18n.mjs status | export | import | back | compare | record   # translation workflow and safeguard (README, "Translations")
+node tools/search.mjs                       # rebuilds content/<lang>/search.json; run it after any change of titles, steps or terms
 ```
 
-There are no unit tests and no linter. Verification = `check` passes + screenshots that somebody has **looked at** + a clean console. `shots.mjs` drives the Chrome or Edge installed on the machine over the DevTools protocol (no dependencies), starts its own server on a free port, and exits non-zero on any console error or warning, failed request or request to another host. A page reports that it is ready with `document.documentElement.dataset.ready = '1'`. `shot=1` in the address disables transitions and the loading veil, so changes to transitions and loading must also be checked with `--live`.
+There are no unit tests and no linter. Verification = `check` passes + screenshots that somebody has **looked at** + a clean console. Screenshots land in `shots/<target>/<lang>/<size>/` (not committed). `shots.mjs` drives the Chrome or Edge installed on the machine over the DevTools protocol (no dependencies), starts its own server on a free port, and exits non-zero on any console error or warning, failed request or request to another host. A page reports that it is ready with `document.documentElement.dataset.ready = '1'`. `shot=1` in the address disables transitions and the loading veil, so changes to transitions and loading must also be checked with `--live`.
 
 Address of one step: `topic.html?t=day-and-night&level=2&step=spin&lang=sk` (`step=quiz&q=2` = second quiz question, `view=article` opens the article, `deep=1` opens the per-step Deep dive, `fx=low` forces the weak-device path). Browser storage: one key, `why:v2` (`core/prefs.js`).
 
@@ -25,9 +26,10 @@ Address of one step: `topic.html?t=day-and-night&level=2&step=spin&lang=sk` (`st
 ```
 index.html, topic.html        the two pages; both only load a module from core/
 catalogue.js                  25 categories and their topics (id, emoji, accent, complete)
-core/                         stage.js (renderer, camera, level API), topic-page.js, catalogue-page.js, content.js (loader,
-                              placeholders, plurals, fonts), narration.js, quiz.js, reader.js (article, glossary pop-over, sources,
-                              related topics), figures.js, markup.js, places.js, prefs.js, fingerprint.js, dom.js, ui.css
+core/                         stage.js (renderer, camera, level API), topic-page.js + ui.css, catalogue-page.js + catalogue.css,
+                              content.js (loader, placeholders, plurals, fonts, typography), narration.js, quiz.js, reader.js (article,
+                              glossary pop-over, sources, related topics), search.js, figures.js, markup.js, places.js, prefs.js,
+                              fingerprint.js, dom.js
 styles/l1.js l2.js l3.js      render style of each level: palette, material factory, environments, tone mapping, render()
 styles/environment.js         sky dome, lights, fog and shadows shared by the styles
 assets/shared/                look-neutral helpers: util.js, shapes.js, landmass.js
@@ -37,10 +39,11 @@ topics/<id>/l1.js l2.js l3.js scene builder of each level (may be split into par
 topics/<id>/figures/<fig>.js  SVG figures of the Deep dive
 topics/<id>/sources.json      references;  topics/<id>/media/ + credits.json  third-party files of level 3
 content/languages.json        the languages offered
-content/<lang>/               lang.json, ui.json, catalogue.json, glossary.json, topics/<id>.json (+ safeguard records)
+content/<lang>/               lang.json, ui.json, catalogue.json, glossary.json, topics/<id>.json, search.json (generated);
+                              translations also .i18n.json (which English text each key was translated from) and *.safeguard.json
 audio/<lang>/<id>/            Recordings + manifest.json;  audio/index.json lists which exist
 fonts/ + fonts.json           vendored OFL fonts;  vendor/three/  vendored Three.js 0.187.0;  vendor/credits.json
-tools/                        serve, shots, check, i18n, search (+ lib/)
+tools/                        serve, shots, figure-shots, check, i18n, search (+ lib/)
 ```
 
 **Import rule (checked by `tools/check.mjs`):** a scene file `topics/<id>/l<n>*.js` and an Asset in `assets/l<n>/` may import only from `assets/l<n>/` of the same level, from `assets/shared/`, from `core/` and from `three`. Never across levels, never from `styles/`.
@@ -128,28 +131,45 @@ export default function build(L) {            // may be async
 - Text never goes into a texture or a canvas except through content keys and the language's font (`fontReady`, `fontFamily` in `core/content.js`).
 - Longitude and latitude on a sphere: `latLon(lat, lon, r)` in `assets/shared/util.js` (longitude 0 at +X, east towards −Z, matching an equirectangular texture on `THREE.SphereGeometry`).
 
+## The two pages
+
+**Topic page** (`core/topic-page.js`, `core/ui.css`). The scene fills the window; the text panel sits on the left. Three layouts, chosen by media queries that must stay in step between the CSS and the script:
+- *wide* (`WIDE`: at least 1340 × 560, landscape): at levels 2 and 3 the Simulation controls leave the panel and dock as a card on the right (`aside.sim-dock`, `--dock-w`); the camera is centred in what panel and dock leave free (`stage.onFree`).
+- *stacked* (`STACKED`: narrow or portrait): the scene on top, the panel below it, the step bar at the bottom edge. The panel scrolls; a fade at its lower edge (`.more-below`) says there is more.
+- *short landscape* (a phone on its side, `max-height: 500px`): panel beside the scene, everything smaller. The block at the end of `ui.css` undoes the stacked rules; `STACKED` in the script excludes this case in the same way.
+
+Theme colours are CSS variables set per level on `body[data-level]`; besides the obvious ones: `--line` (edges of form controls, 3:1 against the panel), `--term` (glossary underline), `--star-edge`, `--focus` and `--focus-halo` (the two-tone focus ring). Things the page offers other modules: `page.keepFocus(was, heading)` (focus survives re-rendering, otherwise it goes to the heading), `page.announce(text)` (the polite live region), `page.atQuestion(i)` (the quiz question in the address, `q=N`). DOM order is reading order: skip link, bar, settings, panel, stage, dock, step bar.
+
+**Catalogue page** (`index.html`, `core/catalogue-page.js`, `core/catalogue.css`). A hero that shows the first step of the first Complete topic at the chosen level, drawn live by a `Stage` (built only when visible, resting while scrolled away, a static panel without WebGL); the level cards; the 25 categories from `catalogue.js`; search over `content/<lang>/search.json` (`core/search.js`: diacritics-insensitive, topics, step titles and Glossary terms). A topic that is not complete shows "coming soon" and is not a link.
+
 ## Content
 
-`content/en/` is the source. A translation directory has the same files; at run time each is merged over the English file key by key, so a missing key shows English (and `check` reports it).
+`content/en/` is the source. A translation directory has the same files; at run time each is merged over the English file key by key, so a missing key shows English (and `check` reports it). `lang.json` is the exception: it stands alone in every language and nothing is inherited from English.
 
-- `lang.json`: `name`, `locale` (number and date format), `voices` (BCP 47 prefixes for the Browser voice), `fonts` (family per role: `l1`, `l2`, `l3`, `reading`, `brand`), `subsets` (of `fonts/fonts.json`), `narration.rate` per level, `pronunciation` (regular expression → spoken words).
+- `lang.json`: `name`, `locale` (number and date format), `voices` (BCP 47 prefixes for the Browser voice), `fonts` (family per role: `l1`, `l2`, `l3`, `reading`, `brand`), `subsets` (of `fonts/fonts.json`), `narration.rate` per level, `pronunciation` (regular expression → spoken words), `typography.keepWithNext` (short words that must not end a line, e.g. Slovak one-letter prepositions; the core binds them to the next word when texts are loaded, so translators do not type those no-break spaces).
 - `ui.json`: interface texts, `ui('quiz.next')`. `catalogue.json`: category names and blurbs, topic titles. `glossary.json`: `terms.<id> = { term, l2, l3 }`.
 - `topics/<id>.json`: `title`, `short`, `levels.<n>.steps.<step-id> = { title, text, alt, deep, say? }`, `levels.<n>.labels`, `levels.<n>.strings`, `levels.<n>.article = { title, lead, body }`, `levels.<n>.quiz.<question-id>`, `figures.<figure-id> = { caption, alt, …texts }`.
 - Placeholders and plurals: `"{city} · {time}"`, `"{n, plural, one {# hour} few {…} other {# hours}}"` (`format()` in `core/content.js`, `Intl.PluralRules`). Numbers through `num()`. Never build a sentence by concatenation.
 - Long texts (Deep dive, article) use the small markup of `core/markup.js`: blank line = new block, `## Heading`, `### Sub-heading`, `- item`, `1. item`, `> call-out`, `= formula`, `| a | b |` table, `**strong**`, `*emphasis*`, `[[term-id|shown text]]`, `{{fig:figure-id}}` on its own line, `[^source-id]`.
 - Which quiz answer is right is in `topic.js`, never in a content file.
 - Sentences are split with `Intl.Segmenter`; never assume words are separated by spaces, never size anything by character count.
+- Typography lives in the texts: a no-break space (U+00A0) between a number and its unit and inside dates and eras ("29.\u00a0Juni", "pred\u00a0n.\u00a0l."), a word joiner (U+2060) after the hyphen of "16-krát" / "366-mal" so that the number stays with its word. Labels additionally keep "number unit" and "° N" together (`bindUnits` in `core/stage.js`). The vendored font subsets have no glyph for U+2011, superscripts, subscripts, ≈ or →: those fall back to a system font (`check` warns).
+- After editing an English text, the translations of that key are *stale* until they are imported again; after editing any translated text its safeguard record is *outdated* until the safeguard is run again for it. `node tools/i18n.mjs status` shows both, `check` fails on them for a Complete topic.
+
+### Translations and the safeguard
+
+`node tools/i18n.mjs`: `export <lang> <file>` writes a job (key, context, English) for the translator; `import` validates each text (placeholders, plural categories of the language, markup ids, line breaks) and records the English fingerprint in `.i18n.json`; `back` writes a job **without English** for an independent back-translator; `compare` pairs the original with the back-translation; `record … --apply` writes the corrections and the record `content/<lang>/<file>.safeguard.json` (`status: passed` only when every finding is fixed; it stores a fingerprint of every translated text, so later edits show as outdated). The back-translator must be a fresh instance that has not seen the English and is told not to look for it; the comparison reviewer sees both. A missing or outdated record of a topic file is an error in `check`. Details and the exact file formats: README, "Translations".
 
 ### Figures
 
-`topics/<id>/figures/<figure-id>.js` exports `default function draw(f)` and returns SVG markup with a `viewBox`. `f.text(x, y, 'key', { anchor, size, weight, fill, width, valign, halo })` draws a text from `figures.<figure-id>.<key>` (wrapped by measuring in the real font), `f.t(key, params)` returns the string, `f.arrow(x1, y1, x2, y2, opts)`, `f.arc(cx, cy, r, a0, a1)`, `f.polar(cx, cy, r, a)`, `f.num()`. Colours are the theme's CSS variables in `f.c`: `ink, muted, line, paper, sun, day, night, earth, land, accent, warm, cool, good`; a figure appears in a light theme (levels 1 and 2) and in a dark one (level 3), so never hard-code ink or paper.
+`topics/<id>/figures/<figure-id>.js` exports `default function draw(f)` and returns SVG markup with a `viewBox`. `f.text(x, y, 'key', { anchor, size, weight, fill, width, valign, halo })` draws a text from `figures.<figure-id>.<key>` (wrapped by measuring in the real font), `f.t(key, params)` returns the string, `f.measure(key, opts)` its size, `f.svg(w, h, body)` wraps the result, `f.id(name)` gives a document-unique id (gradients, clips), `f.line`, `f.arrow(x1, y1, x2, y2, opts)`, `f.arcArrow(cx, cy, r, a0, a1, opts)`, `f.head(x, y, angle)`, `f.arc(cx, cy, r, a0, a1)`, `f.sector(cx, cy, r, a0, a1, r0)`, `f.polar(cx, cy, r, a)`, `f.num()`; texts take `rotate` and `opacity`. A figure is narrow on a phone (the panel is about 350 px wide): keep text at 13 px or more in a 440 px wide drawing, and look at `node tools/figure-shots.mjs <topic> --mobile` and `--long` (labels 40 % longer, the room translations need). Colours are the theme's CSS variables in `f.c`: `ink, muted, line, paper, sun, day, night, earth, land, accent, warm, cool, good`; a figure appears in a light theme (levels 1 and 2) and in a dark one (level 3), so never hard-code ink or paper.
 
 ### Narration and Recordings
 
-`core/narration.js`: a Recording whose stored fingerprint equals the fingerprint of the exact text shown is played; otherwise the Browser voice reads sentence by sentence. Slots: `l<level>-<step-id>` (text = `spokenStepText()` in `core/fingerprint.js`), `l1-quiz-<question-id>` and `…-right` / `…-wrong`. `audio/<lang>/<topic-id>/manifest.json` = `{ recordings: { '<slot>': { file, fingerprint, voice: 'human' | 'generated', sentences?: [start times] } } }`, and `audio/index.json` lists the topics that have a manifest per language (so that a missing manifest is never requested). A Recording made from an older text is stale: the page falls back to the Browser voice and `check` reports it.
+`core/narration.js`: a Recording whose stored fingerprint equals the fingerprint of the exact text shown is played; otherwise the Browser voice reads sentence by sentence. A voice installed on the device is preferred: an online voice (`localService === false`) sends the text to its maker, so it is used only when the device has no voice of the language or the reader picks it in the settings. Slots: `l<level>-<step-id>` (text = `spokenStepText()` in `core/fingerprint.js`), `l1-quiz-<question-id>` and `…-right` / `…-wrong`. `audio/<lang>/<topic-id>/manifest.json` = `{ recordings: { '<slot>': { file, fingerprint, voice: 'human' | 'generated', sentences?: [start times] } } }`, and `audio/index.json` lists the topics that have a manifest per language (so that a missing manifest is never requested). A Recording made from an older text is stale: the page falls back to the Browser voice and `check` reports it.
 
 ## Adding things
 
-- **A language:** an entry in `content/languages.json`, a directory `content/<code>/` with `lang.json` and translated files (`node tools/i18n.mjs`), then the translation safeguard and screenshots in that language. No code changes.
+- **A language:** an entry in `content/languages.json`, a directory `content/<code>/` with `lang.json` and translated files (`node tools/i18n.mjs`), then the translation safeguard, `node tools/search.mjs` and screenshots in that language (steps, figures, catalogue; desktop and phone). Agree a vocabulary first (terms of the Glossary, names of the levels, form of address per level, number format) and give it to every translator. No code changes.
 - **A topic:** `topics/<id>/` (topic.js, three scene files, figures, sources), `content/en/topics/<id>.json`, an entry in `catalogue.js` and `content/en/catalogue.json`; when it is a Complete topic (proposal, section 8) set `complete: true`.
-- After a change in `core/`, `styles/` or `assets/shared/`, take screenshots of all levels again.
+- After a change in `core/`, `styles/` or `assets/shared/`, take screenshots of all levels again; after a change of any text, run `node tools/search.mjs` and `node tools/check.mjs`.
