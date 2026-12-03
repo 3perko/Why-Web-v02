@@ -144,7 +144,7 @@ body[data-level="3"] .kicker { color: var(--accent); font-weight: 600; letter-sp
 .action { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1.500px solid var(--soft-2); background: var(--soft); color: var(--ink); font-weight: 700; font-size: 15px; text-decoration: none; transition: background .2s, transform .12s, border-color .2s; }
 .action:hover { background: var(--soft-2); }
 .action:active { transform: scale(.97); }
-.action.primary, .action.on { background: var(--primary); color: var(--on-primary); border-color: transparent; }
+.action.primary, .action.on, .action[aria-pressed="true"] { background: var(--primary); color: var(--on-primary); border-color: transparent; }
 .action.primary:hover { filter: brightness(1.06); }
 .deep-toggle .icon { transition: transform .25s; }
 .deep-toggle[aria-expanded="true"] .icon { transform: rotate(180deg); }
