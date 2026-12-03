@@ -1,0 +1,134 @@
+{
+  "brand": "Prečo?",
+  "tagline": "Encyklopédia, ktorú si môžeš poobracať v rukách",
+  "loading": "Pripravujeme scénu…",
+  "close": "Zavrieť",
+  "nav": {
+    "home": "Všetky témy",
+    "skip": "Preskočiť na text"
+  },
+  "error": {
+    "topic": "Túto tému sa nepodarilo otvoriť."
+  },
+  "level": {
+    "1": {
+      "name": "Obrázková knižka",
+      "age": "3 – 6 rokov",
+      "blurb": "Príbeh na spoločné pozeranie a počúvanie."
+    },
+    "2": {
+      "name": "Objaviteľ",
+      "age": "7 – 15 rokov",
+      "blurb": "Ako to funguje, s modelmi na vyskúšanie."
+    },
+    "3": {
+      "name": "Do hĺbky",
+      "age": "od 16 rokov",
+      "blurb": "Mechanizmus, čísla a história."
+    },
+    "label": "Stupeň",
+    "switch": "Stupeň {n}: {name}, {age}"
+  },
+  "step": {
+    "count": "Krok {i} z {n}",
+    "goto": "Krok {i}: {title}",
+    "next": "Ďalej",
+    "previous": "Predchádzajúci krok",
+    "nav": "Kroky"
+  },
+  "deep": {
+    "title": "Podrobnejšie",
+    "parentGuide": "Pre rodičov",
+    "openArticle": "Prečítať článok",
+    "openGuide": "Prečítať celý text pre rodičov"
+  },
+  "narration": {
+    "title": "Čítanie nahlas",
+    "listen": "Vypočuť",
+    "pause": "Pozastaviť",
+    "resume": "Pokračovať",
+    "voice": "Hlas",
+    "speed": "Rýchlosť",
+    "slower": "Pomalšie",
+    "normal": "Normálne",
+    "faster": "Rýchlejšie",
+    "auto": "Čítať každý krok nahlas",
+    "cont": "Automaticky prejsť na ďalší krok",
+    "noVoice": "Toto zariadenie nemá hlas pre jazyk {language}. Text zostáva na obrazovke.",
+    "noVoiceShort": "V tomto zariadení nie je hlas"
+  },
+  "settings": {
+    "title": "Nastavenia",
+    "language": "Jazyk",
+    "labels": "Popisky v scéne",
+    "private": "Tvoje nastavenia a výsledky kvízov zostávajú v tomto prehliadači. Nikam sa nič neodosiela."
+  },
+  "sim": {
+    "title": "Vyskúšaj si to"
+  },
+  "hint": {
+    "rotate": "Potiahni scénu a poobzeraj sa."
+  },
+  "quiz": {
+    "title": "Kvíz",
+    "count": "Kvíz · otázka {i} z {n}",
+    "options": "Odpovede",
+    "next": "Ďalšia otázka",
+    "finish": "Dokončiť",
+    "again": "Skúsiť znova",
+    "right": "Správne!",
+    "notQuite": "Nie celkom.",
+    "tapHint": "Ťukni na odpoveď v obrázku.",
+    "estimate": {
+      "label": "Tvoj odhad",
+      "check": "Skontrolovať môj odhad",
+      "close": "Si blízko! Je to asi {answer} {unit}.",
+      "far": "Je to asi {answer} {unit}."
+    },
+    "done": {
+      "title": "Kvíz máš za sebou",
+      "title1": "Výborne!",
+      "text1": "Všetky otázky máš za sebou. Zahráme sa ešte raz?",
+      "score": "{right, plural, =0 {Ani jedna z {total} odpovedí nebola správna na prvý pokus. Hlavné sú vysvetlenia: skús to ešte raz.} one {Na prvý pokus máš správne # z {total} odpovedí.} few {Na prvý pokus máš správne # z {total} odpovedí.} other {Na prvý pokus máš správne # z {total} odpovedí.}}",
+      "nextLevel": "O stupeň hlbšie: {name}"
+    }
+  },
+  "glossary": {
+    "title": "Slovník pojmov",
+    "inTopic": "Pojmy v tejto téme"
+  },
+  "sources": {
+    "title": "Zdroje",
+    "further": "Ďalšie čítanie",
+    "imagery": "Obrázky"
+  },
+  "related": {
+    "title": "Súvisiace témy"
+  },
+  "catalogue": {
+    "soon": "Pripravujeme",
+    "featured": "Vybraná otázka",
+    "explore": "Preskúmať odpoveď",
+    "intro": "Veľké otázky s odpoveďami v 3D na troch stupňoch: obrázková knižka pre najmenších, modely na vyskúšanie pre školákov a celý príbeh pre dospelých.",
+    "chooseLevel": "Kto číta?",
+    "levelNote": "Stupeň môžeš kedykoľvek zmeniť, na každej stránke.",
+    "categories": "Všetky okruhy",
+    "growing": "Encyklopédia rastie. Jedna téma je hotová, ostatné sú na ceste.",
+    "topicCount": "{n, plural, one {# otázka} few {# otázky} other {# otázok}}",
+    "open": "Otvoriť: {title}",
+    "search": {
+      "label": "Hľadať",
+      "placeholder": "Hľadať otázky a pojmy…",
+      "clear": "Vymazať hľadanie",
+      "results": "{n, plural, =0 {Pre „{query}“ sa nič nenašlo.} one {# výsledok pre „{query}“} few {# výsledky pre „{query}“} other {# výsledkov pre „{query}“}}",
+      "hint": "Skús kratšie slovo alebo si prezri okruhy nižšie.",
+      "topic": "Téma",
+      "step": "Krok v téme: {topic}",
+      "term": "Slovník pojmov"
+    },
+    "footer": {
+      "about": "Encyklopédia Prečo? nemá účty, reklamy ani sledovanie. Všetko beží v tvojom prehliadači.",
+      "imagery": "Fotografie Zeme a Mesiaca: NASA."
+    }
+  }
+}

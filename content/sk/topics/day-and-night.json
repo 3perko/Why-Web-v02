@@ -1,0 +1,526 @@
+{
+  "title": "Prečo sa strieda deň a noc?",
+  "short": "Zem je guľa, ktorá sa bez prestania otáča. Slnko môže naraz osvetliť iba jej polovicu: tam je deň a na druhej polovici je noc. Jedna celá otočka trvá 24 hodín.",
+  "levels": {
+    "1": {
+      "steps": {
+        "morning": {
+          "title": "Dobré ráno, Slniečko!",
+          "text": "Slniečko už vyšlo. Je svetlo a teplo. Môžeme sa hrať vonku!",
+          "alt": "Domček na zelenom ostrovčeku pod modrou oblohou. Usmiate Slniečko svieti a dieťa máva.",
+          "deep": "Prvá scéna je obyčajné ráno: domček na zelenom ostrovčeku, vonku dieťa a na modrej oblohe usmiate Slnko. Tento krok zasieva jedinú myšlienku, na ktorej stojí celý príbeh: denné svetlo prichádza zo Slnka.\n\nOpýtajte sa: „Odkiaľ prichádza svetlo?“ a nechajte dieťa, nech ukáže. Troj- a štvorročné deti si deň často spájajú s tým, čo samy robia, napríklad so vstávaním a hraním, a so Slnkom vôbec nie. Povedzte to preto celkom jednoducho: „Je svetlo, lebo na nás svieti Slniečko.“\n\nČo si môžete vyskúšať: postavte sa k oknu, do ktorého svieti Slnko, alebo vyjdite von a nájdite svoje tiene. Slnko je na jednej strane od vás a váš tieň na druhej. Ukážte smerom k Slnku, ale nepozerajte sa doň a povedzte dieťaťu, aby sa doň nepozeralo ani ono."
+        },
+        "evening": {
+          "title": "Kam sa podelo Slniečko?",
+          "text": "Večer sa zotmie. Vyjdú hviezdičky a my ideme spať. Ale kam sa podelo Slniečko?",
+          "alt": "Ten istý ostrovček v noci. V okne sa svieti, hviezdy sa ligocú a na oblohe visí ospalý Mesiac. Slniečko je preč.",
+          "deep": "Ten istý ostrovček je teraz v tme. V okne sa svieti, vyšli hviezdy a na oblohe visí ospalý Mesiac. Krok sa končí otázkou a zámerne na ňu neodpovedá: „Kam sa podelo Slniečko?“\n\nTu sa zastavte a nechajte dieťa hádať, skôr než pôjdete ďalej. Pravdepodobne budete počuť, že Slnko išlo spať, že zašlo za kopce alebo do mora, alebo že noc prichádza preto, lebo ľudia potrebujú spať. Pre niekoho, kto usudzuje podľa toho, čo vidí, sú to rozumné nápady. Zatiaľ ich neopravujte. Povedzte: „To je dobrý nápad. Poďme to zistiť.“ A odpoveď dieťaťa si zapamätajte na neskôr.\n\nAk dieťa povie, že Slnko spí, môžete mu napovedať: „Ja si myslím, že ešte niekde svieti. Pohľadáme ho?“"
+        },
+        "big-ball": {
+          "title": "Bývame na veľkej guli",
+          "text": "Náš domov je na veľkej, veľkánskej guli. Volá sa Zem. Slniečko na ňu svieti ako lampa na loptu. Jedna strana je svetlá. Druhá strana je tmavá.",
+          "alt": "Zem, okrúhla guľa s milou tvárou, sa vznáša vo vesmíre. Slniečko jej osvetľuje jednu stranu a druhá strana je tmavá. Navrchu stojí maličký domček.",
+          "deep": "Pohľad teraz odskočí ďaleko do vesmíru. Zem je guľa s milou tvárou, stojí na nej maličký domček a Slnko jej osvetľuje jednu stranu. Pre malé dieťa je to najväčší krok: rovná zem pod našimi nohami je súčasťou obrovskej gule.\n\nUkážte na maličký domček a povedzte: „To je náš domček. Bývame na tej guli.“ Potom sa opýtajte: „Ktorá strana je svetlá? A ktorá je tmavá?“ Ak sa dieťa spýta, prečo zem vyzerá rovná, povedzte: „Tá guľa je taká veľká, že z nej vidíme iba maličký kúsok, a maličký kúsok vyzerá rovný.“\n\nČo si môžete vyskúšať: podržte loptu pri lampe. Nechajte dieťa, nech nájde svetlú a tmavú stranu. Lampa svieti stále rovnako. Tmavá strana je jednoducho tá, ktorá je od lampy odvrátená."
+        },
+        "turning": {
+          "title": "Zem sa točí dookola",
+          "text": "Zem sa pomaly točí ako kolotoč. Náš domček sa vezie s ňou. Keď je otočený k Slniečku, máme deň. Keď sa otočí preč, máme noc.",
+          "alt": "Zem sa pomaly točí. Maličký domček sa vezie zo svetlej strany na tmavú a zase naspäť.",
+          "deep": "Tu je odpoveď na otázku „Kam sa podelo Slniečko?“ Zem sa točí ako kolotoč a vozí domček zo svetlej strany na tmavú a zase naspäť. Veľkým tlačidlom môže dieťa Zem otáčať. Tu mu prenechajte ovládanie: práve tým, že tlačidlo stláča znova a znova, sa mu tá myšlienka usadí v hlave.\n\nOpisujte, čo domček robí: „Teraz sa náš domček vezie do svetla. Dobré ráno! A teraz sa otáča preč. Dobrú noc!“ Potom položte kľúčovú otázku: „Pohlo sa Slniečko?“ Nepohlo. Zostalo na svojom mieste a svietilo ďalej. Dospelí tomuto otáčaniu hovoria [[rotation|rotácia]] Zeme.\n\nPotom sa na to zahrajte. Lampa je Slnko a dieťa je Zem, ktorá sa pomaly otáča na mieste. Keď je tvárou k lampe, je deň. Keď je k lampe chrbtom, je noc. Nos dieťaťa môže byť domček."
+        },
+        "friends": {
+          "title": "Kým ty spíš, kamarát sa budí",
+          "text": "Na druhej strane Zeme býva kamarát. Keď máš ty noc, kamarát má deň. A keď sa ty zobudíš, kamarát ide spať.",
+          "alt": "Dva maličké domčeky na opačných stranách otáčajúcej sa Zeme. Jeden je v slnečnom svetle, druhý je v tme a v okne sa mu svieti.",
+          "deep": "Na opačnej strane Zeme sa objaví druhý domček a v ňom býva kamarát. Keď je jeden domček v slnečnom svetle, druhý je v tme a v okne sa mu svieti. Posolstvo: deň a noc sú v tej istej chvíli, len na rôznych miestach, a Slnko vždy na niekoho svieti.\n\nAk sa dá, spojte to s niekým, koho poznáte. Ak máte známeho, ktorý býva ďaleko na východe alebo na západe, pozrite si, koľko je tam hodín, a povedzte, čo ten človek asi práve robí: „My večeriame a babka práve vstáva.“ Ak nikoho takého nemáte, vymyslite si kamaráta spolu a rozhodnite, čo práve robí.\n\nOpýtajte sa: „Náš domček je v tme. Kto má teraz Slniečko?“ Potom otočte Zem o pol otočky a opýtajte sa znova. Deťom sa páči, aké je to spravodlivé: nikto o Slnko nepríde navždy a na každého príde rad."
+        },
+        "remember": {
+          "title": "Čo si zapamätať",
+          "text": "Slniečko nikdy nezhasne. Svieti stále. To Zem sa točí. Otočení k Slniečku: deň. Otočení preč: noc.",
+          "alt": "Slniečko a otáčajúca sa Zem vedľa seba. Slniečko sa usmieva a svieti ďalej.",
+          "deep": "Posledný krok ukazuje Slnko a otáčajúcu sa Zem vedľa seba a opakuje štyri myšlienky: Slnko svieti stále, Zem sa točí, otočení k Slnku máme deň, otočení preč máme noc.\n\nNečítajte zhrnutie ako poučku. Nechajte dieťa, nech vám príbeh porozpráva samo. Opýtajte sa: „Zhasne niekedy Slniečko?“ a „Tak čo teda robí noc?“ Ak stále odpovedá „Slniečko ide spať“, je to normálne. Vráťte sa ku kroku s otáčaním, stlačte tlačidlo spolu a skúste to znova v iný deň. Takéto myšlienky sa usádzajú celé mesiace, nie za jeden večer.\n\nNajlepším opakovaním je skutočná obloha. Pri najbližšom západe slnka alebo pred spaním povedzte: „Teraz sa otáčame od Slniečka preč. O chvíľu bude svietiť na kamarátov domček.“"
+        }
+      },
+      "strings": {
+        "turn": "Otoč Zem!",
+        "turnHint": "Stlač tlačidlo a sleduj domček."
+      },
+      "article": {
+        "title": "Ako malému dieťaťu vysvetliť deň a noc",
+        "lead": "Čo povedať, päťminútový pokus s baterkou a loptou a poctivé odpovede na otázky, ktoré prídu potom.",
+        "body": "## Vysvetlenie v troch vetách\n\nSlnko svieti stále a nikdy sa nevypína. Bývame na veľkej guli, ktorá sa volá Zem, a Slnko môže osvetliť iba tú jej stranu, ktorá je k nemu otočená. Zem sa každý deň raz otočí dookola, takže náš domov sa každé ráno vezie do svetla a každý večer zase von z neho.\n\nViac dieťa v tomto veku nepotrebuje.\n\n## Pokus doma\n\nPotrebujete baterku alebo lampu bez tienidla, loptu alebo pomaranč a malú nálepku.\n\n1. Nalepte nálepku na loptu: „Toto je náš domček.“\n2. Zatemnite izbu a zapnite lampu. Lampa je Slnko. Svieti stále a zostáva na svojom mieste.\n3. Držte loptu asi meter od lampy, nálepkou k svetlu: „Na náš domček svieti Slniečko. Je deň.“\n4. Pomaly loptu otáčajte. Nálepka príde na okraj svetla (večer), vojde do tmy (noc) a dookola sa vráti znova do svetla (ráno).\n5. Dajte loptu dieťaťu a nechajte ho, nech ju otáča, koľko len chce.\n\n{{fig:torch-and-ball}}\n\nVždy, keď je nálepka v tme, opýtajte sa: „Svieti ešte lampa?“ Svieti vždy. Potom nalepte na opačnú stranu druhú nálepku pre kamaráta a pozorujte, ako si dva domčeky vymieňajú deň a noc.\n\n> **Nekomplikujte to.** Držte loptu rovno a iba ju otáčajte. Sklon skutočnej Zeme a jej cesta okolo Slnka patria do neskoršieho príbehu.\n\n## Otázky, ktoré prídu potom\n\n### Prečo zo Zeme nespadneme?\n\nZem priťahuje všetko k svojmu stredu: ľudí, domy, more aj vzduch. „Dole“ vždy znamená „k stredu Zeme“, takže nikto na tej guli nie je dolu hlavou. Kamarát na druhej strane stojí na zemi rovnako pevne ako vy.\n\n### Prečo necítime, že sa Zem točí?\n\nLebo sa točí veľmi plynulo. Vo vlaku na rovnej, hladkej trati necítite nič, kým nezabrzdí alebo nevojde do zákruty. Zem nikdy nebrzdí a nikdy nenadskočí. Aj vzduch sa vezie dookola s nami, takže otáčanie nerobí žiadny vietor.\n\n### Kde je Slnko v noci?\n\nPresne tam, kde bolo cez deň, a svieti rovnako jasne. My sme sa otočili na odvrátenú stranu a medzi nami a Slnkom je teraz samotná Zem. Na druhej strane je deň.\n\n### Prečo niekedy vidím Mesiac aj cez deň?\n\nMesiac nepatrí iba noci. Obieha okolo Zeme po vlastnej dráhe, takže na dennej oblohe býva približne rovnako často ako na nočnej, a je dosť jasný na to, aby ho bolo vidieť aj na modrej oblohe. Pozerať sa na Mesiac je vždy bezpečné.\n\n### Je noc všade naraz?\n\nNie. Jedna polovica Zeme má vždy deň a druhá polovica má vždy noc. Keď vy idete spať, deti niekde inde práve vstávajú.\n\n### Prečo je niekedy v roku svetlo, keď ideme spať, a inokedy tma?\n\nZem sa otáča okolo čiary, ktorá prechádza jej stredom, okolo svojej [[axis|osi]], a táto čiara je naklonená. Pre tento sklon je váš kút Zeme časť roka priklonený k Slnku: dni sú dlhé a Slnko je v čase, keď sa ide spať, ešte na oblohe. O pol roka neskôr je od Slnka odklonený a dni sú krátke. Malému dieťaťu stačí povedať: „V lete na nás Slniečko svieti dlhšie.“ Blízko [[equator|rovníka]] si rozdiel takmer nevšimnete: deň aj noc tam trvajú po celý rok asi dvanásť hodín.\n\n## Predstavy, ktoré sú v tomto veku normálne\n\nMalé deti si svet vysvetľujú tým, čo vidia, a tým, čo robia ľudia. Slnko teda „ide spať“ alebo „sa schová za kopce“, noc prichádza, „lebo musíme spať“, oblaky „zakryjú Slnko a urobia tmu“ a Mesiac na prechádzke „ide za nami“. Nie sú to chyby, ktoré by vás mali znepokojovať. Sú to prvé detské teórie a ukazujú, že vaše dieťa premýšľa.\n\nMnohé deti budú s radosťou opakovať „Zem sa točí“ a ďalej veriť, že Slnko chodí spať. Obe predstavy môžu dlho žiť vedľa seba. Pevná predstava, že ľudia žijú dookola po celej guli, zvyčajne príde až v prvých rokoch školy. Dovtedy je cieľ skromný: Slnko svieti stále a noc príde, keď sa od neho otočíme preč.\n\n## Nikdy sa nepozerajte priamo do Slnka\n\nKeď sa vonku rozprávate o Slnku, ukážte smerom k nemu, ale naučte dieťa, aby sa doň nikdy nepozeralo priamo: ani voľným okom, ani cez slnečné okuliare a už vôbec nie cez ďalekohľad, teleskop či fotoaparát. Slnko dokáže oči poškodiť rýchlo, a kým sa to deje, nič nebolí. Pozerajte sa radšej na tiene. Sú bezpečné a ukážu, kde Slnko je.\n\n## Ktoré slová používať a ktorým sa vyhnúť\n\n- „Slniečko zapadá“ a „Slniečko vychádza“ sa bežne hovorí a pokojne to hovorte aj vy. Z času na čas dodajte: „V skutočnosti sa to my otáčame preč.“\n- Hovorte „Slniečko svieti na druhej strane Zeme“. Vyhnite sa vetám „Slniečko išlo spať“ a „Slniečko sa vyplo“.\n- Hovorte „Zem sa točí“ alebo „Zem sa otáča“. Vetu „Zem obieha okolo Slnka“ si nechajte na inokedy. Táto cesta po [[orbit|obežnej dráhe]] trvá celý rok a deň a noc nespôsobuje. Aj dospelí si tieto dve veci často mýlia.\n- Vyhnite sa vete „noc prichádza, aby sme mohli spať“. Je to naopak: zotmie sa a tma nám pomáha, aby sme boli ospalí."
+      },
+      "quiz": {
+        "who-shines": {
+          "q": "Kto nám cez deň svieti? Ťukni!",
+          "targets": {
+            "sun": "Slniečko",
+            "moon": "Mesiac"
+          },
+          "right": "Áno! Cez deň nám svieti Slniečko.",
+          "wrong": "To je Mesiac. Ten svieti v noci. Skús to ešte raz!"
+        },
+        "where-night": {
+          "q": "Kde je práve teraz noc? Ťukni na domček.",
+          "targets": {
+            "dark": "Domček na tmavej strane",
+            "light": "Domček na svetlej strane"
+          },
+          "right": "Áno! Ten domček je otočený od Slniečka preč. Má noc.",
+          "wrong": "Na ten domček svieti Slniečko. Má deň. Skús ten druhý!"
+        },
+        "what-turns": {
+          "q": "Kto sa točí a robí deň a noc? Ťukni!",
+          "targets": {
+            "earth": "Zem",
+            "sun": "Slniečko"
+          },
+          "right": "Áno! Točí sa Zem. Slniečko iba stále svieti.",
+          "wrong": "Slniečko stojí na mieste a svieti. Skús to ešte raz!"
+        }
+      }
+    },
+    "2": {
+      "steps": {
+        "always-shining": {
+          "title": "Slnko sa nikdy nevypína",
+          "text": "Slnko svieti stále, vo dne aj v noci. Zem je však guľa, a tak slnečné svetlo dopadá naraz iba na jednu jej polovicu. Na osvetlenej polovici je deň. Na odvrátenej polovici je noc.",
+          "alt": "Model na bielom podstavci: žiariace Slnko vľavo vysiela svetlo na glóbus vpravo. Polovica glóbusu otočená k Slnku je svetlá, druhá polovica je tmavá.",
+          "deep": "Slnko je hviezda a vlastnú noc nemá. Je od nás vzdialené asi 150 miliónov km. To je tak ďaleko, že jeho svetlo, najrýchlejšia vec, aká existuje, potrebuje asi 8 minút a 20 sekúnd, aby k nám doletelo. Keď pozoruješ západ slnka, vidíš svetlo, ktoré opustilo Slnko pred viac ako ôsmimi minútami.\n\nSlnko je navyše obrovské: na jeho priemer by sa v rade vedľa seba zmestilo asi 109 Zemí a do jeho vnútra asi 1,3 milióna Zemí. Pretože je také veľké a také vzdialené, jeho lúče k nám prichádzajú takmer rovnobežne, ako dážď, ktorý padá rovno dolu. Rovnobežné svetlo môže dopadnúť iba na polovicu gule. Preto je v každom okamihu osvetlená polovica Zeme, nikdy nie oveľa viac a nikdy nie menej.\n\nHranica medzi osvetlenou a tmavou polovicou sa volá [[terminator|terminátor]]. Vedie dookola celej planéty. Na jednej jeho strane ľudia práve pozorujú východ slnka a na druhej jeho západ. Niekde na Zemi je vždy východ slnka, niekde vždy poludnie, niekde vždy západ slnka a niekde vždy polnoc.\n\nNoc teda nie je niečo, čo prichádza. Je to vlastný tieň Zeme a ty v ňom niekoľko hodín stojíš."
+        },
+        "spin": {
+          "title": "Zem sa točí ako vĺčik",
+          "text": "Zem sa otáča okolo neviditeľnej čiary, ktorá vedie od severného pólu k južnému. Táto čiara sa volá os. Jedna celá otočka trvá 24 hodín: jeden deň a jednu noc. Os je trochu naklonená, ako vĺčik, ktorý sa pri točení nakláňa.",
+          "alt": "Pohľad zblízka na glóbus, ktorý sa otáča okolo naklonenej tyčky prechádzajúcej jeho pólmi. Šípka ukazuje smer otáčania a červený špendlík označuje jedno miesto.",
+          "deep": "[[axis|Os]] nie je skutočná tyč. Je to čiara, ktorá zostáva na mieste, kým sa všetko ostatné točí okolo nej, podobne ako stred roztočenej lopty. Dva body, v ktorých vychádza z povrchu, sú póly. Na polceste medzi nimi vedie [[equator|rovník]].\n\nOtáčanie má svoj smer: Zem sa otáča na východ. Pri pohľade sponad severného pólu sa otáča proti smeru hodinových ručičiek. Pri pohľade sponad južného pólu vyzerá ten istý pohyb ako otáčanie v smere hodinových ručičiek. Nikto ho neudržiava v chode. Zem sa otáča od svojho vzniku a vo vesmíre nie je takmer nič, čo by ju brzdilo. Aj detský vĺčik by sa točil veľmi dlho, keby nebolo stola a vzduchu, o ktoré sa trie.\n\nOs je naklonená o 23,4° od zvislého smeru, pričom „zvislý“ tu znamená kolmý na dráhu, po ktorej Zem obieha okolo Slnka. Po celý rok mieri v priestore stále tým istým smerom. Sklon nespôsobuje deň a noc, ale rozhoduje o tom, ako dlho každý z nich trvá.\n\nEšte jeden detail: 24 hodín je čas od jedného poludnia po ďalšie, teda [[solar-day|slnečný deň]]. Voči vzdialeným hviezdam trvá jedna otočka iba 23 h 56 min 4 s. Kam sa podeli chýbajúce štyri minúty, vysvetľuje stupeň 3."
+        },
+        "clock": {
+          "title": "Ráno, poludnie, večer, polnoc",
+          "text": "Pozri sa na Zem zhora, sponad severného pólu. Červený špendlík je jedno miesto na Zemi, napríklad to, kde bývaš. Ako sa Zem otáča, špendlík sa vezie do svetla: to je východ slnka. Na poludnie mieri rovno na Slnko, večer vkĺzne do tieňa a o polnoci je od Slnka celkom odvrátený.",
+          "alt": "Glóbus pri pohľade zhora, okolo neho ciferník s 24 hodinami. Červený špendlík sa vezie so Zemou dookola cez poludnie na osvetlenej strane a polnoc na tmavej strane.",
+          "deep": "Tento pohľad mení Zem na hodiny, ktoré fungujú inak ako nástenné. Ciferník stojí: poludnie je vždy na strane otočenej k Slnku a polnoc na odvrátenej strane. Ručičkou je Zem. Tvoje miesto sa vezie s ňou proti smeru hodinových ručičiek, raz dookola za 24 hodín.\n\n{{fig:top-view}}\n\nPlný kruh má 360° a 360° delené 24 hodinami je 15°. Zem sa teda každú hodinu otočí o 15°, čiže o 1° každé štyri minúty. Čas počas dňa je vlastne uhol: uhol medzi tvojím miestom a čiarou, ktorá mieri na Slnko. Poludnie je 0°, každá hodina pridá 15° a polnoc je 180°.\n\nŠpendlík zastupuje viac než jedno mesto. Všetky miesta na tej istej čiare od pólu k pólu, na tom istom [[meridian|poludníku]], prechádzajú čiarou poludnia v tej istej chvíli. Miesta na východ od teba ňou prešli skôr, takže ich deň je oproti tvojmu popredu. Miesta na západ od teba ešte len čakajú.\n\nV tomto jednoduchom pohľade pripadajú východ a západ slnka presne do polovice medzi poludnie a polnoc: 12 hodín svetla a 12 hodín tmy. Na skutočnej Zemi to platí na rovníku a počas dvoch dní v roku takmer všade. V ostatných dňoch naklonená os posúva východ a západ slnka bližšie k sebe alebo ďalej od seba."
+        },
+        "sky": {
+          "title": "Prečo sa zdá, že Slnko putuje po oblohe",
+          "text": "Zo zeme to vyzerá, akoby sa hýbalo Slnko: vyjde na východe, na poludnie vystúpi vysoko a zapadne na západe. V skutočnosti sa hýbeme my. Je to ako vo vlaku: zdá sa, že stromy za oknom utekajú dozadu, a pritom ide vlak dopredu. Zem sa otáča na východ, a tak sa zdá, že Slnko putuje na západ.",
+          "alt": "Malá záhradka na okrúhlom podstavci. Slnko sa pohybuje po oblúku z jednej strany oblohy na druhú a tieň zvislej paličky sa pritom otáča a mení dĺžku.",
+          "deep": "Tvoje oči nedokážu rozlíšiť „Slnko sa hýbe“ od „ja sa otáčam“. Zo zeme vyzerá oboje rovnako, a preto ľudia tisíce rokov verili prvej verzii. Lenže aj Mesiac, planéty a hviezdy vychádzajú na východe a zapadajú na západe. Buď nás teda raz za deň obehne celý vesmír, alebo sa otáča jedna planéta.\n\nSlnko všade vychádza na východnej strane oblohy a zapadá na západnej. Severne od obratníkov prechádza južnou časťou oblohy a na poludnie stojí presne na juhu. Južne od obratníkov prechádza severnou časťou oblohy a na poludnie stojí presne na severe. Medzi obratníkmi môže podľa ročného obdobia prechádzať severne, južne alebo priamo nad hlavou.\n\nPalička zapichnutá do zeme z toho urobí hodiny. Jej tieň vždy mieri smerom od Slnka: ráno na západ a popoludní na východ. Na poludnie je tieň najkratší a mimo obratníkov mieri k bližšiemu [[pole|pólu]]. Slnečné hodiny sú palička s hodinami vyznačenými tam, kam dopadá tieň.\n\n„Poludnie“ tu znamená chvíľu, keď je Slnko najvyššie. Tvoje hodinky vtedy málokedy ukážu presne 12:00, pretože hodiny sa riadia časovým pásmom, nie Slnkom nad tvojou strechou."
+        },
+        "speed": {
+          "title": "Rýchla jazda, ktorú necítiš",
+          "text": "Na rovníku sa zemský povrch rúti dookola rýchlosťou asi 1 670 kilometrov za hodinu, rýchlejšie ako dopravné lietadlo. Bližšie k pólom je kruh menší, takže jazda je pomalšia. Nič necítime, pretože Zem sa otáča plynulo: nikdy nezrýchli, nikdy nezabrzdí a nikdy nenadskočí.",
+          "alt": "Glóbus s tromi farebnými krúžkami: veľký na rovníku, menší na polceste k pólu a maličký blízko pólu, pri každom je uvedená jeho rýchlosť.",
+          "deep": "To číslo si môžeš vypočítať aj ty. Rovník meria 40 075 km a bod na ňom prejde túto vzdialenosť počas jednej otočky, teda za 24 hodín. Vydeľ vzdialenosť časom a vyjde ti asi 1 670 km/h.[^nasa-earth-facts]\n\nTeraz sa presuň ďalej od rovníka. Každé miesto sa stále otočí dookola raz za 24 hodín, ale kruh, po ktorom sa pohybuje, je menší. Na 45° [[latitude|zemepisnej šírky]], na polceste medzi rovníkom a pólom, má kruh iba asi sedem desatín dĺžky rovníka, takže rýchlosť je asi 1 180 km/h. Blízko pólu by ti na obídenie tvojho kruhu stačilo pár krokov. Presne na póle už žiadny kruh nezostane: otáčaš sa na mieste, raz za deň.\n\nPrečo si takú rýchlosť nikto nevšimne? Tvoje telo nemá zmysel pre rovnomernú rýchlosť. Vníma iba zmeny: zrýchlenie, brzdenie, zatáčanie. V lietadle, ktoré letí pokojne, si môžeš naliať nápoj a prejsť sa uličkou, akoby stálo na zemi. Zem je ešte plynulejší dopravný prostriedok.\n\nAni okolo teba sa nič nemihá, pretože tvoje okolie sa vezie s tebou. Zem pod nohami, oceány aj vzduch sa otáčajú spolu s tebou, takže otáčanie nespôsobuje vietor. Keď vyskočíš, rýchlosť do strany ti zostane a dopadneš na to isté miesto, z ktorého sa odrazíš."
+        },
+        "world": {
+          "title": "Keď my obedujeme, iní spia",
+          "text": "Deň nikdy nie je všade naraz. Kým deti v jednej krajine obedujú, deti na druhej strane sveta tvrdo spia. Preto je svet rozdelený na časové pásma: každá oblasť si nastavuje hodiny tak, aby poludnie prišlo vtedy, keď je Slnko vysoko na jej vlastnej oblohe.",
+          "alt": "Plochá mapa sveta. Posúva sa po nej svetlý pás dňa a tmavý pás noci a šesť miest na rôznych kontinentoch ukazuje každé svoj čas.",
+          "deep": "Pohni posúvačom a sleduj okraj tmavého pásu. Prechádza po mape z východu na západ. Zo šiestich miest preto každé nové ráno privítajú najprv Sydney a Tokio, potom Dillí, potom Lagos a nakoniec dve americké mestá.\n\nPretože sa Zem každú hodinu otočí o 15°, čas počas dňa sa riadi [[longitude|zemepisnou dĺžkou]], teda tvojou východo-západnou polohou na zemeguli. Prejdi o 15° na východ a Slnko tam dosiahne najvyšší bod o hodinu skôr. Pred 19. storočím si každé mesto nastavovalo hodiny podľa vlastného Slnka, takže dve mestá, ktoré delila len krátka cesta, sa mohli líšiť o niekoľko minút. Nikomu to neprekážalo, kým ich nespojili vlaky a telegraf.\n\n[[time-zone|Časové pásmo]] je kompromis: celá oblasť sa dohodne, že bude používať jeden čas, hoci väčšine ľudí v nej nie je Slnko najvyššie presne o 12:00. Všetky pásma sa počítajú od jedného celosvetového základného času, ktorý sa volá [[utc|UTC]]. Ich hranice sa riadia hranicami štátov a pobrežiami, nie rovnými čiarami. Niekoľko krajín, medzi nimi India, si dokonca zvolilo čas, ktorý leží o pol hodiny medzi časmi ich susedov.\n\nMapa ukazuje ešte jednu vec: hodiny šiestich miest neukazujú vždy ten istý dátum. Keď je v New Yorku neskorý večer, v Tokiu a Sydney je už nasledujúci deň."
+        },
+        "remember": {
+          "title": "Čo si zapamätať",
+          "text": "Slnko svieti stále a vždy osvetľuje polovicu Zeme. Zem sa raz za 24 hodín otočí okolo svojej osi, a tak sa každé miesto vystrieda na svetle aj v tme. Slnko po oblohe neputuje. To my sa otáčame, smerom na východ.",
+          "alt": "Opäť celý model: Slnko, jeho svetlo a naklonený glóbus, ktorý sa rovnomerne otáča a má dennú a nočnú stranu.",
+          "deep": "Ak dokážeš niekomu bez poznámok vysvetliť tri veci, tejto téme rozumieš: prečo je osvetlená iba polovica Zeme, prečo sa tvoje miesto do tejto polovice dostáva a zase z nej vychádza a prečo sa zdá, že Slnko putuje na západ, hoci sa v skutočnosti zem pod nami otáča na východ.\n\nŽivot na Zemi sa tomuto rytmu prispôsobil. Mnohé kvety sa ráno otvárajú a večer zatvárajú. Sovy, netopiere a ježe sú v noci hore a cez deň odpočívajú. Aj tvoje telo si meria čas. Vnútorné hodiny, [[circadian-rhythm|cirkadiánny rytmus]], v tebe striedajú bdelosť a ospalosť v cykle dlhom približne 24 hodín, aj keď stráviš niekoľko dní v miestnosti bez okien. Preto sú cestujúci po dlhom lete na východ alebo na západ unavení v nesprávnom čase: ich vnútorné hodiny sa stále riadia Slnkom miesta, z ktorého odišli.\n\n[[rotation|Otáčanie]] Zeme je jeden z jej dvoch veľkých pohybov. Druhým je jej ročná cesta okolo Slnka po [[orbit|obežnej dráhe]]. Otáčanie nám dáva deň a noc. Obeh okolo Slnka spolu s naklonenou osou nám dáva ročné obdobia a meniacu sa dĺžku dňa. Keď tieto dva pohyby nebudeš zamieňať, väčšina nejasností okolo oblohy zmizne."
+        }
+      },
+      "labels": {
+        "sun": "Slnko",
+        "earth": "Zem",
+        "day": "Deň",
+        "night": "Noc",
+        "light": "Slnečné svetlo · 8 minút na ceste",
+        "axis": "Os",
+        "northPole": "Severný pól",
+        "equator": "Rovník",
+        "spinDirection": "Smer otáčania",
+        "place": "Tvoje miesto",
+        "placeTime": "Tvoje miesto · {time}",
+        "noon": "Poludnie",
+        "midnight": "Polnoc",
+        "sunrise": "Východ slnka",
+        "sunset": "Západ slnka",
+        "east": "Východ · východ slnka",
+        "west": "Západ · západ slnka",
+        "midday": "Poludnie · Slnko je najvyššie",
+        "shadow": "Tieň ukazuje čas",
+        "speedEquator": "Rovník\n1 670 km/h",
+        "speedMid": "Na polceste k pólu\n1 180 km/h",
+        "speedPole": "Na póle\notáčanie na mieste",
+        "cityTime": "{city} · {time}"
+      },
+      "strings": {
+        "turnEarth": "Otáčaj Zemou",
+        "worldTime": "Svetový čas (UTC)",
+        "play": "Nechaj to bežať",
+        "cityNewYork": "New York",
+        "citySaoPaulo": "São Paulo",
+        "cityLagos": "Lagos",
+        "cityDelhi": "Dillí",
+        "cityTokyo": "Tokio",
+        "citySydney": "Sydney"
+      },
+      "article": {
+        "title": "Zem sa otáča: ako to vieme a čo z toho vyplýva",
+        "lead": "Deň a noc vyzerajú jednoducho, a predsa trvalo viac ako dvetisíc rokov, kým sa podarilo dokázať, čo ich spôsobuje. Tu sú dôkazy a tiež to, čo otáčajúca sa planéta robí s dĺžkou dňa, s hodinami a s kalendárom.",
+        "body": "## Krátka odpoveď\n\nSlnko svieti stále a osvetľuje tú polovicu Zeme, ktorá je k nemu otočená. Zem sa raz za 24 hodín otočí okolo svojej [[axis|osi]] smerom na východ, takže každé miesto prejde najprv svetlom a potom tmou. Deň je čas, ktorý tvoje miesto strávi na osvetlenej polovici. Noc je čas, ktorý strávi vo vlastnom tieni Zeme.\n\n## Ako na to ľudia prišli\n\nPo väčšinu dejín sa samo ponúkalo vysvetlenie, že sa otáča obloha. Zem pod nohami sa zdá nehybná a Slnko, Mesiac aj hviezdy putujú po oblohe, a tak takmer každý kládol nehybnú Zem do stredu.\n\nV 3. storočí pred n. l. navrhol grécky astronóm Aristarchos zo Samu opak: Zem sa otáča a navyše obieha okolo Slnka. Takmer nikto to neprijal a námietky sa zdali silné. Keby sa zem pohybovala tak rýchlo, nemal by kameň hodený rovno nahor dopadnúť ďaleko za tebou?\n\nV roku 1543 uverejnil Mikuláš Kopernik úplnú sústavu so Slnkom v strede a s otáčajúcou sa Zemou. Dráhy planét vysvetľovala jednoduchšie a astronómovia ju postupne prijali. [[rotation|Otáčanie]] Zeme však stále nikto nedokázal priamo.\n\nPodarilo sa to v roku 1851. Léon Foucault zavesil v Paríži pod kupolu Panteónu guľu s hmotnosťou 28 kg na drôt dlhý 67 m a rozkýval ju. Kyvadlo nemá dôvod meniť smer svojho kyvu, pretože ho nič netlačí do strany. A predsa sa čiara, pozdĺž ktorej sa kývalo, hodinu za hodinou pomaly stáčala po podlahe v smere hodinových ručičiek, asi o 11° za hodinu. Neotáčalo sa kyvadlo. Otáčala sa podlaha, spolu s budovou, mestom a celou Zemou. Ľudia mohli po prvý raz sledovať, ako sa ich planéta otáča, a stáli pritom vnútri budovy. [[foucault-pendulum|Foucaultovo kyvadlo]] sa dnes kýve v mnohých múzeách vedy.\n\n## Prečo sú dni dlhšie a kratšie\n\nKeby os stála zvislo, každé miesto by malo po celý rok 12 hodín dňa a 12 hodín noci. Os je však naklonená o 23,4° a tento [[axial-tilt|sklon]] mieri v priestore stále tým istým smerom, kým Zem obieha okolo Slnka. Časť roka je k Slnku priklonená severná [[hemisphere|pologuľa]] a každé miesto na nej strávi na svetle viac než polovicu každej otočky. Dni sú dlhé, Slnko vystupuje vysoko a je tam leto. Južná pologuľa je v tom istom čase od Slnka odklonená a má krátke dni a zimu. O pol roka neskôr sa úlohy vymenia.\n\nVýsledok závisí od tvojej [[latitude|zemepisnej šírky]], teda od vzdialenosti od rovníka:\n\n- Na [[equator|rovníku]] trvá denné svetlo po celý rok asi 12 hodín.\n- Ďalej od rovníka sú letné dni dlhšie ako zimné a rozdiel smerom k pólom rastie.\n- Za polárnymi kruhmi, ktoré ležia na 66,6° severnej a južnej šírky, Slnko v niektoré letné dni nezapadne (polárny deň) a v niektoré zimné dni nevyjde (polárna noc).\n- Na póloch po približne šiestich mesiacoch denného svetla nasleduje približne šesť mesiacov noci.\n\nDvakrát do roka, počas [[equinox|rovnodenností]], nie je k Slnku priklonená ani jedna pologuľa a deň a noc sú všade približne rovnako dlhé. Východ a západ slnka pre ľubovoľné miesto a ľubovoľný dátum si môžeš vyhľadať v slnečnej kalkulačke.[^noaa-solcalc]\n\n## Súmrak\n\nObloha v okamihu západu slnka nestmavne. Slnko je už pod tvojím obzorom, ale vzduch vysoko nad tebou je ešte v slnečnom svetle a časť z neho rozptyľuje dolu k zemi. To je [[twilight|súmrak]] a nastáva aj pred východom slnka.[^usno-twilight] Blízko rovníka Slnko klesá strmo a súmrak je krátky. Ďaleko od rovníka klesá pod malým uhlom a súmrak trvá oveľa dlhšie.\n\n## Časové pásma a dátumová hranica\n\nZem sa otočí o 360° za 24 hodín, čo je 15° za hodinu. Zemeguľu teda možno v princípe rozdeliť na 24 [[time-zone|časových pásem]], z ktorých každé je široké 15° [[longitude|zemepisnej dĺžky]] a od susedných sa líši o jednu hodinu.\n\nAž do 19. storočia malo každé mesto vlastný čas podľa vlastného Slnka. Potom železnice potrebovali cestovné poriadky a telegraf spojil vzdialené mestá, a stovky miestnych časov sa stali skutočným problémom. V roku 1884 sa delegáti z mnohých krajín stretli vo Washingtone na Medzinárodnej konferencii o poludníku. Za nulovú čiaru, od ktorej sa počíta zemepisná dĺžka aj čas, zvolili [[meridian|poludník]], ktorý prechádza cez Greenwich v Londýne.\n\nSkutočné pásma určujú vlády a ich hranice sú kľukaté. Čína je dosť široká na približne päť pásem, ale v celej krajine používa jeden úradný čas. Na jej ďalekom západe je Slnko najvyššie až dlho po tom, čo hodiny ukázali 12:00.\n\nAk cestuješ na východ, posúvaš si hodinky dopredu pásmo za pásmom. Obíď takto celý svet a oproti ľuďom, ktorí zostali doma, budeš o celý deň popredu. Riešením je medzinárodná dátumová hranica, ktorá vedie Tichým oceánom na opačnej strane Zeme než Greenwich. Keď ju prekročíš smerom na západ, kalendár poskočí o deň dopredu. Keď ju prekročíš smerom na východ, vráti sa o deň späť.\n\n## Dni na iných planétach\n\nKaždá planéta sa otáča, ale každá vlastnou rýchlosťou. Tabuľka ukazuje čas od jedného východu slnka po ďalší, meraný v pozemskom čase.[^nasa-planet-facts]\n\n| Planéta | Od východu slnka po ďalší |\n| Merkúr | asi 176 pozemských dní |\n| Venuša | asi 117 pozemských dní (otáča sa opačne) |\n| Zem | 24 hodín |\n| Mars | 24 h 40 min |\n| Jupiter | asi 9 h 56 min |\n| Saturn | asi 10 h 40 min |\n| Urán | asi 17 hodín |\n| Neptún | asi 16 hodín |\n\n> **Vieš, že…?** Na Mesiaci trvá čas od východu slnka po ďalší asi 29,5 pozemského dňa: asi dva týždne denného svetla a potom asi dva týždne noci.\n\n## Časté omyly\n\n- **„Slnko raz za deň obehne Zem.“** Vyzerá to tak, ale otáča sa Zem.\n- **„Noc prichádza, lebo Slnko zakryjú oblaky alebo Mesiac.“** Oblaky denné svetlo iba tlmia a Mesiac zakrýva Slnko iba počas zatmenia Slnka, ktoré je zriedkavé. V noci stojí v ceste samotná Zem.\n- **„Fázy Mesiaca spôsobuje tieň Zeme.“** Slnko vždy osvetľuje polovicu Mesiaca. Fázy ukazujú, akú časť tejto osvetlenej polovice vidíme, keď Mesiac obieha okolo nás. Tieň Zeme sa Mesiaca dotkne iba počas zatmenia Mesiaca.\n- **„Deň je vtedy, keď sme bližšie k Slnku.“** Strana otočená k Slnku je k nemu bližšie o menej, než je šírka Zeme, a to je oproti 150 miliónom km nič. Deň závisí od toho, ktorým smerom je tvoje miesto otočené, nie od toho, ako je ďaleko.\n\n## Vyskúšaj si to\n\n### Palička a tieň\n\nV slnečný deň zapichni rovnú paličku zvislo do zeme alebo postav ceruzku do plastelíny na hárok papiera. Každú hodinu označ koniec tieňa a napíš k značke čas. Nájdi najkratší tieň: vznikol vtedy, keď bolo Slnko najvyššie. Porovnaj tú chvíľu s 12:00 na svojich hodinkách. Nikdy sa nepozeraj do samotného Slnka. Tieň ti prezradí všetko.\n\n{{fig:shadow-stick}}\n\n### Lampa a pomaranč\n\nPrepichni pomaranč špajdľou, to bude jeho os, a nalep naň nálepku, ktorá označí tvoj domov. V tmavej miestnosti drž pomaranč meter či dva od lampy a špajdľu trochu nakloň. Otáčaj pomaranč proti smeru hodinových ručičiek pri pohľade sponad jeho severného pólu a sleduj, ako nálepka prechádza východom slnka, poludním, západom slnka a polnocou. Potom prenes pomaranč na druhú stranu lampy tak, aby špajdľa stále mierila na tú istú stenu, a otáčaj ho znova. Porovnaj, ako dlho nálepka zostáva na svetle.\n\n### Zavolaj na druhú stranu\n\nZavolaj cez videohovor niekomu, kto býva o veľa časových pásem ďalej, a porovnajte si: koľko je hodín, je svetlo alebo tma, kde je Slnko? Ak ho jeden z vás nevidí, v ceste stojí Zem."
+      },
+      "quiz": {
+        "why-night": {
+          "q": "Prečo je u teba noc?",
+          "options": [
+            "Slnko sa vypne, aby si oddýchlo.",
+            "Tvoja strana Zeme je odvrátená od Slnka.",
+            "Mesiac sa presunie pred Slnko."
+          ],
+          "explain": "Slnko nikdy neprestane svietiť. Noc nastane, keď otáčanie Zeme odvezie tvoj domov na stranu, ktorá je od Slnka odvrátená."
+        },
+        "one-turn": {
+          "q": "Ako dlho trvá Zemi jedna otočka okolo osi?",
+          "options": [
+            "Asi 24 hodín",
+            "Asi 12 hodín",
+            "Asi 365 dní"
+          ],
+          "explain": "Jedna otočka je jeden deň a jedna noc dokopy: 24 hodín. 365 dní potrebuje Zem na to, aby raz obehla okolo Slnka."
+        },
+        "direction": {
+          "q": "Slnko vychádza na východe, pretože Zem sa otáča…",
+          "options": [
+            "zo severu na juh.",
+            "smerom na západ.",
+            "smerom na východ."
+          ],
+          "explain": "Zem sa otáča smerom na východ. Ráno sa otáčame v ústrety Slnku na východe a počas dňa sa zdá, že sa po oblohe posúva na západ."
+        },
+        "opposite": {
+          "q": "U teba je poludnie. Koľko hodín je presne na opačnej strane Zeme?",
+          "options": [
+            "Tiež poludnie",
+            "Polnoc",
+            "Šesť hodín večer"
+          ],
+          "explain": "Opačná strana je vzdialená pol otočky a pol otočky trvá 12 hodín. Keď je tvoje miesto otočené k Slnku, to opačné je od neho celkom odvrátené."
+        },
+        "feel": {
+          "q": "Zemský povrch sa na rovníku pohybuje rýchlosťou asi 1 670 km/h. Prečo nič necítime?",
+          "options": [
+            "Pretože pohyb je plynulý a rovnomerný.",
+            "Pretože Zem sa otáča príliš pomaly na to, aby sme si to všimli.",
+            "Pretože nás vzduch drží na mieste."
+          ],
+          "explain": "Cítime zmeny rýchlosti, nie rýchlosť samotnú. Zem nikdy nebrzdí ani ňou nemykne a všetko okolo nás vrátane vzduchu sa pohybuje spolu s nami."
+        }
+      }
+    },
+    "3": {
+      "steps": {
+        "terminator": {
+          "title": "Čiara, ktorá sa nikdy nezastaví",
+          "text": "V každom okamihu osvetľuje Slnko polovicu Zeme. Hranica medzi dňom a nocou sa nazýva terminátor a raz za 24 hodín obehne planétu smerom na západ: na rovníku rýchlosťou asi 1 670 km/h a ešte aj na 50° zemepisnej šírky viac než 1 000 km/h. Pri pohľade z vesmíru to nie je ostrá čiara. Atmosféra rozptyľuje slnečné svetlo do pásu súmraku širokého stovky kilometrov a za ním sa rozsvecujú svetlá miest. So Slnkom sa pritom nedeje nič. Deň a noc sú čistá geometria: guľa, ktorá sa otáča vo zväzku takmer rovnobežných lúčov.",
+          "alt": "Zem odfotografovaná z vesmíru, spolovice osvetlená Slnkom. Pozdĺž mäkkého rozhrania medzi dňom a nocou sa na tmavej strane začínajú rozžiarovať svetlá miest.",
+          "deep": "[[terminator|Terminátor]] nedelí zemeguľu na dve rovnaké polovice. Východ a západ slnka sa počítajú od okamihu, keď sa horný okraj Slnka dotkne obzoru, a tento okamih posúvajú dva javy. Slnko je kotúč široký 0,53°, takže jeho horný okraj sa objaví, keď je stred ešte 0,27° pod obzorom. A [[refraction|lom svetla]] vo vzduchu ohýba lúče nadol, čím obraz Slnka pri obzore zdvíha asi o 0,57°. Podľa konvencie je preto východ slnka okamih, keď stred Slnka stojí 0,83° pod obzorom.[^usno-twilight] Osvetlená oblasť tak po celom obvode presahuje geometrickú polovicu asi o 93 km a Slnko vidno z 50,7 % povrchu. Na [[equator|rovníku]], kde Slnko vychádza kolmo k obzoru, potrebuje Zem na pootočenie o 0,83° na každom konci dňa 3,3 minúty, takže deň tam trvá asi 12 h 07 min bez ohľadu na dátum. Pri [[equinox|rovnodennostiach]] rastie prebytok nad 12 hodín ako 1/cos φ: na 50° je to 10 minút a na 60° 13 minút.\n\nČiara sa po zemskom povrchu posúva rýchlosťou 1 670 km/h × cos φ, kde φ je [[latitude|zemepisná šírka]]: asi 1 450 km/h na 30°, 1 070 km/h na 50° a 835 km/h na 60°. Dopravné lietadlo letiace na západ rýchlosťou 900 km/h s ňou približne od 57° smerom k pólu udrží krok a jeho cestujúci môžu sledovať západ slnka, ktorý trvá celé hodiny.\n\nGeometria je taká čistá preto, lebo Slnko je ďaleko. Má priemer 109 priemerov Zeme, no je vzdialené asi 11 700 priemerov Zeme, takže lúče, ktoré dopadajú do jedného bodu, sa nerozbiehajú o viac než 0,53° slnečného kotúča.\n\nSnímky nočnej strany, napríklad Black Marble od NASA, sú zložené z mnohých bezoblačných nocí.[^nasa-black-marble] Mapujú skôr elektrinu a bohatstvo než počet obyvateľov. Keďže množstvo vyžarovaného svetla kopíruje hospodársku aktivitu, ekonómovia používajú zmeny nočného jasu ako nezávislú mieru rastu tam, kde sú oficiálne štatistiky nespoľahlivé."
+        },
+        "two-days": {
+          "title": "Deň má dve dĺžky",
+          "text": "Vzhľadom na vzdialené hviezdy sa Zem otočí raz za 23 h 56 min 4 s. To je hviezdny deň. Kým sa však otáča, posunie sa aj asi o jeden stupeň po svojej obežnej dráhe, takže smer k Slnku sa zmenil a planéta sa musí pootočiť o tento stupeň navyše, kým sa ten istý poludník znova obráti k Slnku. Trvá to necelé štyri minúty a výsledkom je slnečný deň dlhý 24 hodín, ktorým sa riadia naše hodiny. Za rok dajú tieto štyri minúty dokopy presne jednu otáčku: Zem sa otočí asi 366-krát, kým my napočítame 365 dní.",
+          "alt": "Schéma pri pohľade zhora na obežnú dráhu: Zem v dvoch polohách s odstupom jedného dňa. Značka na Zemi po jednej celej otáčke mieri k tej istej vzdialenej hviezde, no aby znova mierila k Slnku, musí sa ešte trochu pootočiť.",
+          "deep": "Vzťah medzi oboma dňami vyplýva z odčítania dvoch rýchlostí. Pri pohľade sponad [[pole|severného pólu]] sa Zem otáča proti smeru hodinových ručičiek raz za [[sidereal-day|hviezdny deň]] a v rovnakom zmysle prejde raz za rok celú svoju [[orbit|obežnú dráhu]]. Smer k Slnku sa posúva rýchlosťou obehu, takže vzhľadom na Slnko sa Zem otáča rýchlosťou, ktorá je rozdielom oboch:\n\n= 1/S = 1/R − 1/Y\n\nS je tu slnečný deň, R perióda [[rotation|rotácie]] a Y rok. Pre R = 86 164,09 s a Y = 365,2422 dňa vychádza S = 86 400 s. Čítané opačne: rok s 365,24 slnečného dňa obsahuje 366,24 otáčky, teda o jednu viac, pretože jednu otáčku zruší cesta okolo Slnka.\n\n{{fig:sidereal-solar}}\n\nRozdiel 236 s za deň znamená, že každá hviezda vychádza každú noc asi o štyri minúty skôr a každý mesiac o dve hodiny skôr. Preto má každé ročné obdobie svoje večerné súhvezdia. Presne vzaté sa hviezdny deň meria voči pomaly sa posúvajúcemu [[equinox|bodu jarnej rovnodennosti]]; stelárny deň, meraný voči nehybným hviezdam, je o 8,4 ms dlhší.\n\nAj [[solar-day|slnečný deň]] dlhý 24 hodín je len priemer. Obežná dráha je elipsa, takže smer k Slnku sa začiatkom januára, keď je Zem k Slnku najbližšie, posúva o 1,02° za deň a začiatkom júla len o 0,95° za deň. A pretože [[axial-tilt|zemská os je sklonená]], dráha Slnka je naklonená k nebeskému rovníku, a tak je nerovnomerný aj jeho postup na východ. Pravé slnečné dni sú koncom decembra až o 30 s dlhšie a v polovici septembra asi o 20 s kratšie. Rozdiely sa sčítavajú do časovej rovnice: slnečné hodiny sa v polovici februára oneskorujú za bežnými hodinami o 14 min 15 s a začiatkom novembra ich predbiehajú o 16 min 25 s.[^meeus] Slnko fotografované po celý rok v rovnakom čase podľa hodín vykreslí osmičku, analemu. Hodiny ukazujú stredný slnečný čas, čas pomyselného Slnka, ktoré sa pohybuje rovnomerne."
+        },
+        "daylight": {
+          "title": "Zemepisná šírka, dátum a dĺžka dňa",
+          "text": "Zemská os je sklonená o 23,44° a po celý rok mieri v priestore tým istým smerom. Terminátor preto delí každú rovnobežku na nerovnaké časti a to, aké nerovnaké, závisí od dátumu. O všetkom rozhodujú dva uhly: zemepisná šírka miesta φ a deklinácia Slnka δ, ktorá sa počas roka mení medzi +23,44° a −23,44°. Dĺžka dňa vyplýva zo vzťahu cos ω = −tan φ · tan δ, kde ω je polovica denného oblúka. Pohnite posuvníkmi: na rovníku sa deň po celý rok drží blízko 12 hodín, kým za polárnymi kruhmi môže Slnko zostať nad obzorom alebo pod ním celé týždne.",
+          "alt": "Naklonená Zem s jednou zvýraznenou rovnobežkou: jej osvetlená časť je jasná, nočná časť tlmená. Graf ukazuje výšku Slnka nad obzorom v priebehu dňa pre zvolenú zemepisnú šírku a dátum.",
+          "deep": "Vzorec z tohto kroku je podmienkou toho, aby Slnko stálo práve na obzore. Polohu Slnka na oblohe určujú tri uhly: [[latitude|zemepisná šírka]] pozorovateľa φ, [[declination|deklinácia]] Slnka δ a hodinový uhol ω, čiže uhol, o ktorý sa Zem otočila od miestneho slnečného poludnia, 15° za každú hodinu. Sférická trigonometria použitá na trojuholník, ktorý tvoria nebeský pól, zenit a Slnko, dáva výšku Slnka h:\n\n= sin h = sin φ · sin δ + cos φ · cos δ · cos ω\n\nAk položíme h = 0 a vydelíme výrazom cos φ · cos δ, zostane\n\n= cos ω₀ = −tan φ · tan δ\n\nSlnko je nad obzorom, kým hodinový uhol prebieha od −ω₀ po +ω₀, takže deň trvá 2ω₀ / 15° hodín.[^meeus]\n\n{{fig:daylight-geometry}}\n\nVezmime 50° s. š. pri júnovom [[solstice|slnovrate]], keď δ = +23,44°. Potom tan φ · tan δ = 1,192 × 0,434 = 0,517, ω₀ = 121,1° a deň trvá 16 h 09 min. Východ slnka sa v skutočnosti počíta so stredom Slnka 0,83° pod obzorom, čo pridá 13 minút: 16 h 22 min. V decembri sa znamienko δ zmení a výsledok je 7 h 51 min, s korekciou 8 h 04 min. Na [[equator|rovníku]] je tan φ = 0 a deň trvá 12 hodín bez ohľadu na dátum. Tam, kde |tan φ · tan δ| presiahne 1, rovnica nemá riešenie: Slnko nezapadá alebo nevychádza. Nastáva to pri |φ| > 90° − |δ|, čo pri slnovratoch znamená za hranicou 66,56°, teda za polárnymi kruhmi.\n\nNa poludnie stojí Slnko 90° − |φ − δ| nad obzorom: na 50° s. š. je to pri dvoch slnovratoch 63,4° a 16,6°. A deklinácia sleduje dátum dostatočne presne podľa vzťahu\n\n= δ ≈ 23,44° × sin(360° × (N − 81) / 365)\n\nkde N je poradové číslo dňa v roku. Sínusoida sa mení najrýchlejšie tam, kde prechádza nulou, takže dĺžka dňa sa najrýchlejšie mení pri [[equinox|rovnodennostiach]]: asi o 3,2 × tan φ minúty za deň, čo je na 50° takmer 4 minúty denne a na 60° 5,5 minúty. Okolo slnovratu sa celé týždne takmer nemení."
+        },
+        "twilight": {
+          "title": "Tri hĺbky súmraku",
+          "text": "Tma neprichádza so západom slnka. Vysoké vrstvy vzduchu sú ešte osvetlené Slnkom a rozptyľujú jeho svetlo nadol k zemi. Astronómovia delia stmievanie na tri fázy podľa toho, ako hlboko Slnko kleslo pod obzor. Počas občianskeho súmraku, do 6°, sa vonku ešte dá čítať. Počas nautického súmraku, do 12°, zostáva na mori viditeľný obzor a objavujú sa jasné hviezdy. Až pod 18°, keď sa končí astronomický súmrak, je obloha naozaj tmavá. Pri rovníku klesá Slnko strmo a súmrak je krátky; vo vysokých zemepisných šírkach môže v lete trvať celú noc.",
+          "alt": "Tmavý hrebeň s osamelým stromom na pozadí večernej oblohy. Ako Slnko klesá hlbšie pod obzor, žiara bledne z oranžovej cez tmavomodrú do čiernej a objavujú sa hviezdy.",
+          "deep": "Ako dlho [[twilight|súmrak]] trvá, závisí od uhla, pod ktorým dráha Slnka pretína obzor.[^usno-twilight] Na [[equator|rovníku]] klesá Slnko takmer kolmo, rýchlosťou 15° za hodinu: občiansky súmrak sa končí 21 minút po západe slnka a po 69 minútach je obloha úplne tmavá. Na [[latitude|zemepisnej šírke]] 50° s. š. je dráha šikmá a tých istých prvých 6° trvá pri [[equinox|rovnodennostiach]] 32 minút a pri júnovom [[solstice|slnovrate]] 45 minút. Pri letnom slnovrate danej pologule klesne Slnko o polnoci len 90° − 23,44° − |φ| pod obzor. Od 48,6° smerom k pólu je to menej než 18° a astronomická tma nenastane vôbec. Od 60,6° smerom k pólu je to menej než 6° a občiansky súmrak trvá od západu do východu slnka: to sú „biele noci“ miest v blízkosti 60°.\n\n{{fig:twilight-angles}}\n\nFarby sú vecou dĺžky dráhy. Molekuly vzduchu rozptyľujú svetlo úmerne 1/λ⁴, takže modré svetlo s vlnovou dĺžkou 450 nm sa rozptyľuje 4,4-krát silnejšie než červené so 650 nm. Slnečné svetlo od obzoru prechádza asi 38-krát väčším množstvom vzduchu než svetlo zo zenitu a cestou stratí väčšinu modrej; to, čo dorazí, je oranžové a červené. Po západe slnka sa otočte chrbtom k žiare. Od opačného obzoru stúpa modrosivý pás: tieň Zeme na jej vlastnej atmosfére. Jeho ružový horný lem, Venušin pás, je vzduch, ktorý ešte zachytáva sčervenené slnečné svetlo. Sýta modrá nad hlavou počas „modrej hodiny“ má inú príčinu: slnečné svetlo dopadajúce pod malým uhlom prechádza dlhou dráhou cez ozónovú vrstvu, ktorá pohlcuje oranžové a červené svetlo v Chappuisovom páse.\n\nTri hranice sú zapísané aj v predpisoch. V letectve sa noc spravidla začína koncom večerného občianskeho súmraku. Navigátori so sextantom pracujú počas nautického súmraku, v jedinom čase, keď sú hviezdy aj morský obzor viditeľné súčasne. Viaceré náboženské kalendáre určujú čas modlitieb alebo začiatok dňa podľa hĺbky Slnka pod obzorom alebo podľa prvých hviezd a observatóriá začínajú pracovať, keď sa skončí astronomický súmrak."
+        },
+        "proof": {
+          "title": "Ako vieme, že sa otáča práve Zem?",
+          "text": "Dvetisíc rokov bola otáčajúca sa Zem menšinovým názorom. Aristarchos ju navrhol v 3. storočí pred n. l. a Árjabhata v roku 499 n. l., no Ptolemaiova námietka sa zdala rozhodujúca: na rotujúcej Zemi by oblaky aj hodené kamene museli zaostávať. Kopernik túto myšlienku v roku 1543 oživil a Galileo Galilei vysvetlil, prečo nič necítime, no priamy dôkaz prišiel až v roku 1851. Léon Foucault zavesil pod kupolu parížskeho Panthéonu závažie s hmotnosťou 28 kg na drôte dlhom 67 m. Kyvadlo si zachováva rovinu kyvu, kým sa podlaha pod ním otáča, takže sa zdá, že sa táto rovina stáča: o 15° × sin φ za hodinu, v Paríži o celý kruh asi za 32 hodín, na póloch za jeden deň a na rovníku vôbec.",
+          "alt": "Mosadzné kyvadlo sa kýve na dlhom drôte nad tmavou podlahou, okolo ktorej sú dokola rozostavené malé kolíky. Smer jeho kyvu sa pomaly stáča a kyvadlo zráža kolíky jeden po druhom.",
+          "deep": "Antické argumenty proti otáčajúcej sa Zemi boli fyzikálne. Kameň hodený kolmo nahor dopadne späť na miesto, odkiaľ vyletel, tvrdil Aristoteles; oblaky a všetko, čo lieta, nezaostávajú, dodal Ptolemaios.[^ptolemy] Herakleides, Aristarchos a Árjabhata, ktorý hviezdy prirovnal k brehu rieky pozorovanému z plávajúceho člna, nechali Zem rotovať, no na námietku neodpovedali.[^aryabhata] V Paríži 14. storočia otázku zvažoval Jean Buridan a odpoveď našiel Nicole Oresme: šíp, vzduch aj zem sa pohybujú spoločne. Obaja však Zem ponechali v pokoji.[^kuhn] Galileiho lodná kajuta z roku 1632, v ktorej nič neprezradí rovnomerný pohyb lode, urobila z tejto odpovede princíp.[^galileo]\n\nRotácia však nie je rovnomerný priamočiary pohyb a zanecháva stopy. Newton predpovedal vydutie na [[equator|rovníku]], v rozpore s francúzskymi geodetickými meraniami, z ktorých vychádzala Zem pretiahnutá smerom k [[pole|pólom]]. Výpravy do Peru (1735 – 1744) a do Laponska (1736 – 1737) zmerali dĺžku jedného stupňa [[latitude|zemepisnej šírky]] a spor rozhodli: rovníkový polomer je 6 378,1 km, polárny 6 356,8 km. Voľne pustené závažie by okrem toho malo dopadnúť mierne na východ od zvislice, pretože vrchol veže sa pohybuje rýchlejšie než jej päta. Guglielmini v Bologni (1791) a Benzenberg v Hamburgu (1802) našli náznaky tohto javu. V roku 1831 nechal Ferdinand Reich padať gule 158 m banskou šachtou vo Freibergu a nameral 28 mm, v zhode s predpoveďou.\n\nFoucault urobil otáčanie viditeľným. V januári 1851 uvidel vo svojej pivnici, ako sa stáča kyv kyvadla na drôte dlhom 2 m, pokus zopakoval na Parížskom observatóriu a potom zavesil v Panthéone kyvadlo s periódou 16,4 s.[^foucault-1851] Rovina kyvu [[foucault-pendulum|Foucaultovho kyvadla]] sa stáča o 360° × sin φ za [[sidereal-day|hviezdny deň]]: v Paríži o 11,3° za hodinu, o celý kruh za 31,8 hodiny. V roku 1852 zostrojil druhý detektor rotácie a nazval ho gyroskop.\n\n{{fig:foucault-rate}}\n\nDnes prstencové laserové gyroskopy a rádioteleskopy pozorujúce vzdialené kvazary sledujú [[rotation|rotáciu]] s presnosťou na niekoľko milióntin sekundy. Tá istá fyzika je v meteorológii známa ako Coriolisov efekt: stáča pasáty na západ a spôsobuje, že cyklóny sa na dvoch [[hemisphere|pologuliach]] točia opačnými smermi. Vodu vo vani však neusmerňuje: tam je príliš slabý."
+        },
+        "slowing": {
+          "title": "Deň sa predlžuje",
+          "text": "Dĺžka dňa nie je konštanta. Mesiac dvíha v oceánoch slapové vlny, a pretože sa Zem otáča rýchlejšie, než Mesiac obieha, trenie unáša tieto vlny pred Mesiac. Príťažlivosť Mesiaca na ne pôsobí ako brzda: deň sa predlžuje asi o 1,7 milisekundy za storočie. Mesiac to na oplátku odtláča ďalej od Zeme, o 3,8 cm ročne. Nazbiera sa to. Prírastkové pásiky fosílnych koralov ukazujú, že pred 400 miliónmi rokov mal rok asi 400 dní a každý z nich trval menej než 22 hodín.",
+          "alt": "Zem a Mesiac. Oceán je na dvoch stranách Zeme vydutý a obe slapové vlny sú pootočené mierne pred spojnicu s Mesiacom.",
+          "deep": "Brzdenie je výmenou momentu hybnosti. [[rotation|Rotácia]] Zeme unáša slapovú vlnu pred Mesiac a gravitácia Mesiaca ju ťahá späť: tento moment sily rotáciu spomaľuje. Slapová vlna zasa ťahá Mesiac dopredu a dvíha ho na širšiu [[orbit|obežnú dráhu]]. Čo Zem stráca, Mesiac získava; energia stratená [[tidal-friction|slapovým trením]] sa mení na teplo, najmä v plytkých moriach. Meranie času letu laserových impulzov k odrážačom, ktoré na Mesiaci zanechali posádky Apolla a sovietske vozidlá Lunochod, ukazuje, že vzdialenosť rastie o 3,83 cm ročne.[^williams-boggs-2016]\n\nSamotné slapy by deň predlžovali o 2,3 ms za storočie. Pozorovaný priemer je 1,78 ms, najmä preto, že sa planéta po poslednej dobe ľadovej ešte stále vracia do pôvodného tvaru: pevnina kedysi stlačená ľadom sa dvíha, Zem je čoraz menej sploštená a podobne ako krasokorčuliar, ktorý pritiahne ruky k telu, sa otáča o čosi rýchlejšie.[^stephenson-2016] Babylonskí, čínski, grécki a arabskí astronómovia zaznamenávali, kedy a kde videli zatmenia, a to už od roku 720 pred n. l. Ak ich spätne vypočítame pre rovnomerne sa otáčajúcu Zem, tie najstaršie vychádzajú takmer o štvrť otáčky inde, než kde ich naozaj pozorovali. Chyba hodín narastá s druhou mocninou času, približne 32,5 × t² sekundy, kde t je počet storočí od roku 1825, a pri roku 720 pred n. l. dosahuje takmer šesť hodín.\n\n{{fig:length-of-day}}\n\nFosílie a horniny tento záznam predlžujú. V roku 1963 spočítal John Wells jemné denné vrúbky v ročných pásikoch devónskych koralov a našiel ich asi 400 na rok.[^wells-1963] Rok sa takmer nezmenil, má 8 766 hodín, takže deň trval asi 21,9 hodiny. Lastúrnik zo skupiny rudistov z neskorej kriedy, starý 70 miliónov rokov, zaznamenal v chemickom zložení svojej schránky 372 dní v roku: deň dlhý 23,5 hodiny.[^dewinter-2020] Slapové sedimenty staré 620 miliónov rokov dávajú asi 21,9 hodiny.[^williams-2000] Brzdenie nebolo rovnomerné: závisí od toho, ako silno oceánske panvy rezonujú so slapmi, a dnešné tempo je nezvyčajne vysoké. Keby nič nezasiahlo, deň a mesiac by sa napokon vyrovnali na hodnote asi 47 dnešných dní. Slnko sa stane červeným obrom dávno predtým."
+        },
+        "timekeeping": {
+          "title": "Rotácia, na ktorej staviame",
+          "text": "Moderná technika má rotáciu Zeme v sebe zabudovanú. Družica 35 786 km nad rovníkom obehne Zem raz za hviezdny deň, a preto visí nad jedným miestom: z tejto geostacionárnej dráhy k nám prichádza televízia aj snímky počasia. Rakety štartujú smerom na východ a z miest čo najbližšie k rovníku, aby zadarmo získali až 465 m/s. Satelitná navigácia musí poznať orientáciu planéty s presnosťou na zlomok milisekundy, pretože za jednu milisekundu sa rovník posunie o 46 cm. A keďže atómové hodiny predbiehajú spomaľujúcu sa Zem, od roku 1972 bolo do svetového času pridaných 27 priestupných sekúnd.",
+          "alt": "Zem pri pohľade z diaľky s dvoma obežnými dráhami zakreslenými v mierke: široký prstenec ďaleko od Zeme, kde družica drží krok s povrchom pod sebou, a malý prstenec tesne pri Zemi, po ktorom uháňa vesmírna stanica.",
+          "deep": "Občiansky čas je kompromisom medzi dvojimi hodinami. [[utc|UTC]] počíta atómové sekundy; UT1 je nameraný uhol [[rotation|rotácie]] Zeme. Od roku 1972 sa [[leap-second|priestupná sekunda]] vkladala vždy, keď hrozilo, že sa tieto dva časy rozídu o viac než 0,9 s: do konca roka 2016 to bolo 27-krát a odvtedy ani raz.[^iers] Minúta so 61 sekundami dá softvéru zabrať. V roku 2012 priestupná sekunda odhalila chybu v jadre Linuxu, ktorá narušila prevádzku veľkých webových stránok a odbavovacieho systému jednej leteckej spoločnosti, a v roku 2015 viaceré burzy preventívne zmenili obchodné hodiny. Veľkí prevádzkovatelia dnes sekundu navyše rozkladajú do mnohých hodín, čomu sa hovorí „leap smear“. V roku 2022 sa Generálna konferencia pre miery a váhy uzniesla, že do roku 2035 sa povolená odchýlka zväčší.[^cgpm-2022]\n\nSatelitná navigácia od tohto rozdielu závisí: obežné dráhy sa počítajú v sústave pevne spojenej s hviezdami, prijímače stoja na otáčajúcej sa zemi a chyba 1 ms v orientácii Zeme posunie [[equator|rovník]] o 46 cm. Výška [[geostationary-orbit|geostacionárnej dráhy]] vyplýva z tretieho Keplerovho zákona pri T = 86 164 s a GM = 398 600 km³/s² pre Zem:\n\n= r = (GM · T² / 4π²)^(1/3) = 42 164 km\n\nTo je vzdialenosť od stredu Zeme; po odčítaní rovníkového polomeru zostane 35 786 km. Rýchlosť smerom na východ, ktorú miesto štartu dostáva zadarmo, je 465 m/s × cos φ: 463 m/s v Kourou (5° s. š.), ale 323 m/s na Bajkonure (46° s. š.).\n\nRotáciu v sebe nesú aj telá. Bez denného svetla a hodín bežia [[circadian-rhythm|vnútorné hodiny]] človeka s priemernou periódou 24,18 hodiny a svetlo ich musí každý deň nanovo nastaviť.[^czeisler-1999] Prispôsobujú sa len asi o hodinu denne, preto pásmová choroba trvá celé dni, a dlhodobá nočná práca sa spája s vyšším rizikom srdcovo-cievnych a metabolických ochorení. Rovnaký odtlačok nesie aj hospodárstvo: dopyt po elektrine sleduje dennú krivku, ktorej sa elektrárne musia prispôsobovať hodinu po hodine, a obchodovanie s menami sa nikdy nezastaví; s otáčaním planéty sa presúva zo Sydney a Tokia do Londýna a New Yorku."
+        },
+        "open": {
+          "title": "Čo ešte stále nevieme",
+          "text": "Deň a noc vznikajú tým, že sa jedna planéta otáča v slnečnom svetle, a takmer každý detail sa dá vypočítať na stáročia dopredu. Takmer: samotná rotácia sa predpovedať nedá. Vetry, oceánske prúdy, zemetrasenia, topiaci sa ľad aj prúdenie tekutého železa v jadre ju menia o zlomky milisekundy. Okolo roku 2020 sa Zem nečakane zrýchlila; 29. jún 2022 bol o 1,59 ms kratší než 24 hodín, najkratší deň, aký dovtedy atómové hodiny namerali. Topenie polárneho ľadu medzitým presúva hmotu k rovníku a rotáciu opäť spomaľuje. Strážcovia času sa rozhodli, že do roku 2035 sa priestupnej sekundy vzdajú.",
+          "alt": "Celá Zem, ktorá sa pomaly otáča vo vesmíre; terminátor prechádza cez oceány a kontinenty.",
+          "deep": "V priebehu desaťročí dĺžka dňa kolíše o niekoľko milisekúnd, oveľa viac, než dokážu vysvetliť vetry a oceány. Zvyčajným vysvetlením je výmena momentu hybnosti medzi tekutým vonkajším jadrom a plášťom, lenže jadro nemožno pozorovať priamo a toto kolísanie sa nedá predpovedať. Menšie oscilácie s periódami okolo 6 a 8,6 roka sa pripisujú vnútornému jadru alebo vlnám vo vonkajšom jadre. O ich výklade sa stále vedú spory.\n\nOd roku 2020 bola [[rotation|rotácia]] taká rýchla, že atómové hodiny zaznamenávali dni kratšie než 86 400 s; 29. júna 2022 dosiahol tento rozdiel 1,59 ms. Keby trend pokračoval, [[utc|UTC]] by potreboval prvú zápornú [[leap-second|priestupnú sekundu]], minútu s 59 sekundami, s akou sa v prevádzke ešte nestretol nijaký počítačový systém. V roku 2024 Duncan Agnew vypočítal, že jadro zrýchľuje zvyšok planéty približne od roku 1972 a že topenie polárneho ľadu, ktoré presúva hmotu k [[equator|rovníku]] a rotáciu spomaľuje, odsunulo zápornú priestupnú sekundu asi o tri roky, približne na rok 2029.[^agnew-2024]\n\nRovnako neistá je aj dávna minulosť. Krátko po vzniku Mesiaca trval deň pravdepodobne len niekoľko hodín. Podľa jednej hypotézy sa predlžovanie v proterozoiku na veľmi dlhý čas zastavilo pri hodnote okolo 19,5 hodiny. Slnko ohrieva atmosféru a vyvoláva v nej slapy, ktorých moment sily tlačí Zem dopredu; pri takejto dĺžke dňa by atmosféra rezonovala dosť silno na to, aby brzdenie Mesiacom zrušila. Geologických údajov je málo a zostáva to hypotézou.\n\nKoncový stav ukazujú iné svety. Mnohé planéty obiehajúce tesne okolo malých chladných hviezd by mali mať viazanú rotáciu, s jednou [[hemisphere|pologuľou]] vo večnom dni a druhou vo večnej noci. Či si taká planéta dokáže udržať atmosféru a či vetry dokážu preniesť na tmavú stranu dosť tepla, sa dnes overuje meraním infračerveného žiarenia oboch strán vesmírnymi ďalekohľadmi. Tieto planéty sú prirodzenými experimentmi, ktoré ukazujú, čo rotácia znamená pre klímu."
+        }
+      },
+      "labels": {
+        "terminator": "Terminátor",
+        "daySide": "Denná strana",
+        "nightSide": "Nočná strana · svetlá miest",
+        "equatorSpeed": "Rovník\n465 m/s · 1 670 km/h",
+        "toStar": "K vzdialenej hviezde",
+        "toSun": "K Slnku",
+        "siderealTurn": "O hviezdny deň neskôr\nrovnaký smer v priestore",
+        "solarTurn": "Ešte asi 1° do smeru k Slnku\n+3 min 56 s",
+        "orbitPath": "Obežná dráha · asi 1° za deň",
+        "enlarged": "Uhly sú pre názornosť zväčšené",
+        "axisTilt": "Sklon osi 23,44°",
+        "latitudeCircle": "{lat} · deň {hours}",
+        "subsolar": "Slnko v zenite na {lat}",
+        "subsolarEquator": "Slnko v zenite na rovníku",
+        "sunAltitude": "Slnko {deg}° nad obzorom\n{phase}",
+        "sunDepression": "Slnko {deg}° pod obzorom\n{phase}",
+        "swingPlane": "Rovina kyvu",
+        "floorTurns": "Podlaha sa otáča so Zemou",
+        "pendulumRate": "{rate}° za hodinu\ncelý kruh za {hours} h",
+        "pendulumStill": "Na rovníku sa rovina nestáča",
+        "moon": "Mesiac\nvzďaľuje sa o 3,8 cm ročne",
+        "bulge": "Slapová vlna\nrotácia Zeme ju unáša dopredu",
+        "brake": "Mesiac priťahuje slapovú vlnu,\na tým brzdí rotáciu",
+        "lengthening": "Deň: +1,7 ms za storočie",
+        "geo": "Geostacionárna dráha\n35 786 km · jeden obeh za hviezdny deň",
+        "station": "Vesmírna stanica\n400 km · jeden obeh za 93 min",
+        "hovering": "Zostáva nad tým istým miestom",
+        "shortestDay": "29. júna 2022\n24 h mínus 1,59 ms"
+      },
+      "strings": {
+        "latitude": "Zemepisná šírka",
+        "date": "Dátum",
+        "north": "{deg}° s. š.",
+        "south": "{deg}° j. š.",
+        "equatorName": "Rovník",
+        "hoursMinutes": "{h} h {m} min",
+        "daylight": "Dĺžka dňa",
+        "noonAltitude": "Slnko na poludnie",
+        "sunriseSunset": "Východ · západ slnka",
+        "solarTime": "Časy sú v miestnom slnečnom čase: Slnko je najvyššie o 12:00.",
+        "riseSet": "{rise} · {set}",
+        "noRiseSet": "—",
+        "degrees": "{deg}°",
+        "declination": "Deklinácia",
+        "polarDay": "Polárny deň: Slnko nezapadá",
+        "polarNight": "Polárna noc: Slnko nevychádza",
+        "presetEquator": "Rovník",
+        "presetTropic": "Obratník",
+        "presetMid": "45°",
+        "presetCircle": "Polárny kruh",
+        "presetPole": "Pól",
+        "marchEquinox": "Marcová rovnodennosť",
+        "juneSolstice": "Júnový slnovrat",
+        "septemberEquinox": "Septembrová rovnodennosť",
+        "decemberSolstice": "Decembrový slnovrat",
+        "chartTitle": "Výška Slnka počas dňa",
+        "chartHorizon": "Obzor",
+        "chartNoon": "Poludnie",
+        "chartMidnight": "Polnoc",
+        "sunHeight": "Výška Slnka",
+        "sunSink": "Nechať Slnko klesať",
+        "twilightStage": "Fáza",
+        "phaseDay": "Deň",
+        "phaseCivil": "Občiansky súmrak",
+        "phaseNautical": "Nautický súmrak",
+        "phaseAstronomical": "Astronomický súmrak",
+        "phaseNight": "Noc",
+        "pendulumLatitude": "Zemepisná šírka sály",
+        "pendulumParis": "Paríž",
+        "pendulumNorthPole": "Severný pól",
+        "pendulumSouthPole": "Južný pól",
+        "pendulumTurned": "Rovina sa stočila",
+        "turnedIn": "o {deg}° za {h} h {m} min",
+        "swingNote": "Takto zrýchlené je len stáčanie roviny: jeden skutočný kmit trvá 16,4 s.",
+        "spedUp": "Zobrazené {n}-krát rýchlejšie než v skutočnosti",
+        "exaggerated": "Slapová vlna je silno zveličená; vzdialenosť nie je v mierke"
+      },
+      "article": {
+        "title": "Nedokonalé hodiny: krátke dejiny dňa",
+        "lead": "Striedanie dňa a noci bolo prvými hodinami. Trvalo dvetisíc rokov, kým sa zistilo, čo sa vlastne otáča, a ďalšie storočie, kým sa ukázalo, že tieto hodiny nejdú presne.",
+        "body": "## Šestnásť východov slnka\n\nČlen posádky Medzinárodnej vesmírnej stanice vidí Slnko vychádzať asi 16-krát za 24 hodín. Stanica obletí Zem každých 93 minút vo výške asi 400 km a pri každom obehu prejde tieňom planéty. Pri pohľade odtiaľ niet čo vysvetľovať. Slnko svieti bez prerušenia, jedna polovica zemegule pod stanicou je osvetlená a to, či je deň alebo noc, je jednoducho otázkou miesta, na ktorom sa človek nachádza.\n\nNa zemi je to isté striedanie pomalé, tiché a dokonale plynulé. Človeka stojaceho na [[equator|rovníku]] unáša Zem na východ rýchlosťou 465 m/s, 1,4-násobkom rýchlosti zvuku, a on nič necíti.[^nasa-earth-facts] Obloha sa pritom viditeľne otáča. Po väčšinu dejín bolo rozumné usúdiť, že nebesia sa otáčajú okolo nehybnej Zeme. To, ako tento záver padol, je príbehom o tom, čo sa uznáva za dôkaz.\n\n## Prečo bola nehybná Zem rozumným názorom\n\nGrécki astronómovia vedeli, že Zem je guľa, a chápali, že denná otáčka Zeme by vytvorila presne tú istú oblohu ako denná otáčka nebies. Herakleides z Pontu navrhol otáčajúcu sa Zem v 4. storočí pred n. l. a Aristarchos zo Samu pridal [[orbit|obežnú dráhu]] okolo Slnka. Myšlienka bola odmietnutá z fyzikálnych dôvodov. Aristoteles upozornil, že kameň hodený kolmo nahor sa vráti na miesto, odkiaľ vyletel, čo by sa nemalo stať, keby sa zem medzitým posunula ďalej. Ptolemaios v 2. storočí n. l. rozšíril tento argument na oblaky a na všetko, čo lieta: to všetko by uháňajúci povrch musel nechať za sebou.[^ptolemy] Nič také nevidno. Vo fyzike, v ktorej každý pohyb potrebuje neustále pôsobiacu príčinu, sú tieto námietky opodstatnené.\n\nAlternatíva nikdy nezmizla. V roku 499 n. l. indický astronóm Árjabhata napísal, že hviezdy sa na západ pohybujú len zdanlivo, tak ako sa človeku v člne zdá, že breh rieky sa pohybuje dozadu.[^aryabhata] V Paríži v roku 1377 rozobral Nicole Oresme grécke námietky jednu po druhej: šíp vystrelený nahor sa spolu so zemou a vzduchom pohybuje na východ, takže sa k lukostrelcovi vráti, či sa Zem otáča, alebo nie. Dospel k záveru, že otázku nemôže rozhodnúť nijaké pozorovanie, a potom sa priklonil k tradícii.\n\nKopernik urobil v roku 1543 zo Zeme planétu s dennou [[rotation|rotáciou]] a ročným obehom, no novú fyziku nemal a Ptolemaiovi odpovedal podobne ako Oresme.[^copernicus] Jeho najlepším argumentom bola úmernosť: je prirodzenejšie, aby sa raz za deň otočila malá guľa, než aby okolo nej uháňala celá sféra hviezd. Chýbajúcu fyziku dodal Galileo Galilei. Vo svojom *Dialógu* z roku 1632 opisuje kajutu v podpalubí lode kĺzajúcej po pokojnej hladine. Motýle lietajú tak ako v prístave, kvapky padajú rovno do misky a lopta hodená priateľovi nepotrebuje smerom k prove viac sily než smerom ku korme.[^galileo] Rovnomerný pohyb sa zvnútra nedá zistiť. To je princíp relativity a vysvetľuje, prečo pohyb Zeme necítime.[^kuhn]\n\nZároveň to zvýšilo cenu dôkazu. Ak sa rovnomerný pohyb nedá zistiť, otáčajúcu sa Zem môže prezradiť len odchýlka od rovnomernosti: bod na jej povrchu sa pohybuje po kružnici a pohyb po kružnici je zrýchlený. Účinok je malý. Na rovníku je toto zrýchlenie 0,034 m/s², asi 0,35 % tiažového zrýchlenia. V roku 1672 astronóm Jean Richer zistil, že jeho kyvadlové hodiny nastavené v Paríži sa v Cayenne, 5° od rovníka, oneskorujú asi o dve a pol minúty denne. Dôvod podal Newton: slabšia efektívna tiaž na planéte sploštenej vlastnou rotáciou. Geodetické merania v 30. rokoch 18. storočia sploštenie potvrdili, pokusy s padajúcimi závažiami zachytili odchýlku niekoľkých milimetrov smerom na východ a v roku 1851 nechal Léon Foucault verejnosť sledovať, ako sa podlaha Panthéonu otáča pod [[foucault-pendulum|kyvadlom]].[^foucault-1851] Vtedy už nijakého astronóma nebolo treba presviedčať. Kyvadlo bolo dôležité tým, že rotáciu ukázalo v uzavretej miestnosti, bez jediného pohľadu na oblohu.\n\n## Ako sa z dňa stala meraná veličina\n\nPrvými hodinami boli tiene. Slnečné hodiny ukazujú pravý slnečný čas: poludnie je okamih, keď Slnko prechádza miestnym [[meridian|poludníkom]], a s každým stupňom [[longitude|zemepisnej dĺžky]] ďalej na západ nastáva o štyri minúty neskôr. Keď sa v druhej polovici 17. storočia stali kyvadlové hodiny spoľahlivými, rozchádzali sa so slnečnými hodinami až o štvrť hodiny, a to podľa vzoru, ktorý sa opakoval každý rok. Pravdu mali kyvadlové hodiny. Pravý [[solar-day|slnečný deň]] sa mení s ročnými obdobiami a astronómovia zaviedli stredný slnečný čas, ktorý udáva pomyselné Slnko pohybujúce sa stálou rýchlosťou. Železnica a telegraf potom urobili miestny čas nepraktickým. V roku 1884 zvolila medzinárodná konferencia poludník prechádzajúci Greenwichom za počiatok zemepisnej dĺžky a vyrástol z neho systém [[time-zone|časových pásiem]]: 24 pásiem, každé v ideálnom prípade široké 15°, pretože Zem sa za hodinu otočí o 15°.\n\nSamotná sekunda bola zlomkom dňa. Jej definícia sa zmenila dvakrát:\n\n| Obdobie | Definícia sekundy |\n| do roku 1960 | 1/86 400 stredného slnečného dňa |\n| 1960 – 1967 | 1/31 556 925,9747 tropického roka 1900 |\n| od roku 1967 | 9 192 631 770 periód mikrovlnného prechodu atómu cézia 133 |\n\nK prvej zmene došlo preto, že Zem ako etalón zlyhala. Od 30. rokov 20. storočia kremenné hodiny ukazovali, že planéta sa s ročnými obdobiami zrýchľuje a spomaľuje, a staré pozorovania Mesiaca a planét ukázali, že jej rotácia kolíše aj v priebehu desaťročí. Atómová sekunda bola prispôsobená astronomickej sekunde, ktorú nahradila, a tá zasa odrážala priemernú dĺžku dňa v 19. storočí. Zem odvtedy spomalila. V 70. rokoch 20. storočia už deň trval asi o 3 ms dlhšie než 86 400 atómových sekúnd a tento rozdiel narastie na celú sekundu približne za rok. Práve tento nesúlad, a nie nejaká náhla zmena planéty, je dôvodom, prečo boli [[leap-second|priestupné sekundy]] potrebné od samého začiatku.[^stephenson-2016]\n\n## Jedna rotácia, mnoho dôsledkov\n\nVeľa z toho, čo vysvetľujú iné témy, je tá istá otáčajúca sa guľa videná z inej strany.\n\n- **Ročné obdobia.** [[axial-tilt|Sklon osi]], ktorý dni predlžuje a skracuje, zároveň dvíha a znižuje poludňajšie Slnko. Dlhé dni a strmo dopadajúce lúče spolu tvoria leto.\n- **Príliv a odliv.** Zem sa otáča pod dvoma slapovými vlnami oceánskej vody, ktoré zostávajú zhruba na jednej priamke s Mesiacom. Keďže sa Mesiac medzitým posúva po vlastnej obežnej dráhe, to isté miesto sa s tou istou vlnou stretne znova po 24 h 50 min, podľa rovnakej aritmetiky, aká oddeľuje slnečný deň od [[sidereal-day|hviezdneho dňa]]. Práve [[tidal-friction|trenie týchto slapov]] predlžuje deň.\n- **Farba oblohy.** [[twilight|Súmrak]], červené západy slnka aj modrá poludňajšia obloha vznikajú tým, že vzduch rozptyľuje slnečné svetlo. Rotácia mení len to, koľkým vzduchom musí svetlo prejsť.\n- **Fázy Mesiaca.** Aj Mesiac má [[terminator|terminátor]] a jeho fázy sú naším meniacim sa pohľadom na jeho dennú stranu. Jeden deň tam trvá 29,5 pozemského dňa, pretože to isté trenie, pôsobiace na Mesiac, ho dávno spomalilo natoľko, že k Zemi obracia stále tú istú tvár.\n\n## V čom sa vzdelaní dospelí často mýlia\n\n- **„Zem sa otočí raz za 24 hodín.“** Otočí sa raz za 23 h 56 min 4 s. Dvadsaťštyri hodín je čas od jedného poludnia do nasledujúceho, na čo treba asi 361° rotácie.\n- **„Leto je vtedy, keď je Zem najbližšie k Slnku.“** Zem je k Slnku najbližšie začiatkom januára a najďalej začiatkom júla a vzdialenosť sa mení len asi o 3 %. Ročné obdobia spôsobuje sklon osi, a preto sú na dvoch [[hemisphere|pologuliach]] opačné.\n- **„Pri rovnodennosti sú deň a noc rovnako dlhé.“** Stred Slnka je nad geometrickým obzorom 12 hodín, ale východ slnka sa počíta od horného okraja a [[refraction|lom svetla]] Slnko zdvíha. V deň [[equinox|rovnodennosti]] trvá denné svetlo na rovníku 12 h 07 min a na 50° 12 h 10 min. V stredných zemepisných šírkach sú deň a noc naozaj rovnako dlhé niekoľko dní pred jarnou rovnodennosťou a niekoľko dní po jesennej rovnodennosti.\n- **„Na druhej pologuli sa voda v odtoku krúti opačne.“** Na vodu, ktorá sa pohybuje rýchlosťou 1 cm/s, pôsobí Coriolisovo zrýchlenie rovné asi desaťmilióntine tiažového zrýchlenia. O smere rozhoduje tvar nádoby a zvyškový pohyb vody. Jav sa podarilo preukázať v roku 1962 iba v laboratórnych podmienkach, v symetrickej nádrži širokej asi 2 m, v ktorej voda deň odstála.\n- **„[[geostationary-orbit|Geostacionárna družica]] je mimo dosahu gravitácie.“** Vo výške 35 786 km má gravitácia stále 2,3 % svojej sily pri povrchu, 0,22 m/s², a práve ona zakrivuje dráhu družice do kružnice. Na vesmírnej stanici je to takmer 90 %. Astronauti sa vznášajú preto, lebo neustále voľne padajú.\n\n## Čo od toho závisí\n\nKeďže sa Zem otáča o 15° za hodinu, zemepisná dĺžka je čas. Navigátor, ktorý si so sebou vezie čas referenčného poludníka a pozoruje miestne poludnie, pozná zemepisnú dĺžku lode: jeden stupeň na každé štyri minúty rozdielu. Na rovníku posunie chyba hodín o jednu minútu loď 28 km od jej skutočnej polohy. Bol to veľký praktický problém 18. storočia a vyriešil ho štvrtý námorný chronometer Johna Harrisona: pri plavbe na Jamajku v rokoch 1761 – 1762 sa za 81 dní oneskoril asi o 5 s.\n\nDnes sú úlohy obrátené. Čas udržiavajú atómové hodiny a rotácia je veličina, ktorú treba každý deň merať rádioteleskopmi a družicovými sieťami.[^iers] Satelitná navigácia, sledovanie kozmických sond aj astronómia potrebujú poznať smer, ktorým je planéta natočená, s presnosťou na zlomok milisekundy. Staršie využitia zostávajú. Vzorce pre východ slnka a pre výšku poludňajšieho Slnka rozhodujú o výnose solárneho panela, o zatienení budovy aj o časovom pláne elektrickej siete. A ľudské telo s vnútornými hodinami nastavenými približne na 24 hodín platí za každú odpracovanú noc a za každé prekročené časové pásmo.\n\n## Čo si vyskúšať\n\n1. **Nájdite svoje slnečné poludnie.** Okolo poludnia si každých pár minút označte koniec tieňa zvislej palice. Najkratší tieň označuje miestne slnečné poludnie. Od 12:00 na hodinách sa líši o štyri minúty za každý stupeň zemepisnej dĺžky medzi vami a stredným poludníkom vášho časového pásma, o časovú rovnicu (až 16 minút) a o hodinu tam, kde platí letný čas. Očakávanú hodnotu udá online slnečná kalkulačka.[^noaa-solcalc]\n2. **Pozorujte, ako stúpa tieň Zeme.** Za jasného večera sa asi štvrť hodiny po tom, čo Slnko zmizlo, postavte chrbtom k západu slnka. Modrosivý pás stúpajúci od obzoru je tieň planéty na jej vlastnej atmosfére. Ružový lem nad ním sa nazýva Venušin pás.\n3. **Zmerajte čas jednej hviezde.** Z pevného miesta si zaznamenajte okamih, keď jasná hviezda zmizne za okrajom strechy. Nasledujúcu noc sa to stane o 3 min 56 s skôr. Zmerali ste hviezdny deň.\n4. **Odhadnite svoju [[latitude|zemepisnú šírku]].** Vezmite dĺžku svojho najkratšieho dňa, odčítajte asi štvrť hodiny na lom svetla a šírku slnečného kotúča a hodiny vynásobte 7,5°, čím dostanete uhol ω₀. Potom tan φ = 2,31 × cos ω₀. Najkratší deň dlhý 8 h 04 min dá 7 h 51 min, ω₀ = 58,9°, tan φ = 1,19 a φ = 50°.\n5. **Navštívte Foucaultovo kyvadlo.** Majú ho mnohé vedecké múzeá a univerzity. Zmerajte, ako dlho trvá, kým sa rovina kyvu stočí o 10°, a výsledok porovnajte s hodnotou 15° × sin φ za hodinu.\n\n## Stále otvorené\n\nRotáciu Zeme možno merať s presnosťou na milióntiny sekundy, a predsa ju nemožno predpovedať: priestupné sekundy sa oznamujú len asi pol roka vopred. Najväčšie výkyvy zrejme vznikajú v tekutom jadre, ktoré nijaký prístroj nedokáže pozorovať priamo. Od roku 2020 sa planéta otáča tak rýchlo, že sa črtá možnosť zápornej priestupnej sekundy, a podľa jednej štúdie topenie polárneho ľadu, ktoré rotáciu spomaľuje, tento okamih odsunulo asi o tri roky.[^agnew-2024] Strážcovia času sa dohodli, že najneskôr od roku 2035 nechajú atómový čas a čas Zeme rozísť sa viac než doteraz, no zatiaľ sa nedohodli, o koľko.[^cgpm-2022] A dlhá história dňa, od niekoľkých hodín v časoch, keď bol Mesiac mladý, po dnešných 24 hodín, je známa len v hŕstke časových bodov. Každá fosílna schránka či pásikovaný sediment, v ktorom sa zachoval počet dní v roku, pridáva ďalší."
+      },
+      "quiz": {
+        "sidereal": {
+          "q": "Vzhľadom na vzdialené hviezdy trvá jedna otáčka Zeme…",
+          "options": [
+            "23 h 56 min 4 s",
+            "24 h 00 min 00 s",
+            "24 h 03 min 56 s"
+          ],
+          "explain": "To je hviezdny deň. Slnečný deň dlhý 24 hodín je asi o štyri minúty dlhší, pretože Zem sa musí pootočiť ešte o kúsok, aby dohonila Slnko, ktorého smer sa posunul asi o 1°, kým Zem postúpila po svojej obežnej dráhe."
+        },
+        "equator-speed": {
+          "q": "Odhadnite: akou rýchlosťou sa v dôsledku rotácie Zeme pohybuje bod na rovníku?",
+          "unit": "km/h",
+          "explain": "Rovník meria 40 075 km a otočí sa raz za 23,93 hodiny: to je asi 1 670 km/h, čiže 465 m/s. Je to približne 1,4-násobok rýchlosti zvuku pri hladine mora a zároveň bonus, ktorý získa raketa štartujúca z rovníka smerom na východ."
+        },
+        "locked": {
+          "q": "Čo by sa stalo, keby sa Zem otočila okolo svojej osi presne raz za rok, v rovnakom smere, v akom obieha?",
+          "options": [
+            "Deň aj noc by trvali po pol roka.",
+            "Nič by sa nezmenilo: deň by stále trval 24 hodín.",
+            "Na jednej pologuli by bol večný deň, na druhej večná noc."
+          ],
+          "explain": "Počet slnečných dní v roku je počet otáčok mínus jedna. Pri jedinej otáčke za rok nezostane ani jeden: k Slnku by bola stále obrátená tá istá strana, tak ako je k Zemi stále obrátená tá istá strana Mesiaca."
+        },
+        "pendulum-equator": {
+          "q": "Ako rýchlo sa na rovníku stáča rovina kyvu Foucaultovho kyvadla?",
+          "options": [
+            "O 15° za hodinu",
+            "Vôbec",
+            "O 7,5° za hodinu"
+          ],
+          "explain": "Rýchlosť stáčania je 15° za hodinu krát sínus zemepisnej šírky. Na rovníku je sínus nulový: zem je tam unášaná okolo osi, ale pod kyvadlom sa nepretáča."
+        },
+        "no-tilt": {
+          "q": "Čo by sa stalo s dĺžkou dňa, keby zemská os nebola sklonená?",
+          "options": [
+            "Všade a po celý rok by bola asi 12 hodín.",
+            "Dni by boli pri rovníku dlhšie než pri póloch.",
+            "Nič: dĺžka dňa závisí len od vzdialenosti od Slnka."
+          ],
+          "explain": "Bez sklonu by bola deklinácia Slnka stále 0°. Terminátor by každý deň prechádzal oboma pólmi a každú rovnobežku by delil presne na polovice. Každý deň by bol rovnodennosťou."
+        }
+      }
+    }
+  },
+  "figures": {
+    "torch-and-ball": {
+      "caption": "Lampa svieti stále a zostáva na svojom mieste. Otáča sa iba lopta a nálepka sa vezie zo svetla do tmy a zase naspäť.",
+      "alt": "Baterka svieti na loptu. Polovica lopty otočená k baterke je osvetlená a druhá polovica je tmavá. Nálepka na osvetlenej polovici označuje náš domček a šípka ukazuje, ktorým smerom loptu otáčať.",
+      "lamp": "Lampa je Slnko",
+      "ball": "Lopta je Zem",
+      "house": "Nálepka: náš domček",
+      "day": "Deň",
+      "night": "Noc",
+      "turn": "Pomaly otáčajte loptu"
+    },
+    "top-view": {
+      "caption": "Zem pri pohľade sponad severného pólu. Ciferník stojí a poludnie má na strane otočenej k Slnku. Zem sa v ňom otáča proti smeru hodinových ručičiek, raz za 24 hodín.",
+      "alt": "Zem pri pohľade sponad severného pólu, osvetlená zľava, vnútri nehybného ciferníka s 24 hodinami: poludnie na osvetlenej strane, západ slnka dole, polnoc na tmavej strane a východ slnka hore. Šípka ukazuje otáčanie proti smeru hodinových ručičiek, klin vyznačuje 15 stupňov jednej hodiny a červená bodka označuje jedno miesto.",
+      "sunlight": "Slnečné svetlo",
+      "day": "Deň",
+      "night": "Noc",
+      "noon": "Poludnie",
+      "sunset": "Západ slnka",
+      "midnight": "Polnoc",
+      "sunrise": "Východ slnka",
+      "clock": "{h}:00",
+      "place": "Tvoje miesto",
+      "turning": "Zem sa otáča týmto smerom",
+      "rate": "{deg}° za hodinu"
+    },
+    "shadow-stick": {
+      "caption": "Tieň vždy mieri smerom od Slnka a na poludnie je najkratší. Nakreslené pre jarný deň severne od obratníkov, pri pohľade smerom k poludňajšiemu Slnku. Malé značky ukazujú koniec tieňa hodinu po hodine.",
+      "alt": "Palička stojí zvislo na okrúhlom trávniku a Slnko prechádza po oblohe z východu na západ. Jej tieň je ráno dlhý a mieri na západ, na poludnie je najkratší a popoludní je dlhý a mieri na východ.",
+      "morning": "Ráno",
+      "midday": "Poludnie",
+      "afternoon": "Popoludnie",
+      "east": "Východ",
+      "west": "Západ",
+      "shadowMorning": "Ranný tieň",
+      "shadowMorningNote": "dlhý, mieri na západ",
+      "shadowMidday": "Poludňajší tieň",
+      "shadowMiddayNote": "najkratší za deň",
+      "shadowAfternoon": "Popoludňajší tieň",
+      "shadowAfternoonNote": "dlhý, mieri na východ"
+    },
+    "sidereal-solar": {
+      "caption": "Po jednej celej otáčke mieri vyznačený poludník znova k tej istej hviezde. Zem sa však posunula po svojej obežnej dráhe, takže Slnko teraz leží v trochu inom smere. Uhly sú výrazne zväčšené: skutočný uhol je asi 1°.",
+      "alt": "Zem v dvoch bodoch svojej obežnej dráhy okolo Slnka s odstupom jedného dňa, pri pohľade zhora. V druhom bode šípka na Zemi mieri k tej istej vzdialenej hviezde ako predtým a musí sa pootočiť asi o jeden stupeň ďalej, aby znova mierila k Slnku.",
+      "sun": "Slnko",
+      "star": "k tej istej vzdialenej hviezde",
+      "orbit": "Obežná dráha: asi 1° za deň",
+      "angle": "≈ {deg}°",
+      "startTitle": "1. deň",
+      "startTime": "Poludnie",
+      "startText": "Vyznačený poludník mieri k Slnku a ďaleko za ním k hviezde.",
+      "siderealTitle": "O hviezdny deň neskôr",
+      "siderealTime": "23 h 56 min 4 s",
+      "siderealText": "Jedna celá otáčka. Poludník znova mieri k tej istej hviezde, ale ešte nie k Slnku.",
+      "solarTitle": "O slnečný deň neskôr",
+      "solarTime": "24 h",
+      "solarText": "Ešte asi 1°, čo trvá 3 min 56 s, a poludník znova mieri k Slnku."
+    },
+    "daylight-geometry": {
+      "caption": "Pri júnovom slnovrate pretína terminátor rovnobežku 50° s. š. až za jej stredom, takže väčšina rovnobežky leží na slnečnom svetle. Pri pohľade sponad pólu určuje tento rez uhol ω₀ a s ním aj dĺžku dňa. R je polomer Zeme.",
+      "alt": "Naklonená Zem osvetlená zľava pri júnovom slnovrate, s osou, rovníkom, polárnymi kruhmi a rovnobežkou 50° severnej šírky, ktorú terminátor delí na dlhú dennú a krátku nočnú časť. Pod ňou tá istá rovnobežka pri pohľade sponad pólu, s denným oblúkom 242 stupňov.",
+      "sunlight": "Slnečné svetlo",
+      "day": "Deň",
+      "night": "Noc",
+      "axis": "Os",
+      "terminator": "Terminátor",
+      "equator": "Rovník",
+      "polarCircle": "Polárny kruh, {v}°: Slnko nezapadá",
+      "latitude": "Šírka φ = {v}° s. š.",
+      "declination": "δ = {v}°, deklinácia Slnka",
+      "degrees": "{v}°",
+      "delta": "δ",
+      "phi": "φ",
+      "omega": "ω₀",
+      "fromAbove": "Rovnobežka {v}° s. š. pri pohľade sponad severného pólu",
+      "noon": "Poludnie",
+      "sunrise": "Východ slnka",
+      "sunset": "Západ slnka",
+      "offset": "a = R · sin φ · tan δ",
+      "radius": "r = R · cos φ",
+      "formula": "cos ω₀ = −a / r = −tan φ · tan δ = −{v}",
+      "half": "teda ω₀ = {deg}°",
+      "dayArc": "Denný oblúk: 2ω₀ = {deg}°",
+      "dayTime": "{h} h {m} min denného svetla",
+      "nightArc": "Nočný oblúk: {deg}°",
+      "nightTime": "{h} h {m} min noci"
+    },
+    "twilight-angles": {
+      "caption": "Súmrak sa delí podľa toho, ako hlboko pod obzor klesol stred Slnka. Uhly sú nakreslené v skutočnej veľkosti.",
+      "alt": "Pozorovateľ na obzore a Slnko v štyroch hĺbkach pod ním: na obzore pri západe, potom 6, 12 a 18 stupňov pod ním, čo sú hranice občianskeho, nautického a astronomického súmraku, a pod nimi noc.",
+      "sunset": "Západ slnka",
+      "horizon": "Obzor",
+      "observer": "Pozorovateľ",
+      "degrees": "{v}°",
+      "civil": "Občiansky súmrak",
+      "nautical": "Nautický súmrak",
+      "astronomical": "Astronomický súmrak",
+      "night": "Noc",
+      "civilNote": "Do 6°: dosť svetla na čítanie vonku",
+      "nauticalNote": "Do 12°: morský obzor je ešte viditeľný a objavujú sa jasné hviezdy",
+      "astronomicalNote": "Do 18°: obloha ešte nie je naozaj tmavá",
+      "nightNote": "Pod 18°: obloha je naozaj tmavá"
+    },
+    "length-of-day": {
+      "caption": "Dĺžka dňa v tých niekoľkých okamihoch, pre ktoré fosílie a horniny dávajú hodnotu. Prerušovaná čiara ukazuje, aký dlhý by deň bol, keby slapy vždy brzdili tak silno ako dnes. Najstaršia hodnota leží vysoko nad ňou: brzdenie bývalo slabšie.",
+      "alt": "Graf dĺžky dňa v závislosti od času: asi 21,9 hodiny pred 620 aj pred 400 miliónmi rokov, 23,5 hodiny pred 70 miliónmi rokov a 24 hodín dnes, v porovnaní s priamkou pre rovnomerné brzdenie dnešným slapovým tempom.",
+      "lengthAxis": "Dĺžka dňa",
+      "ageAxis": "Miliónov rokov dozadu",
+      "now": "dnes",
+      "hours": "{h} h",
+      "steady": "pri dnešnom slapovom brzdení: {rate} ms za storočie",
+      "shell": "fosílna schránka: {days} dní v roku",
+      "corals": "koraly: asi {days} dní v roku",
+      "sediments": "slapové sedimenty"
+    },
+    "foucault-rate": {
+      "caption": "Rovina kyvu sa stáča najrýchlejšie na póloch a na rovníku vôbec. Malé kruhy ukazujú podlahu zhora: smer kyvu teraz a o hodinu neskôr.",
+      "alt": "Krivka hodinového stočenia Foucaultovho kyvadla v závislosti od zemepisnej šírky. Rastie ako sínus zemepisnej šírky od nuly na rovníku cez 11,3 stupňa za hodinu v Paríži po 15 stupňov za hodinu na póloch.",
+      "rateAxis": "Stočenie roviny kyvu za hodinu",
+      "latitudeAxis": "Zemepisná šírka φ",
+      "degrees": "{v}°",
+      "formula": "{deg}° × sin φ",
+      "equator": "Rovník",
+      "equatorNote": "0° za hodinu: rovina sa nestáča",
+      "paris": "Paríž, {lat}° s. š.",
+      "parisNote": "{rate}° za hodinu: celý kruh za {hours} h",
+      "pole": "Pól",
+      "poleNote": "{rate}° za hodinu: celý kruh za jeden deň"
+    }
+  }
+}

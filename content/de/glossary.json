@@ -1,0 +1,129 @@
+{
+  "terms": {
+    "axis": {
+      "term": "Achse",
+      "l2": "Die gedachte gerade Linie, die mitten durch einen sich drehenden Körper geht und um die er sich dreht. Die Erdachse verläuft vom Nordpol zum Südpol.",
+      "l3": "Die Gerade, um die ein Körper rotiert; Punkte auf ihr werden von der Rotation nicht mitgeführt. Die Erdachse verläuft durch die geografischen Pole und ist um 23,44° gegen die Senkrechte zur Bahnebene geneigt. Sie behält im Raum eine nahezu feste Richtung bei und wandert nur langsam, in einer Präzession mit einer Periode von etwa 26.000 Jahren."
+    },
+    "rotation": {
+      "term": "Rotation",
+      "l2": "Die Drehung eines Körpers um seine eigene Achse, so wie bei einem Kreisel. Durch die Drehung der Erde gibt es Tag und Nacht.",
+      "l3": "Die Bewegung eines Körpers um eine Achse, die durch ihn selbst verläuft, im Unterschied zum Umlauf um einen anderen Körper. Die Erde rotiert nach Osten, relativ zu den Sternen einmal in 86.164,09 s; das entspricht einer Winkelgeschwindigkeit von 7,292 × 10⁻⁵ rad/s und ergibt am Äquator eine Geschwindigkeit von 465 m/s."
+    },
+    "orbit": {
+      "term": "Umlaufbahn",
+      "l2": "Die Bahn, auf der sich ein Körper im Weltall um einen anderen bewegt. Die Schwerkraft hält ihn auf dieser Bahn. Für eine Runde auf ihrer Umlaufbahn um die Sonne braucht die Erde ein Jahr.",
+      "l3": "Die Bahn eines Körpers, der sich unter der Schwerkraft eines anderen bewegt; bei zwei Körpern ist sie eine Ellipse, in deren einem Brennpunkt der gemeinsame Schwerpunkt liegt. Das dritte keplersche Gesetz verknüpft die Umlaufzeit T mit der großen Halbachse a: T² = 4π²a³ / GM. Die Erdbahn hat einen mittleren Radius von 149,6 Millionen km und eine Exzentrizität von 0,0167."
+    },
+    "equator": {
+      "term": "Äquator",
+      "l2": "Der gedachte Kreis um die Mitte eines Planeten, genau auf halbem Weg zwischen seinen beiden Polen. Er teilt die Erde in eine nördliche und eine südliche Hälfte.",
+      "l3": "Der Großkreis auf einem rotierenden Körper, der in der Ebene senkrecht zu dessen Achse liegt, bei der geografischen Breite 0°. Der Erdäquator ist 40.075 km lang, und ein Punkt auf ihm bewegt sich wegen der Rotation mit 465 m/s. Seine Projektion an den Himmel ist der Himmelsäquator."
+    },
+    "pole": {
+      "term": "Pol",
+      "l2": "Einer der beiden Punkte, an denen die Achse eines Planeten aus seiner Oberfläche tritt. Die Erde hat einen Nordpol und einen Südpol.",
+      "l3": "Jeder der beiden Punkte, in denen die Rotationsachse eines Körpers dessen Oberfläche durchstößt, bei den Breiten +90° und −90°. Die geografischen Pole sind von den magnetischen Polen zu unterscheiden, an denen das Magnetfeld senkrecht steht und die von Jahr zu Jahr wandern. Von einem geografischen Pol aus gesehen kreist die Sonne fast parallel zum Horizont und bleibt etwa ein halbes Jahr lang über ihm."
+    },
+    "hemisphere": {
+      "term": "Halbkugel",
+      "l2": "Die Hälfte einer Kugel. Der Äquator teilt die Erde in eine Nordhalbkugel und eine Südhalbkugel.",
+      "l3": "Die Hälfte einer Kugel, begrenzt von einem Großkreis. Der Äquator trennt die Nord- und die Südhalbkugel der Erde, auf denen entgegengesetzte Jahreszeiten herrschen; die Meridiane 0° und 180° trennen die Ost- und die Westhalbkugel. Zu jedem Zeitpunkt beleuchtet die Sonne eine Halbkugel eines Planeten, seine Tagseite."
+    },
+    "latitude": {
+      "term": "Geografische Breite",
+      "l2": "Eine Zahl, die angibt, wie weit nördlich oder südlich des Äquators ein Ort liegt, gemessen in Grad. Der Äquator hat 0°, die Pole haben 90°.",
+      "l3": "Der Winkelabstand eines Ortes vom Äquator nach Norden oder Süden, von 0° bis 90°, Formelzeichen φ. Die Breite ist gleich der Höhe des Himmelspols über dem Horizont, und ein Breitengrad entspricht auf der Erdoberfläche etwa 111 km. Sie bestimmt, wie stark die Tageslänge im Lauf des Jahres schwankt und wie hoch die Sonne am Mittag steht."
+    },
+    "longitude": {
+      "term": "Geografische Länge",
+      "l2": "Eine Zahl, die angibt, wie weit östlich oder westlich ein Ort liegt – gemessen in Grad von der Linie aus, die durch Greenwich in London verläuft.",
+      "l3": "Der Winkel zwischen dem Meridian eines Ortes und dem Nullmeridian durch Greenwich, nach Osten oder Westen von 0° bis 180° gemessen, Formelzeichen λ. Weil sich die Erde um 15° pro Stunde dreht, bedeutet ein Längenunterschied von 1° einen Unterschied von 4 Minuten in der lokalen Sonnenzeit. Auf der Erdoberfläche misst ein Längengrad etwa 111 km × cos φ, wobei φ die geografische Breite ist."
+    },
+    "meridian": {
+      "term": "Meridian",
+      "l2": "Eine gedachte Linie auf der Erdoberfläche, die vom Nordpol zum Südpol verläuft. An allen Orten auf demselben Meridian ist im selben Augenblick Mittag.",
+      "l3": "Ein halber Großkreis auf der Erdoberfläche, der die beiden Pole verbindet; alle seine Punkte haben dieselbe geografische Länge. Der Himmelsmeridian eines Ortes ist der entsprechende Kreis am Himmel, durch den Zenit und die Himmelspole; die Sonne überquert ihn zum wahren Mittag des Ortes, wenn sie am höchsten steht. Der Nullmeridian, geografische Länge 0°, verläuft durch Greenwich."
+    },
+    "terminator": {
+      "term": "Terminator (Tag-Nacht-Grenze)",
+      "l2": "Die Linie zwischen der beleuchteten und der dunklen Seite eines Planeten oder eines Mondes. Auf der Erde verläuft sie durch die Orte, an denen die Sonne gerade auf- oder untergeht.",
+      "l3": "Die Grenze zwischen der beleuchteten und der dunklen Halbkugel eines Planeten oder Mondes; bei einer weit entfernten Lichtquelle ist sie nahezu ein Großkreis. Auf der Erde wandert sie mit etwa 1.670 km/h × cos φ (φ = geografische Breite) nach Westen und wird von der Atmosphäre zu einem Dämmerungsstreifen verwischt. Auf dem Mond, der keine Atmosphäre hat, ist sie scharf, und das flach einfallende Sonnenlicht wirft an ihr entlang lange Schatten."
+    },
+    "twilight": {
+      "term": "Dämmerung",
+      "l2": "Die Zeit vor Sonnenaufgang und nach Sonnenuntergang, in der der Himmel noch teilweise hell ist, obwohl die Sonne unter dem Horizont steht.",
+      "l3": "Die Zeitspanne, in der die Sonne unter dem Horizont steht, die obere Atmosphäre ihr Licht aber noch zum Boden streut. Sie wird nach dem Winkel eingeteilt, um den der Sonnenmittelpunkt unter dem Horizont steht: bürgerliche Dämmerung bis 6°, nautische Dämmerung bis 12°, astronomische Dämmerung bis 18°. Ihre Dauer nimmt mit der geografischen Breite zu, von etwa 21 Minuten bürgerlicher Dämmerung am Äquator bis zur ganzen Nacht in hohen Breiten im Sommer."
+    },
+    "time-zone": {
+      "term": "Zeitzone",
+      "l2": "Ein Gebiet, in dem alle Uhren dieselbe Zeit anzeigen. Benachbarte Zonen unterscheiden sich meist um eine Stunde, damit überall dann Mittag ist, wenn die Sonne hoch am Himmel steht.",
+      "l3": "Ein Gebiet, in dem eine einheitliche bürgerliche Zeit gilt, definiert als feste Differenz zu UTC. Ideale Zonen wären jeweils 15 Längengrade breit, weil sich die Erde um 15° pro Stunde dreht, doch die tatsächlichen Grenzen folgen politischen Grenzen. Die gebräuchlichen Differenzen reichen von UTC−12 bis UTC+14, und einige enthalten halbe oder Viertelstunden."
+    },
+    "utc": {
+      "term": "UTC (koordinierte Weltzeit)",
+      "l2": "Die Standardzeit der ganzen Welt; sehr genaue Atomuhren geben sie vor. In jedem Land gehen die Uhren um eine feste Zahl von Stunden gegenüber UTC vor oder nach.",
+      "l3": "Die koordinierte Weltzeit, seit 1972 weltweit die Grundlage der bürgerlichen Zeit. Sie schreitet in SI-Sekunden fort, die von Atomuhren gezählt werden, und wird durch das Einfügen von Schaltsekunden auf höchstens 0,9 s Abstand zu UT1 gehalten, der Zeit, die sich aus dem Drehwinkel der Erde ergibt. Sie entspricht nahezu der mittleren Sonnenzeit am Nullmeridian."
+    },
+    "solar-day": {
+      "term": "Sonnentag",
+      "l2": "Die Zeit von einem Mittag, wenn die Sonne am höchsten am Himmel steht, bis zum nächsten Mittag. Im Durchschnitt dauert ein Sonnentag 24 Stunden.",
+      "l3": "Die Zeitspanne zwischen zwei aufeinanderfolgenden Durchgängen der Sonne durch denselben Meridian. Der wahre Sonnentag schwankt im Lauf des Jahres um bis zu etwa eine halbe Minute, weil die Umlaufbahn elliptisch und die Achse geneigt ist. Sein Jahresmittel, der mittlere Sonnentag, beträgt 86.400 s und ist damit 3 min 56 s länger als der Sterntag."
+    },
+    "sidereal-day": {
+      "term": "Sterntag",
+      "l2": "Die Zeit, die die Erde für eine Umdrehung braucht, wenn man an den fernen Sternen misst: 23 Stunden und 56 Minuten. Der Sterntag ist etwa 4 Minuten kürzer als der Tag, nach dem unsere Uhren gehen.",
+      "l3": "Die Rotationsdauer der Erde relativ zu den Sternen (streng genommen relativ zum Frühlingspunkt): 23 h 56 min 4,09 s oder 86.164,09 s. Der Sterntag ist 3 min 56 s kürzer als der mittlere Sonnentag, weil die Bahnbewegung der Erde die Richtung zur Sonne um etwa 1° pro Tag verschiebt. Ein Jahr enthält einen Sterntag mehr als Sonnentage."
+    },
+    "axial-tilt": {
+      "term": "Achsneigung",
+      "l2": "Der Winkel, um den die Achse eines Planeten schief steht – verglichen mit einer Achse, die genau senkrecht auf der Bahn um seinen Stern steht. Die Erdachse ist um etwa 23 Grad geneigt, und dadurch entstehen die Jahreszeiten.",
+      "l3": "Der Winkel zwischen der Rotationsachse eines Planeten und der Senkrechten zu seiner Bahnebene, auch Obliquität genannt. Bei der Erde beträgt er 23,44° und schwankt in einem Zyklus von rund 41.000 Jahren zwischen etwa 22,1° und 24,5°. Er verursacht die Jahreszeiten und legt die geografischen Breiten der Wendekreise (23,44°) und der Polarkreise (66,56°) fest."
+    },
+    "declination": {
+      "term": "Deklination",
+      "l2": "Eine Zahl, die angibt, wie weit nördlich oder südlich des Himmelsäquators die Sonne oder ein Stern steht, gemessen in Grad. Sie funktioniert wie die geografische Breite, nur am Himmel.",
+      "l3": "Der Winkelabstand eines Himmelskörpers nördlich (+) oder südlich (−) des Himmelsäquators, Formelzeichen δ; das Gegenstück zur geografischen Breite am Himmel. Die Deklination der Sonne schwankt im Lauf des Jahres zwischen +23,44° und −23,44°. Sie ist gleich der geografischen Breite, auf der die Sonne an diesem Tag mittags im Zenit steht."
+    },
+    "solstice": {
+      "term": "Sonnenwende",
+      "l2": "Einer der beiden Tage im Jahr, im Juni und im Dezember, an denen die Mittagssonne ihren höchsten oder ihren tiefsten Stand des Jahres erreicht. Das sind der längste und der kürzeste Tag.",
+      "l3": "Jeder der beiden Zeitpunkte im Jahr, zu denen die Deklination der Sonne einen Extremwert erreicht: +23,44° um den 21. Juni und −23,44° um den 21. Dezember. Die Juni-Sonnenwende bringt der Nordhalbkugel den längsten und der Südhalbkugel den kürzesten Tag; im Dezember ist es umgekehrt. In der Nähe einer Sonnenwende ändert sich die Tageslänge nur sehr langsam."
+    },
+    "equinox": {
+      "term": "Tagundnachtgleiche",
+      "l2": "Einer der beiden Tage im Jahr, im März und im September, an denen die Sonne genau über dem Äquator steht. Tag und Nacht sind dann überall auf der Erde fast gleich lang.",
+      "l3": "Jeder der beiden Zeitpunkte im Jahr, um den 20. März und am 22. oder 23. September, zu denen die Sonne den Himmelsäquator überquert und ihre Deklination 0° beträgt. Der Terminator verläuft dann durch beide Pole, und die Sonne geht überall genau im Osten auf und genau im Westen unter. Die Tageslänge liegt an diesem Datum etwas über 12 Stunden, wegen der Lichtbrechung in der Atmosphäre und der Ausdehnung der Sonnenscheibe."
+    },
+    "refraction": {
+      "term": "Lichtbrechung (Refraktion)",
+      "l2": "Das Abknicken von Licht, wenn es von einem durchsichtigen Stoff in einen anderen übergeht, zum Beispiel von Luft in Wasser. Deshalb sieht ein Strohhalm in einem Glas Wasser geknickt aus.",
+      "l3": "Die Richtungsänderung einer Welle, wenn sich beim Übergang von einem Medium in ein anderes ihre Geschwindigkeit ändert, beschrieben durch das Brechungsgesetz von Snellius: n₁ · sin θ₁ = n₂ · sin θ₂. Die atmosphärische Refraktion lenkt das Licht vom Himmel zum Boden hin ab, sodass Objekte höher erscheinen, als sie stehen: am Horizont um etwa 34′ (0,57°), zum Zenit hin abnehmend bis auf null."
+    },
+    "tidal-friction": {
+      "term": "Gezeitenreibung",
+      "l2": "Das langsame Abbremsen der Drehung eines Planeten durch die Gezeiten, die ein Mond auf ihm hervorruft. Wegen der Gezeitenreibung werden die Tage auf der Erde ein winziges bisschen länger.",
+      "l3": "Der Energieverlust in den Gezeiten, die ein Körper auf einem anderen hervorruft; dabei wird Drehimpuls zwischen Rotation und Bahnbewegung übertragen. Auf der Erde verlängern die vom Mond hervorgerufenen Gezeiten den Tag um etwa 2,3 ms pro Jahrhundert (beobachtet werden 1,78 ms, andere Effekte eingerechnet) und entfernen den Mond um 3,83 cm pro Jahr von der Erde. Der Endzustand ist die gebundene Rotation, bei der ein Körper seinem Partner stets dieselbe Seite zuwendet, wie es der Mond bereits tut."
+    },
+    "leap-second": {
+      "term": "Schaltsekunde",
+      "l2": "Eine zusätzliche Sekunde, die manchmal in die Uhren der Welt eingefügt wird. Man braucht sie, weil sich die Erde nicht vollkommen gleichmäßig dreht und die Uhren sonst langsam von der Sonne abweichen würden.",
+      "l3": "Eine Korrektur der UTC um eine Sekunde, vorgenommen am Ende des Juni oder des Dezember, damit die UTC höchstens 0,9 s von UT1 abweicht, der durch die Erdrotation gegebenen Zeit. Zwischen 1972 und Ende 2016 wurden 27 Schaltsekunden eingefügt, alle positiv. 2022 beschloss die Generalkonferenz für Maß und Gewicht, die zulässige Differenz bis 2035 zu vergrößern, was die Praxis in ihrer heutigen Form beenden wird."
+    },
+    "foucault-pendulum": {
+      "term": "Foucaultsches Pendel",
+      "l2": "Ein schweres Gewicht, das an einem sehr langen Draht schwingt. Die Richtung, in der es schwingt, dreht sich im Lauf des Tages langsam. Das zeigt, dass sich die Erde unter ihm dreht.",
+      "l3": "Ein Pendel, das in jeder beliebigen vertikalen Ebene frei schwingen kann, 1851 von Léon Foucault in Paris erstmals öffentlich vorgeführt. Relativ zum Boden dreht sich seine Schwingungsebene um 15° × sin φ pro Stunde (φ = geografische Breite): an den Polen einmal pro Sterntag und am Äquator gar nicht, auf der Nordhalbkugel im Uhrzeigersinn und auf der Südhalbkugel gegen den Uhrzeigersinn. Es weist die Erdrotation ohne jeden Bezug auf den Himmel nach."
+    },
+    "geostationary-orbit": {
+      "term": "Geostationäre Umlaufbahn",
+      "l2": "Eine Bahn hoch über dem Äquator, auf der ein Satellit die Erde genauso schnell umkreist, wie die Erde sich dreht. Vom Boden aus gesehen scheint der Satellit am Himmel stillzustehen.",
+      "l3": "Die kreisförmige Umlaufbahn in der Äquatorebene, deren Umlaufzeit der Rotationsdauer der Erde von 86.164 s entspricht. Aus dem dritten keplerschen Gesetz ergibt sich ihr Radius zu 42.164 km vom Erdmittelpunkt, also eine Höhe von 35.786 km; ein Satellit bewegt sich dort mit 3,07 km/s und bleibt über einem Punkt des Äquators. Sie wird für Kommunikations- und Wettersatelliten genutzt."
+    },
+    "circadian-rhythm": {
+      "term": "Zirkadianer Rhythmus",
+      "l2": "Die innere Uhr der Lebewesen, die sich etwa alle 24 Stunden wiederholt. Sie macht uns nachts müde und tagsüber wach, auch ohne Uhr.",
+      "l3": "Ein biologischer Zyklus von etwa 24 Stunden, der im Organismus selbst erzeugt wird und unter konstanten Bedingungen weiterläuft. Beim Menschen liegt der zentrale Schrittmacher im Nucleus suprachiasmaticus des Hypothalamus; seine freilaufende Periode beträgt im Mittel etwa 24,2 Stunden, und er wird vor allem durch Licht mit dem Sonnentag synchronisiert. Der Rhythmus steuert Schlaf, Körpertemperatur und die Ausschüttung von Hormonen wie Melatonin."
+    }
+  }
+}

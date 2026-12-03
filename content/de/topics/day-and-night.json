@@ -1,0 +1,526 @@
+{
+  "title": "Warum wechseln sich Tag und Nacht ab?",
+  "short": "Die Erde ist eine Kugel, die sich ohne Pause dreht. Die Sonne kann immer nur eine Hälfte von ihr beleuchten: Dort ist Tag, und auf der anderen Hälfte ist Nacht. Eine ganze Drehung dauert 24 Stunden.",
+  "levels": {
+    "1": {
+      "steps": {
+        "morning": {
+          "title": "Guten Morgen, Sonne!",
+          "text": "Die Sonne ist aufgegangen. Es ist hell und warm. Wir können draußen spielen!",
+          "alt": "Ein Häuschen auf einer grünen Insel unter blauem Himmel. Eine lächelnde Sonne scheint, und ein Kind winkt.",
+          "deep": "Die erste Szene zeigt einen ganz gewöhnlichen Morgen: ein Häuschen auf einer grünen Insel, ein Kind im Freien und eine lächelnde Sonne am blauen Himmel. Dieser Schritt verankert den einen Gedanken, auf dem die ganze Geschichte aufbaut: Das Tageslicht kommt von der Sonne.\n\nFragen Sie „Woher kommt das Licht?“ und lassen Sie Ihr Kind zeigen. Drei- und Vierjährige verbinden den Tag oft mit dem, was sie tun, etwa mit Aufstehen und Spielen, und überhaupt nicht mit der Sonne. Sagen Sie es deshalb ganz direkt: „Es ist hell, weil die Sonne auf uns scheint.“\n\nEine Kleinigkeit zum Ausprobieren: Stellen Sie sich an ein sonniges Fenster oder gehen Sie nach draußen und suchen Sie Ihre Schatten. Die Sonne steht auf der einen Seite von Ihnen, Ihr Schatten liegt auf der anderen. Zeigen Sie in Richtung Sonne, aber schauen Sie nicht hinein, und sagen Sie auch Ihrem Kind, dass es nicht hineinschauen soll."
+        },
+        "evening": {
+          "title": "Wo ist die Sonne hin?",
+          "text": "Am Abend wird es dunkel. Die Sterne kommen heraus, und wir gehen ins Bett. Aber wo ist die Sonne hin?",
+          "alt": "Dieselbe Insel bei Nacht. Das Fenster leuchtet, Sterne funkeln, und ein schläfriger Mond hängt am Himmel. Die Sonne ist weg.",
+          "deep": "Jetzt liegt dieselbe Insel im Dunkeln. Das Fenster leuchtet, die Sterne sind herausgekommen, und ein schläfriger Mond hängt am Himmel. Der Schritt endet mit einer Frage und gibt absichtlich keine Antwort: „Wo ist die Sonne hin?“\n\nHalten Sie hier an und lassen Sie Ihr Kind raten, bevor Sie weitergehen. Wahrscheinlich hören Sie, dass die Sonne schlafen gegangen ist, dass sie hinter den Hügeln oder im Meer verschwunden ist oder dass die Nacht kommt, weil die Menschen schlafen müssen. Das sind vernünftige Ideen für jemanden, der nach dem urteilt, was man sehen kann. Korrigieren Sie sie noch nicht. Sagen Sie: „Das ist eine gute Idee. Finden wir es heraus!“, und merken Sie sich die Vermutung für später.\n\nWenn Ihr Kind sagt, dass die Sonne schläft, können Sie einen Hinweis geben: „Ich glaube, sie scheint noch irgendwo. Wollen wir sie suchen?“"
+        },
+        "big-ball": {
+          "title": "Wir wohnen auf einer großen Kugel",
+          "text": "Unser Zuhause ist auf einer riesengroßen Kugel. Sie heißt Erde. Die Sonne scheint auf sie wie eine Lampe auf einen Ball. Eine Seite ist hell. Die andere Seite ist dunkel.",
+          "alt": "Die Erde, eine runde Kugel mit freundlichem Gesicht, schwebt im Weltall. Die Sonne beleuchtet eine Seite, die andere Seite ist dunkel. Obendrauf steht ein winziges Haus.",
+          "deep": "Jetzt springt der Blick weit hinaus ins Weltall. Die Erde ist eine Kugel mit freundlichem Gesicht, das winzige Haus steht darauf, und die Sonne beleuchtet eine Seite. Für ein kleines Kind ist das der größte Schritt: Der flache Boden unter unseren Füßen gehört zu einer riesigen Kugel.\n\nZeigen Sie auf das winzige Haus und sagen Sie: „Das ist unser Haus. Wir wohnen auf der Kugel.“ Fragen Sie dann: „Welche Seite ist hell? Welche Seite ist dunkel?“ Wenn Ihr Kind fragt, warum der Boden flach aussieht, sagen Sie: „Die Kugel ist so groß, dass wir nur ein winziges Stück von ihr sehen, und ein winziges Stück sieht flach aus.“\n\nEine Kleinigkeit zum Ausprobieren: Halten Sie einen Ball neben eine Lampe. Lassen Sie Ihr Kind die helle und die dunkle Seite finden. Die Lampe leuchtet die ganze Zeit gleich. Die dunkle Seite ist einfach die Seite, die von der Lampe abgewandt ist."
+        },
+        "turning": {
+          "title": "Die Erde dreht sich",
+          "text": "Die Erde dreht sich langsam, wie ein Karussell. Unser Häuschen fährt mit. Wenn es zur Sonne schaut, haben wir Tag. Wenn es sich wegdreht, haben wir Nacht.",
+          "alt": "Die Erde dreht sich langsam. Das winzige Haus fährt von der hellen Seite auf die dunkle Seite und wieder zurück.",
+          "deep": "Hier kommt die Antwort auf die Frage „Wo ist die Sonne hin?“. Die Erde dreht sich wie ein Karussell und trägt das Häuschen von der hellen Seite auf die dunkle und wieder zurück. Mit dem großen Knopf kann Ihr Kind die Erde drehen. Überlassen Sie ihm hier die Bedienung: Gerade durch das Drücken, wieder und wieder, setzt sich der Gedanke fest.\n\nBeschreiben Sie, was das Haus gerade macht: „Jetzt fährt unser Haus ins Licht. Guten Morgen! Jetzt dreht es sich weg. Gute Nacht!“ Stellen Sie dann die entscheidende Frage: „Hat sich die Sonne bewegt?“ Nein, das hat sie nicht. Sie ist an ihrem Platz geblieben und hat weitergeschienen. Erwachsene nennen diese Drehung die [[rotation|Rotation]] der Erde.\n\nSpielen Sie es dann nach. Eine Lampe ist die Sonne, Ihr Kind ist die Erde und dreht sich langsam auf der Stelle. Gesicht zur Lampe heißt Tag. Rücken zur Lampe heißt Nacht. Die Nase Ihres Kindes kann das Häuschen sein."
+        },
+        "friends": {
+          "title": "Wenn du schläfst, wacht ein Freund auf",
+          "text": "Auf der anderen Seite der Erde wohnt ein Freund. Wenn bei dir Nacht ist, ist bei deinem Freund Tag. Und wenn du aufwachst, geht dein Freund ins Bett.",
+          "alt": "Zwei winzige Häuser auf gegenüberliegenden Seiten der sich drehenden Erde. Eines steht im Sonnenlicht, das andere im Dunkeln, und sein Fenster leuchtet.",
+          "deep": "Auf der gegenüberliegenden Seite der Erde taucht ein zweites Haus auf, und darin wohnt ein Freund. Wenn das eine Haus im Sonnenlicht steht, liegt das andere im Dunkeln, und sein Fenster leuchtet. Die Botschaft: Tag und Nacht gibt es im selben Augenblick an verschiedenen Orten, und die Sonne scheint immer auf irgendjemanden.\n\nMachen Sie es persönlich, wenn Sie können. Wenn Sie jemanden kennen, der weit im Osten oder Westen wohnt, schauen Sie nach, wie spät es dort ist, und sagen Sie, was diese Person wahrscheinlich gerade macht: „Wir essen zu Abend, und Oma steht gerade auf.“ Wenn nicht, erfinden Sie gemeinsam einen Freund und überlegen Sie, was er gerade macht.\n\nFragen Sie: „Unser Haus ist im Dunkeln. Wer hat jetzt die Sonne?“ Drehen Sie die Erde dann eine halbe Runde weiter und fragen Sie noch einmal. Kinder mögen, wie gerecht das ist: Niemand verliert die Sonne für immer, und jeder kommt an die Reihe."
+        },
+        "remember": {
+          "title": "Das merken wir uns",
+          "text": "Die Sonne geht nie aus. Sie scheint immer. Die Erde ist es, die sich dreht. Zur Sonne gedreht: Tag. Weggedreht: Nacht.",
+          "alt": "Die Sonne und die sich drehende Erde nebeneinander. Die Sonne lächelt und scheint immer weiter.",
+          "deep": "Der letzte Schritt zeigt die Sonne und die sich drehende Erde nebeneinander und wiederholt vier Gedanken: Die Sonne scheint immer, die Erde dreht sich, zur Sonne gedreht heißt Tag, weggedreht heißt Nacht.\n\nLesen Sie die Zusammenfassung nicht wie eine Lektion vor. Lassen Sie sich die Geschichte von Ihrem Kind nacherzählen. Fragen Sie: „Geht die Sonne irgendwann aus?“ und „Und woher kommt dann die Nacht?“ Wenn die Antwort immer noch „Die Sonne geht schlafen“ lautet, ist das normal. Gehen Sie zurück zu dem Schritt, in dem sich die Erde dreht, drücken Sie gemeinsam den Knopf und versuchen Sie es an einem anderen Tag noch einmal. Solche Vorstellungen festigen sich über Monate, nicht an einem Abend.\n\nDie beste Wiederholung ist der echte Himmel. Sagen Sie beim nächsten Sonnenuntergang oder beim Zubettgehen: „Wir drehen uns jetzt von der Sonne weg. Bald scheint sie auf das Haus von unserem Freund.“"
+        }
+      },
+      "strings": {
+        "turn": "Dreh die Erde!",
+        "turnHint": "Drück den Knopf und schau auf das Häuschen."
+      },
+      "article": {
+        "title": "So erklären Sie einem kleinen Kind Tag und Nacht",
+        "lead": "Was Sie sagen können, ein Fünf-Minuten-Versuch mit Taschenlampe und Ball und ehrliche Antworten auf die Fragen, die danach kommen.",
+        "body": "## Die Erklärung in drei Sätzen\n\nDie Sonne scheint immer und schaltet sich nie aus. Wir leben auf einer großen Kugel, die Erde heißt, und die Sonne kann nur die Seite beleuchten, die ihr zugewandt ist. Die Erde dreht sich jeden Tag einmal um sich selbst, und so fährt unser Zuhause jeden Morgen ins Licht hinein und jeden Abend wieder hinaus.\n\nMehr braucht ein Kind in diesem Alter nicht.\n\n## Ein Versuch für zu Hause\n\nSie brauchen eine Taschenlampe oder eine Lampe ohne Schirm, einen Ball oder eine Orange und einen kleinen Aufkleber.\n\n1. Kleben Sie den Aufkleber auf den Ball: „Das ist unser Haus.“\n2. Verdunkeln Sie das Zimmer und schalten Sie die Lampe ein. Die Lampe ist die Sonne. Sie bleibt an, und sie bleibt an ihrem Platz.\n3. Halten Sie den Ball etwa einen Meter von der Lampe entfernt, mit dem Aufkleber zum Licht: „Unser Haus steht im Sonnenschein. Es ist Tag.“\n4. Drehen Sie den Ball langsam. Der Aufkleber erreicht den Rand des Lichts (Abend), wandert ins Dunkle (Nacht) und kommt wieder herum ins Licht (Morgen).\n5. Geben Sie den Ball Ihrem Kind und lassen Sie es so oft drehen, wie es möchte.\n\n{{fig:torch-and-ball}}\n\nFragen Sie jedes Mal, wenn der Aufkleber im Dunkeln ist: „Ist die Lampe noch an?“ Sie ist es immer. Kleben Sie dann für den Freund einen zweiten Aufkleber auf die gegenüberliegende Seite und beobachten Sie, wie die beiden Häuser Tag und Nacht tauschen.\n\n> **So einfach wie möglich.** Halten Sie den Ball gerade und drehen Sie ihn nur. Die Neigung der echten Erde und ihre Reise um die Sonne gehören in eine spätere Geschichte.\n\n## Die Fragen, die danach kommen\n\n### Warum fallen wir nicht herunter?\n\nDie Erde zieht alles zu ihrer Mitte hin: Menschen, Häuser, das Meer und die Luft. „Unten“ heißt immer „zur Mitte der Erde hin“, deshalb steht niemand auf der Kugel auf dem Kopf. Der Freund auf der anderen Seite steht genauso fest auf dem Boden wie Sie.\n\n### Warum spüren wir nicht, dass sich die Erde dreht?\n\nWeil sie sich sehr gleichmäßig dreht. In einem Zug auf gerader, glatter Strecke spüren Sie nichts, bis er bremst oder in eine Kurve fährt. Die Erde bremst nie und ruckelt nie. Auch die Luft reist mit uns im Kreis, deshalb macht die Drehung keinen Wind.\n\n### Wo ist die Sonne in der Nacht?\n\nGenau dort, wo sie am Tag war, und sie scheint genauso hell. Wir haben uns auf die abgewandte Seite gedreht, und die Erde selbst liegt jetzt zwischen uns und der Sonne. Auf der anderen Seite ist Tag.\n\n### Warum kann ich den Mond manchmal am Tag sehen?\n\nDer Mond gehört nicht nur zur Nacht. Er umkreist die Erde auf seiner eigenen Bahn. Deshalb steht er ungefähr so oft am Taghimmel wie am Nachthimmel, und er ist hell genug, um sich vom Blau abzuheben. Den Mond anzuschauen ist immer ungefährlich.\n\n### Ist überall zur gleichen Zeit Nacht?\n\nNein. Eine Hälfte der Erde hat immer Tag und die andere Hälfte immer Nacht. Wenn Sie ins Bett gehen, stehen anderswo Kinder gerade auf.\n\n### Warum ist es zur Schlafenszeit in manchen Jahreszeiten noch hell und in anderen schon dunkel?\n\nDie Erde dreht sich um eine Linie durch ihre Mitte, ihre [[axis|Achse]], und diese Linie ist geneigt. Wegen der Neigung ist Ihr Teil der Erde einen Teil des Jahres zur Sonne hin geneigt: Die Tage sind lang, und zur Schlafenszeit steht die Sonne noch am Himmel. Ein halbes Jahr später ist Ihr Teil von der Sonne weg geneigt, und die Tage sind kurz. Für ein kleines Kind genügt der Satz: „Im Sommer scheint die Sonne länger auf uns.“ In der Nähe des [[equator|Äquators]] werden Sie kaum einen Unterschied bemerken: Tag und Nacht dauern dort das ganze Jahr über jeweils etwa zwölf Stunden.\n\n## Vorstellungen, die in diesem Alter normal sind\n\nKleine Kinder erklären sich die Welt mit dem, was sie sehen, und mit dem, was Menschen tun. Also „geht die Sonne schlafen“ oder „versteckt sich hinter den Hügeln“, die Nacht kommt, „weil wir schlafen müssen“, Wolken „decken die Sonne zu und machen es dunkel“, und der Mond „läuft uns nach“, wenn wir spazieren gehen. Das sind keine Fehler, über die Sie sich Sorgen machen müssten. Es sind die ersten Theorien eines Kindes, und sie zeigen, dass Ihr Kind nachdenkt.\n\nViele Kinder sagen fröhlich „Die Erde dreht sich“ nach und glauben trotzdem weiter, dass die Sonne ins Bett geht. Beide Vorstellungen können lange nebeneinander bestehen. Ein festes Bild davon, dass rings um eine Kugel überall Menschen leben, entsteht meist erst in den ersten Schuljahren. Bis dahin ist das Ziel bescheiden: Die Sonne scheint immer, und die Nacht kommt, wenn wir uns wegdrehen.\n\n## Nie direkt in die Sonne schauen\n\nWenn Sie draußen über die Sonne sprechen, zeigen Sie in ihre Richtung, aber bringen Sie Ihrem Kind bei, nie direkt hineinzuschauen: nicht mit bloßem Auge, nicht durch eine Sonnenbrille und niemals durch ein Fernglas, ein Fernrohr oder eine Kamera. Die Sonne kann die Augen schnell schädigen, und der Schaden tut nicht weh, während er entsteht. Schauen Sie sich stattdessen Schatten an. Sie sind ungefährlich, und sie zeigen, wo die Sonne steht.\n\n## Was Sie sagen können und was besser nicht\n\n- „Die Sonne geht unter“ und „Die Sonne geht auf“ sind Alltagssprache und völlig in Ordnung. Ergänzen Sie ab und zu: „Eigentlich drehen wir uns weg.“\n- Sagen Sie: „Die Sonne scheint auf der anderen Seite der Erde.“ Vermeiden Sie „Die Sonne ist schlafen gegangen“ und „Die Sonne hat sich ausgeschaltet“.\n- Sagen Sie „Die Erde dreht sich“ oder „Die Erde dreht sich um sich selbst“. Heben Sie sich „Die Erde kreist um die Sonne“ für einen anderen Tag auf. Diese Reise auf ihrer [[orbit|Umlaufbahn]] dauert ein ganzes Jahr und ist nicht der Grund für Tag und Nacht. Auch Erwachsene bringen die beiden oft durcheinander.\n- Vermeiden Sie „Die Nacht kommt, damit wir schlafen können“. Es ist umgekehrt: Es wird dunkel, und die Dunkelheit hilft uns, müde zu werden."
+      },
+      "quiz": {
+        "who-shines": {
+          "q": "Wer gibt uns am Tag Licht? Tipp drauf!",
+          "targets": {
+            "sun": "Die Sonne",
+            "moon": "Der Mond"
+          },
+          "right": "Ja! Die Sonne gibt uns am Tag Licht.",
+          "wrong": "Das ist der Mond. Er scheint in der Nacht. Probier es noch einmal!"
+        },
+        "where-night": {
+          "q": "Wo ist gerade Nacht? Tipp auf das Haus.",
+          "targets": {
+            "dark": "Das Haus auf der dunklen Seite",
+            "light": "Das Haus auf der hellen Seite"
+          },
+          "right": "Ja! Dieses Haus ist von der Sonne weggedreht. Dort ist Nacht.",
+          "wrong": "Dieses Haus steht im Sonnenschein. Dort ist Tag. Probier das andere!"
+        },
+        "what-turns": {
+          "q": "Wer dreht sich, damit es Tag und Nacht wird? Tipp drauf!",
+          "targets": {
+            "earth": "Die Erde",
+            "sun": "Die Sonne"
+          },
+          "right": "Ja! Die Erde dreht sich. Die Sonne scheint einfach immer weiter.",
+          "wrong": "Die Sonne bleibt, wo sie ist, und scheint. Probier es noch einmal!"
+        }
+      }
+    },
+    "2": {
+      "steps": {
+        "always-shining": {
+          "title": "Die Sonne schaltet sich nie aus",
+          "text": "Die Sonne scheint immer, bei Tag und bei Nacht. Aber die Erde ist eine Kugel, und deshalb erreicht das Sonnenlicht immer nur eine Hälfte von ihr. Auf der beleuchteten Hälfte ist Tag. Auf der Hälfte, die von der Sonne abgewandt ist, ist Nacht.",
+          "alt": "Ein Modell auf einem weißen Sockel: Links schickt eine leuchtende Sonne Licht zu einem Globus rechts. Die der Sonne zugewandte Hälfte des Globus ist hell, die andere Hälfte ist dunkel.",
+          "deep": "Die Sonne ist ein Stern, und sie selbst kennt keine Nacht. Sie ist etwa 150 Millionen km entfernt. Das ist so weit, dass ihr Licht, das Schnellste, was es gibt, etwa 8 Minuten und 20 Sekunden bis zu uns braucht. Wenn du einen Sonnenuntergang beobachtest, siehst du Licht, das die Sonne schon mehr als acht Minuten zuvor verlassen hat.\n\nDie Sonne ist außerdem riesig: Etwa 109 Erden würden nebeneinander quer über sie passen und etwa 1,3 Millionen Erden in sie hinein. Weil sie so groß und so weit entfernt ist, kommen ihre Strahlen fast parallel bei uns an, wie Regen, der senkrecht herunterfällt. Paralleles Licht kann nur die Hälfte einer Kugel erreichen. Deshalb ist in jedem Augenblick die Hälfte der Erde beleuchtet, nie viel mehr und nie weniger.\n\nDie Grenze zwischen der beleuchteten und der dunklen Hälfte heißt [[terminator|Terminator]]. Sie verläuft einmal rund um den Planeten. Entlang ihrer einen Seite sehen die Menschen gerade die Sonne aufgehen, entlang der anderen sehen sie sie untergehen. Irgendwo auf der Erde ist immer Sonnenaufgang, immer Mittag, immer Sonnenuntergang und immer Mitternacht.\n\nDie Nacht ist also nichts, was zu uns kommt. Sie ist der Schatten der Erde selbst, und für einige Stunden stehst du darin."
+        },
+        "spin": {
+          "title": "Die Erde dreht sich wie ein Kreisel",
+          "text": "Die Erde dreht sich um eine unsichtbare Linie, die vom Nordpol zum Südpol verläuft. Diese Linie heißt Achse. Eine ganze Drehung dauert 24 Stunden: ein Tag und eine Nacht. Die Achse ist ein wenig geneigt, wie bei einem Kreisel, der schräg steht.",
+          "alt": "Der Globus aus der Nähe: Er dreht sich um einen schrägen Stab, der durch seine Pole geht. Ein Pfeil zeigt die Drehrichtung, und eine rote Stecknadel markiert einen Ort.",
+          "deep": "Die [[axis|Achse]] ist kein echter Stab. Sie ist die Linie, die stillsteht, während sich alles andere um sie dreht, wie die Mitte eines Balls, der sich dreht. Die beiden Punkte, an denen sie aus der Oberfläche tritt, sind die Pole. Genau in der Mitte zwischen ihnen verläuft der [[equator|Äquator]].\n\nDie Drehung hat eine Richtung: Die Erde dreht sich nach Osten. Von einem Punkt über dem Nordpol aus gesehen dreht sie sich gegen den Uhrzeigersinn. Von einem Punkt über dem Südpol aus gesehen sieht dieselbe Bewegung wie eine Drehung im Uhrzeigersinn aus. Niemand hält diese Drehung in Gang. Die Erde dreht sich, seit sie entstanden ist, und im Weltall gibt es fast nichts, was sie bremsen könnte. Auch ein Spielzeugkreisel würde sich sehr lange drehen, wenn es keinen Tisch und keine Luft gäbe, an denen er sich reibt.\n\nDie Achse ist um 23,4° gegen die Senkrechte geneigt. „Senkrecht“ heißt hier: im rechten Winkel zu der Bahn, auf der die Erde um die Sonne läuft. Das ganze Jahr über zeigt die Achse im Weltall in dieselbe Richtung. Die Neigung ist nicht die Ursache von Tag und Nacht, aber sie bestimmt, wie lange Tag und Nacht jeweils dauern.\n\nNoch ein Detail: 24 Stunden sind die Zeit von einem Mittag zum nächsten, der [[solar-day|Sonnentag]]. An den fernen Sternen gemessen dauert eine Drehung nur 23 h 56 min 4 s. Stufe 3 erklärt, wo die fehlenden vier Minuten bleiben."
+        },
+        "clock": {
+          "title": "Morgen, Mittag, Abend, Mitternacht",
+          "text": "Schau von oben auf die Erde, direkt auf den Nordpol. Die rote Stecknadel ist ein Ort auf der Erde, zum Beispiel dein Wohnort. Während sich die Erde dreht, fährt die Stecknadel ins Licht: Das ist der Sonnenaufgang. Am Mittag zeigt sie genau zur Sonne, am Abend gleitet sie in den Schatten, und um Mitternacht zeigt sie genau von der Sonne weg.",
+          "alt": "Der Globus von oben, umgeben von einem Zifferblatt mit 24 Stunden. Eine rote Stecknadel wandert mit der Erde im Kreis, durch den Mittag auf der Sonnenseite und durch die Mitternacht auf der dunklen Seite.",
+          "deep": "Diese Ansicht macht aus der Erde eine Uhr, die anders funktioniert als eine Wanduhr. Das Zifferblatt steht fest: Mittag ist immer auf der Seite, die zur Sonne zeigt, und Mitternacht auf der Seite gegenüber. Die Erde ist der Zeiger. Dein Ort fährt mit ihr im Kreis, gegen den Uhrzeigersinn, einmal in 24 Stunden.\n\n{{fig:top-view}}\n\nEin voller Kreis hat 360°, und 360° geteilt durch 24 Stunden ergibt 15°. Die Erde dreht sich also jede Stunde um 15° weiter oder alle vier Minuten um 1°. Eine Tageszeit ist eigentlich ein Winkel: der Winkel zwischen deinem Ort und der Linie, die zur Sonne zeigt. Mittag ist 0°, jede Stunde kommen 15° dazu, und Mitternacht ist 180°.\n\nDie Stecknadel steht für mehr als nur eine Stadt. Alle Orte auf derselben Linie von Pol zu Pol, einem [[meridian|Meridian]], überqueren die Mittagslinie im selben Augenblick. Orte östlich von dir haben sie früher überquert, ihr Tag ist deinem also voraus. Orte im Westen warten noch darauf.\n\nIn dieser einfachen Ansicht liegen Sonnenaufgang und Sonnenuntergang genau in der Mitte zwischen Mittag und Mitternacht: 12 Stunden hell und 12 Stunden dunkel. Auf der echten Erde stimmt das am Äquator und an zwei Tagen im Jahr fast überall. An den anderen Tagen schiebt die geneigte Achse Sonnenaufgang und Sonnenuntergang näher zusammen oder weiter auseinander."
+        },
+        "sky": {
+          "title": "Warum die Sonne über den Himmel zu wandern scheint",
+          "text": "Vom Boden aus sieht es so aus, als würde sich die Sonne bewegen: Sie geht im Osten auf, steigt bis zum Mittag hoch hinauf und geht im Westen unter. In Wirklichkeit sind wir es, die sich bewegen. Es ist wie im Zug: Die Bäume draußen scheinen nach hinten zu sausen, dabei rollt in Wahrheit der Zug nach vorn. Die Erde dreht sich nach Osten, deshalb scheint die Sonne nach Westen zu wandern.",
+          "alt": "Ein kleiner Garten auf einem runden Sockel. Die Sonne wandert in einem Bogen von einer Seite des Himmels zur anderen, während der Schatten eines senkrechten Stabs herumschwenkt und seine Länge ändert.",
+          "deep": "Deine Augen können „Die Sonne bewegt sich“ nicht von „Ich drehe mich“ unterscheiden. Vom Boden aus sieht beides gleich aus, und deshalb haben die Menschen jahrtausendelang an die erste Version geglaubt. Aber auch der Mond, die Planeten und die Sterne gehen im Osten auf und im Westen unter. Entweder kreist das ganze Universum einmal am Tag um uns, oder ein einziger Planet dreht sich.\n\nÜberall geht die Sonne auf der östlichen Seite des Himmels auf und auf der westlichen unter. Nördlich der Tropen zieht sie über den Südhimmel und steht am Mittag genau im Süden. Südlich der Tropen zieht sie über den Nordhimmel und steht dann genau im Norden. In den Tropen kann sie je nach Jahreszeit nördlich, südlich oder genau senkrecht über dir vorbeiziehen.\n\nEin Stab im Boden macht daraus eine Uhr. Sein Schatten zeigt immer von der Sonne weg: am Morgen nach Westen und am Nachmittag nach Osten. Am Mittag ist der Schatten am kürzesten, und außerhalb der Tropen zeigt er dann zum näheren [[pole|Pol]]. Eine Sonnenuhr ist ein Stab, bei dem die Stunden dort markiert sind, wo der Schatten hinfällt.\n\n„Mittag“ meint hier den Augenblick, in dem die Sonne am höchsten steht. Deine Uhr zeigt dann nur selten genau 12:00 Uhr, denn Uhren richten sich nach einer Zeitzone und nicht nach der Sonne über deinem Dach."
+        },
+        "speed": {
+          "title": "Eine rasante Fahrt, die du nicht spürst",
+          "text": "Am Äquator rast der Boden mit etwa 1.670 Kilometern pro Stunde im Kreis, schneller als ein Passagierflugzeug. Näher an den Polen ist der Kreis kleiner, also ist die Fahrt langsamer. Wir spüren nichts davon, weil sich die Erde gleichmäßig dreht: Sie wird nie schneller, bremst nie und ruckelt nie.",
+          "alt": "Der Globus mit drei farbigen Ringen: einem weiten am Äquator, einem kleineren auf halbem Weg zum Pol und einem winzigen nahe am Pol. An jedem Ring steht seine Geschwindigkeit.",
+          "deep": "Die Zahl kannst du selbst ausrechnen. Der Äquator ist 40.075 km lang, und ein Punkt auf ihm legt diese Strecke bei einer Drehung in 24 Stunden zurück. Teile die Strecke durch die Zeit, und du erhältst etwa 1.670 km/h.[^nasa-earth-facts]\n\nGeh nun vom Äquator weg. Jeder Ort dreht sich immer noch einmal in 24 Stunden im Kreis, aber sein Kreis ist kleiner. Auf 45° [[latitude|geografischer Breite]], auf halbem Weg zwischen dem Äquator und einem Pol, ist der Kreis nur etwa sieben Zehntel so lang, die Geschwindigkeit beträgt also etwa 1.180 km/h. Nahe an einem Pol könntest du deinen Kreis mit ein paar Schritten ablaufen. Genau am Pol bleibt kein Kreis mehr übrig: Du drehst dich auf der Stelle, einmal am Tag.\n\nWarum bemerkt niemand eine solche Geschwindigkeit? Dein Körper hat keinen Sinn für gleichbleibende Geschwindigkeit. Er spürt nur Änderungen: schneller werden, bremsen, die Richtung ändern. In einem Flugzeug, das ruhig fliegt, kannst du dir ein Getränk einschenken und durch den Gang gehen, als stünde es am Boden. Die Erde ist ein noch ruhigeres Fahrzeug.\n\nEs saust auch nichts an dir vorbei, denn deine Umgebung fährt mit. Der Boden, die Ozeane und die Luft drehen sich mit dir, deshalb macht die Drehung keinen Wind. Wenn du hochspringst, behältst du deine seitliche Geschwindigkeit und landest an der Stelle, von der du abgesprungen bist."
+        },
+        "world": {
+          "title": "Wenn wir zu Mittag essen, schlafen andere",
+          "text": "Es ist nie überall gleichzeitig Tag. Während Kinder in einem Land zu Mittag essen, schlafen Kinder auf der anderen Seite der Welt tief und fest. Deshalb ist die Welt in Zeitzonen eingeteilt: Jede Region stellt ihre Uhren so, dass es Mittag ist, wenn die Sonne bei ihr hoch am Himmel steht.",
+          "alt": "Eine flache Weltkarte. Ein helles Band aus Tageslicht und ein dunkles Band der Nacht gleiten darüber, und sechs Städte auf verschiedenen Kontinenten zeigen jeweils ihre eigene Uhrzeit.",
+          "deep": "Bewege den Schieberegler und beobachte den Rand des dunklen Bandes. Er wandert von Osten nach Westen über die Karte. Von den sechs Städten begrüßen also Sydney und Tokio jeden neuen Morgen zuerst, dann Delhi, dann Lagos und zuletzt die beiden amerikanischen Städte.\n\nWeil sich die Erde jede Stunde um 15° dreht, richtet sich die Tageszeit nach der [[longitude|geografischen Länge]], also nach deiner Ost-West-Position auf dem Globus. Reise 15° nach Osten, und die Sonne erreicht ihren höchsten Punkt eine Stunde früher. Vor dem 19. Jahrhundert stellte jede Stadt ihre Uhren nach ihrer eigenen Sonne. So konnten sich zwei Städte, die nur eine kurze Reise auseinanderlagen, um mehrere Minuten unterscheiden. Das störte niemanden, bis Eisenbahn und Telegraf sie miteinander verbanden.\n\nEine [[time-zone|Zeitzone]] ist der Kompromiss: Eine ganze Region einigt sich auf eine gemeinsame Uhrzeit, auch wenn die Sonne für die meisten Menschen dort nicht genau um 12:00 Uhr am höchsten steht. Alle Zonen werden von einer weltweiten Bezugszeit aus gezählt, die [[utc|UTC]] heißt. Ihre Grenzen folgen Ländern und Küsten, nicht geraden Linien. Einige Länder, darunter Indien, haben sogar eine Zeit gewählt, die eine halbe Stunde zwischen den Zeiten ihrer Nachbarn liegt.\n\nDie Karte zeigt noch etwas: Die sechs Uhren haben nicht immer dasselbe Datum. Wenn es in New York später Abend ist, ist in Tokio und Sydney schon der nächste Tag."
+        },
+        "remember": {
+          "title": "Das solltest du dir merken",
+          "text": "Die Sonne scheint immer und beleuchtet stets eine Hälfte der Erde. Die Erde dreht sich alle 24 Stunden einmal um ihre Achse, und so kommt jeder Ort abwechselnd ins Licht und ins Dunkel. Die Sonne wandert nicht über den Himmel. Wir sind es, die sich drehen, und zwar nach Osten.",
+          "alt": "Noch einmal das ganze Modell: die Sonne, ihr Licht und der geneigte Globus, der sich gleichmäßig dreht, mit einer Tagseite und einer Nachtseite.",
+          "deep": "Wenn du jemand anderem drei Dinge ohne Notizen erklären kannst, hast du dieses Thema verstanden: warum nur die Hälfte der Erde beleuchtet ist, warum dein Ort in diese Hälfte hinein- und wieder aus ihr hinauswandert und warum die Sonne nach Westen zu wandern scheint, obwohl sich in Wirklichkeit der Boden nach Osten dreht.\n\nDas Leben auf der Erde hat sich an diesen Rhythmus angepasst. Viele Blumen öffnen sich am Morgen und schließen sich am Abend. Eulen, Fledermäuse und Igel sind nachts wach und ruhen am Tag. Auch dein eigener Körper misst die Zeit. Eine innere Uhr, der [[circadian-rhythm|zirkadiane Rhythmus]], macht dich in einem Takt von ungefähr 24 Stunden wach und müde, selbst wenn du mehrere Tage in einem Raum ohne Fenster verbringst. Deshalb sind Reisende nach einem langen Flug nach Osten oder Westen zu den falschen Zeiten müde: Ihre innere Uhr richtet sich noch nach der Sonne des Ortes, den sie verlassen haben.\n\nDie [[rotation|Rotation]] der Erde ist eine ihrer beiden großen Bewegungen. Die andere ist ihre jährliche Reise um die Sonne auf ihrer [[orbit|Umlaufbahn]]. Die Rotation bringt Tag und Nacht. Der Umlauf um die Sonne bringt, zusammen mit der geneigten Achse, die Jahreszeiten und die wechselnde Tageslänge. Halte die beiden auseinander, und die meiste Verwirrung rund um den Himmel löst sich auf."
+        }
+      },
+      "labels": {
+        "sun": "Sonne",
+        "earth": "Erde",
+        "day": "Tag",
+        "night": "Nacht",
+        "light": "Sonnenlicht · 8 Minuten unterwegs",
+        "axis": "Achse",
+        "northPole": "Nordpol",
+        "equator": "Äquator",
+        "spinDirection": "Drehrichtung",
+        "place": "Dein Ort",
+        "placeTime": "Dein Ort · {time}",
+        "noon": "Mittag",
+        "midnight": "Mitternacht",
+        "sunrise": "Sonnenaufgang",
+        "sunset": "Sonnenuntergang",
+        "east": "Osten · Aufgang",
+        "west": "Westen · Untergang",
+        "midday": "Mittag · Sonne am höchsten",
+        "shadow": "Der Schatten zeigt die Zeit",
+        "speedEquator": "Äquator\n1.670 km/h",
+        "speedMid": "Auf halbem Weg zum Pol\n1.180 km/h",
+        "speedPole": "Am Pol\nDrehung auf der Stelle",
+        "cityTime": "{city} · {time}"
+      },
+      "strings": {
+        "turnEarth": "Erde drehen",
+        "worldTime": "Weltzeit (UTC)",
+        "play": "Laufen lassen",
+        "cityNewYork": "New York",
+        "citySaoPaulo": "São Paulo",
+        "cityLagos": "Lagos",
+        "cityDelhi": "Delhi",
+        "cityTokyo": "Tokio",
+        "citySydney": "Sydney"
+      },
+      "article": {
+        "title": "Die Erde dreht sich: Woher wir das wissen und was daraus folgt",
+        "lead": "Tag und Nacht wirken einfach, und doch hat es mehr als zweitausend Jahre gedauert, ihre Ursache zu beweisen. Hier findest du die Belege und erfährst, was ein Planet, der sich dreht, mit der Tageslänge, den Uhren und dem Kalender macht.",
+        "body": "## Die kurze Antwort\n\nDie Sonne scheint immer und beleuchtet die Hälfte der Erde, die ihr zugewandt ist. Die Erde dreht sich alle 24 Stunden einmal um ihre [[axis|Achse]], und zwar nach Osten. So wird jeder Ort erst durch das Licht und dann durch das Dunkel getragen. Tag ist die Zeit, die dein Ort auf der beleuchteten Hälfte verbringt. Nacht ist die Zeit, die er im Schatten der Erde selbst verbringt.\n\n## Wie die Menschen es herausfanden\n\nDie längste Zeit der Geschichte lag die Erklärung auf der Hand: Der Himmel dreht sich. Der Boden fühlt sich ruhig an, und Sonne, Mond und Sterne ziehen über den Himmel. Also setzte fast jeder eine unbewegte Erde in den Mittelpunkt.\n\nIm 3. Jahrhundert v. Chr. schlug der griechische Astronom Aristarch von Samos das Gegenteil vor: Die Erde dreht sich, und außerdem wandert sie um die Sonne. Fast niemand ließ sich davon überzeugen, und die Einwände wirkten stark. Wenn sich der Boden so schnell bewegte, müsste dann nicht ein Stein, den du senkrecht hochwirfst, weit hinter dir landen?\n\nIm Jahr 1543 veröffentlichte Nikolaus Kopernikus ein vollständiges System mit der Sonne im Mittelpunkt und einer Erde, die sich dreht. Es erklärte die Bahnen der Planeten einfacher, und nach und nach erkannten die Astronomen es an. Trotzdem hatte noch niemand die [[rotation|Rotation]] direkt nachgewiesen.\n\nDas geschah 1851. In Paris hängte Léon Foucault unter der Kuppel des Panthéons eine 28 kg schwere Kugel an einen 67 m langen Draht und ließ sie schwingen. Ein Pendel hat keinen Grund, die Richtung seiner Schwingung zu ändern, denn nichts schiebt es zur Seite. Trotzdem wanderte die Linie, auf der das Pendel schwang, Stunde um Stunde langsam im Uhrzeigersinn über den Boden, um etwa 11° pro Stunde. Nicht das Pendel drehte sich. Der Boden drehte sich, zusammen mit dem Gebäude, der Stadt und der ganzen Erde. Zum ersten Mal konnten Menschen in einem Gebäude stehen und zusehen, wie sich ihr Planet dreht. Ein [[foucault-pendulum|Foucaultsches Pendel]] schwingt heute in vielen Wissenschaftsmuseen.\n\n## Warum die Tage länger und kürzer werden\n\nStünde die Achse senkrecht, hätte jeder Ort das ganze Jahr über 12 Stunden Tag und 12 Stunden Nacht. Aber die Achse ist um 23,4° geneigt, und diese [[axial-tilt|Achsneigung]] behält im Weltall ihre Richtung bei, während die Erde um die Sonne wandert. Einen Teil des Jahres ist die nördliche [[hemisphere|Halbkugel]] zur Sonne hin geneigt, und jeder Ort auf ihr verbringt mehr als die Hälfte jeder Drehung im Licht. Die Tage sind lang, die Sonne steigt hoch, und es ist dort Sommer. Die südliche Halbkugel ist zur selben Zeit von der Sonne weg geneigt und hat kurze Tage und Winter. Ein halbes Jahr später sind die Rollen vertauscht.\n\nWie stark sich das auswirkt, hängt von deiner [[latitude|geografischen Breite]] ab, also von deinem Abstand zum Äquator:\n\n- Am [[equator|Äquator]] ist es das ganze Jahr über etwa 12 Stunden am Tag hell.\n- Weiter vom Äquator entfernt sind die Sommertage länger als die Wintertage, und der Unterschied wächst zu den Polen hin.\n- Jenseits der Polarkreise, bei 66,6° nördlicher und südlicher Breite, geht die Sonne an manchen Sommertagen nicht unter (Polartag) und an manchen Wintertagen nicht auf (Polarnacht).\n- An den Polen folgen auf etwa sechs Monate Tageslicht etwa sechs Monate Nacht.\n\nZweimal im Jahr, zu den [[equinox|Tagundnachtgleichen]], ist keine der beiden Halbkugeln zur Sonne hin geneigt, und Tag und Nacht sind überall ungefähr gleich lang. Sonnenaufgang und Sonnenuntergang für jeden Ort und jedes Datum kannst du mit einem Sonnenstandsrechner nachschlagen.[^noaa-solcalc]\n\n## Dämmerung\n\nDer Himmel wird nicht im Augenblick des Sonnenuntergangs dunkel. Die Sonne steht unter deinem Horizont, aber die Luft hoch über dir liegt noch im Sonnenlicht und streut einen Teil davon zum Boden hinunter. Das ist die [[twilight|Dämmerung]], und es gibt sie auch vor Sonnenaufgang.[^usno-twilight] In der Nähe des Äquators sinkt die Sonne steil, und die Dämmerung ist kurz. Weit vom Äquator entfernt sinkt sie in einem flachen Winkel, und die Dämmerung dauert viel länger.\n\n## Zeitzonen und die Datumsgrenze\n\nDie Erde dreht sich in 24 Stunden um 360°, das sind 15° pro Stunde. Im Prinzip lässt sich der Globus in 24 [[time-zone|Zeitzonen]] aufteilen, jede 15° [[longitude|geografischer Länge]] breit und jede eine Stunde von ihren Nachbarn entfernt.\n\nBis ins 19. Jahrhundert hatte jede Stadt ihre eigene Zeit nach ihrer eigenen Sonne. Dann brauchten die Eisenbahnen Fahrpläne, der Telegraf verband weit entfernte Städte, und Hunderte von Ortszeiten wurden zu einem echten Problem. Im Jahr 1884 trafen sich Delegierte aus vielen Ländern in Washington zur Internationalen Meridiankonferenz. Sie wählten den [[meridian|Meridian]], der durch Greenwich in London verläuft, als Nulllinie, von der aus geografische Länge und Zeit gezählt werden.\n\nDie echten Zonen werden von Regierungen festgelegt, und ihre Grenzen verlaufen im Zickzack. China ist breit genug für etwa fünf Zonen, verwendet aber eine einzige offizielle Zeit für das ganze Land. In seinem äußersten Westen steht die Sonne erst am höchsten, lange nachdem die Uhren 12:00 Uhr gezeigt haben.\n\nWenn du nach Osten reist, stellst du deine Uhr Zone für Zone vor. Einmal ganz um die Welt, und du wärst den Menschen, die du zurückgelassen hast, einen ganzen Tag voraus. Die Lösung ist die internationale Datumsgrenze. Sie verläuft durch den Pazifischen Ozean, auf der Seite der Erde, die Greenwich gegenüberliegt. Überquerst du sie auf dem Weg nach Westen, springt der Kalender einen Tag vor. Überquerst du sie auf dem Weg nach Osten, springt er einen Tag zurück.\n\n## Tage auf anderen Planeten\n\nJeder Planet dreht sich, aber jeder in seinem eigenen Tempo. Die Tabelle zeigt die Zeit von einem Sonnenaufgang zum nächsten, gemessen in Erdzeit.[^nasa-planet-facts]\n\n| Planet | Von Sonnenaufgang zu Sonnenaufgang |\n| Merkur | etwa 176 Erdtage |\n| Venus | etwa 117 Erdtage (sie dreht sich rückwärts) |\n| Erde | 24 Stunden |\n| Mars | 24 h 40 min |\n| Jupiter | etwa 9 h 56 min |\n| Saturn | etwa 10 h 40 min |\n| Uranus | etwa 17 Stunden |\n| Neptun | etwa 16 Stunden |\n\n> **Wusstest du schon?** Auf dem Mond dauert es von Sonnenaufgang zu Sonnenaufgang etwa 29,5 Erdtage: etwa zwei Wochen Tageslicht, dann etwa zwei Wochen Nacht.\n\n## Häufige Verwechslungen\n\n- **„Die Sonne wandert einmal am Tag um die Erde.“** So sieht es aus, aber es ist die Erde, die sich dreht.\n- **„Die Nacht kommt, weil Wolken oder der Mond die Sonne verdecken.“** Wolken dämpfen das Tageslicht nur, und der Mond verdeckt die Sonne nur bei einer Sonnenfinsternis, und die ist selten. In der Nacht ist es die Erde selbst, die im Weg steht.\n- **„Der Schatten der Erde macht die Mondphasen.“** Die Sonne beleuchtet immer eine Hälfte des Mondes. Die Phasen zeigen, wie viel wir von dieser beleuchteten Hälfte sehen können, während der Mond um uns herumwandert. Der Schatten der Erde berührt den Mond nur bei einer Mondfinsternis.\n- **„Tag ist, wenn wir näher an der Sonne sind.“** Die Seite, die der Sonne zugewandt ist, ist ihr um weniger als die Breite der Erde näher, und das ist nichts im Vergleich zu 150 Millionen km. Ob Tag ist, hängt davon ab, wohin dein Ort zeigt, nicht davon, wie weit er entfernt ist.\n\n## Zum Ausprobieren\n\n### Ein Schattenstab\n\nStecke an einem sonnigen Tag einen geraden Stab senkrecht in den Boden, oder stelle einen Bleistift in Knete auf ein Blatt Papier. Markiere jede Stunde die Spitze des Schattens und schreibe die Uhrzeit neben die Markierung. Suche den kürzesten Schatten: Er entstand, als die Sonne am höchsten stand. Vergleiche diesen Moment mit 12:00 Uhr auf deiner Uhr. Schau nie in die Sonne selbst. Der Schatten verrät dir alles.\n\n{{fig:shadow-stick}}\n\n### Eine Lampe und eine Orange\n\nStecke einen Spieß als Achse durch eine Orange und klebe einen Aufkleber für dein Zuhause darauf. Halte die Orange in einem dunklen Zimmer ein bis zwei Meter von einer Lampe entfernt und neige den Spieß ein wenig. Drehe die Orange gegen den Uhrzeigersinn, von oben auf ihren Nordpol gesehen, und beobachte, wie der Aufkleber durch Sonnenaufgang, Mittag, Sonnenuntergang und Mitternacht wandert. Trage die Orange dann auf die andere Seite der Lampe, wobei der Spieß weiter auf dieselbe Wand zeigt, und drehe sie wieder. Vergleiche, wie lange der Aufkleber im Licht bleibt.\n\n### Ruf die andere Seite an\n\nMach einen Videoanruf mit jemandem, der viele Zeitzonen entfernt wohnt, und vergleicht: Wie spät ist es, ist es hell oder dunkel, wo steht die Sonne? Wenn einer von euch sie nicht sehen kann, ist die Erde im Weg."
+      },
+      "quiz": {
+        "why-night": {
+          "q": "Warum ist bei dir Nacht?",
+          "options": [
+            "Die Sonne schaltet sich aus, um sich auszuruhen.",
+            "Deine Seite der Erde ist von der Sonne abgewandt.",
+            "Der Mond schiebt sich vor die Sonne."
+          ],
+          "explain": "Die Sonne hört nie auf zu scheinen. Nacht wird es, wenn die Drehung der Erde dein Zuhause auf die Seite trägt, die von der Sonne abgewandt ist."
+        },
+        "one-turn": {
+          "q": "Wie lange braucht die Erde, um sich einmal um ihre Achse zu drehen?",
+          "options": [
+            "Etwa 24 Stunden",
+            "Etwa 12 Stunden",
+            "Etwa 365 Tage"
+          ],
+          "explain": "Eine Drehung ist ein Tag und eine Nacht zusammen: 24 Stunden. 365 Tage braucht die Erde, um einmal um die Sonne zu wandern."
+        },
+        "direction": {
+          "q": "Die Sonne geht im Osten auf, weil sich die Erde …",
+          "options": [
+            "von Norden nach Süden dreht.",
+            "nach Westen dreht.",
+            "nach Osten dreht."
+          ],
+          "explain": "Die Erde dreht sich nach Osten. Am Morgen drehen wir uns der Sonne im Osten entgegen, und im Lauf des Tages scheint sie über den Himmel nach Westen zu wandern."
+        },
+        "opposite": {
+          "q": "Bei dir ist Mittag. Wie spät ist es genau auf der gegenüberliegenden Seite der Erde?",
+          "options": [
+            "Auch Mittag",
+            "Mitternacht",
+            "Sechs Uhr abends"
+          ],
+          "explain": "Die gegenüberliegende Seite ist eine halbe Drehung entfernt, und eine halbe Drehung dauert 12 Stunden. Wenn du der Sonne zugewandt bist, ist dieser Ort genau von ihr abgewandt."
+        },
+        "feel": {
+          "q": "Der Boden am Äquator bewegt sich mit etwa 1.670 km/h. Warum spüren wir nichts davon?",
+          "options": [
+            "Weil die Bewegung ruhig und gleichmäßig ist.",
+            "Weil sich die Erde zu langsam dreht, um es zu bemerken.",
+            "Weil die Luft uns festhält."
+          ],
+          "explain": "Wir spüren Änderungen der Geschwindigkeit, nicht die Geschwindigkeit selbst. Die Erde bremst nie und ruckelt nie, und alles um uns herum, auch die Luft, bewegt sich mit uns mit."
+        }
+      }
+    },
+    "3": {
+      "steps": {
+        "terminator": {
+          "title": "Eine Linie, die niemals stillsteht",
+          "text": "In jedem Augenblick beleuchtet die Sonne die Hälfte der Erde. Die Grenze zwischen Tag und Nacht heißt Terminator, und sie wandert alle 24 Stunden einmal westwärts um den Planeten: am Äquator mit rund 1.670 km/h, auf 50° Breite immer noch mit mehr als 1.000 km/h. Aus dem All gesehen ist sie keine scharfe Linie. Die Atmosphäre streut das Sonnenlicht zu einem Dämmerungsband, das Hunderte Kilometer breit ist, und dahinter gehen die Lichter der Städte an. Mit der Sonne geschieht dabei nichts. Tag und Nacht sind reine Geometrie: eine Kugel, die sich in einem Bündel fast paralleler Lichtstrahlen dreht.",
+          "alt": "Die Erde, aus dem All fotografiert, zur Hälfte im Sonnenlicht. Entlang der weichen Grenze zwischen Tag und Nacht beginnen auf der dunklen Seite die Lichter der Städte zu leuchten.",
+          "deep": "Der [[terminator|Terminator]] teilt die Erdkugel nicht in zwei gleiche Hälften. Sonnenaufgang und Sonnenuntergang werden von dem Moment an gezählt, in dem der obere Rand der Sonne den Horizont berührt, und zwei Effekte verschieben diesen Moment. Die Sonne ist eine Scheibe von 0,53° Durchmesser, ihr oberer Rand erscheint also schon, wenn ihr Mittelpunkt noch 0,27° unter dem Horizont steht. Und die [[refraction|Lichtbrechung]] in der Luft lenkt das Licht nach unten ab, was das Bild der Sonne am Horizont um rund 0,57° anhebt. Nach Konvention ist der Sonnenaufgang deshalb der Augenblick, in dem der Mittelpunkt der Sonne 0,83° unter dem Horizont steht.[^usno-twilight] Das sonnenbeschienene Gebiet reicht ringsum etwa 93 km über die geometrische Hälfte hinaus, und von 50,7 % der Oberfläche aus ist die Sonne zu sehen. Am [[equator|Äquator]], wo die Sonne senkrecht aufsteigt, braucht die Erde an jedem Ende des Tages 3,3 Minuten, um sich um 0,83° zu drehen; der Tag dauert dort deshalb an jedem Datum rund 12 h 07 min. Zu den [[equinox|Tagundnachtgleichen]] wächst der Überschuss über 12 Stunden mit 1/cos φ: 10 Minuten bei 50° und 13 Minuten bei 60°.\n\nDie Linie zieht mit 1.670 km/h × cos φ über den Boden, wobei φ die [[latitude|geografische Breite]] ist: mit rund 1.450 km/h bei 30°, 1.070 km/h bei 50° und 835 km/h bei 60°. Ein Verkehrsflugzeug, das mit 900 km/h nach Westen fliegt, hält polwärts von etwa 57° mit ihr Schritt, und seine Passagiere können einen Sonnenuntergang beobachten, der Stunden dauert.\n\nSo sauber ist die Geometrie, weil die Sonne weit entfernt ist. Ihr Durchmesser beträgt 109 Erddurchmesser, ihr Abstand aber rund 11.700 Erddurchmesser; die Strahlen, die einen beliebigen Punkt erreichen, laufen deshalb um höchstens die 0,53° der Sonnenscheibe auseinander.\n\nBilder der Nachtseite wie „Black Marble“ der NASA sind aus vielen wolkenfreien Nächten zusammengesetzt.[^nasa-black-marble] Sie kartieren eher Elektrizität und Wohlstand als die Bevölkerung. Weil die Lichtabstrahlung der Wirtschaftstätigkeit folgt, nutzen Ökonomen Veränderungen der nächtlichen Helligkeit als unabhängiges Maß für Wachstum, wo die amtliche Statistik schwach ist."
+        },
+        "two-days": {
+          "title": "Der Tag hat zwei Längen",
+          "text": "Gemessen an den fernen Sternen dreht sich die Erde einmal in 23 h 56 min 4 s. Das ist der Sterntag. Doch während sie sich dreht, rückt die Erde auch um etwa ein Grad auf ihrer Umlaufbahn weiter; die Richtung zur Sonne hat sich also geändert, und der Planet muss sich um dieses zusätzliche Grad weiterdrehen, bis derselbe Meridian wieder der Sonne zugewandt ist. Das dauert knapp vier Minuten und ergibt den Sonnentag von 24 Stunden, nach dem unsere Uhren gehen. Über ein Jahr summieren sich die vier Minuten zu genau einer Umdrehung: Die Erde dreht sich rund 366-mal, während wir 365 Tage zählen.",
+          "alt": "Ein Schema mit Blick von oben auf die Umlaufbahn: die Erde an zwei Positionen, einen Tag auseinander. Eine Markierung auf der Erde zeigt nach einer vollen Umdrehung wieder auf denselben fernen Stern, muss sich aber noch ein kleines Stück weiterdrehen, um wieder zur Sonne zu zeigen.",
+          "deep": "Der Zusammenhang zwischen den beiden Tagen ergibt sich aus der Differenz zweier Drehraten. Von oben auf den [[pole|Nordpol]] gesehen, dreht sich die Erde gegen den Uhrzeigersinn einmal pro [[sidereal-day|Sterntag]] und durchläuft im selben Drehsinn einmal pro Jahr ihre [[orbit|Umlaufbahn]]. Die Richtung zur Sonne rückt mit der Umlaufrate vor, relativ zur Sonne dreht sich die Erde also mit der Differenz der beiden Raten:\n\n= 1/S = 1/R − 1/Y\n\nDabei ist S der Sonnentag, R die Dauer einer [[rotation|Rotation]] und Y das Jahr. Mit R = 86.164,09 s und Y = 365,2422 Tagen ergibt sich S = 86.400 s. Umgekehrt gelesen enthält ein Jahr von 365,24 Sonnentagen 366,24 Rotationen: eine mehr, weil eine Umdrehung durch den Weg um die Sonne aufgehoben wird.\n\n{{fig:sidereal-solar}}\n\nDie Differenz von 236 s pro Tag bedeutet, dass jeder Stern von Nacht zu Nacht rund vier Minuten früher aufgeht und von Monat zu Monat zwei Stunden früher. Deshalb hat jede Jahreszeit ihre eigenen Sternbilder am Abendhimmel. Streng genommen wird der Sterntag am langsam wandernden [[equinox|Frühlingspunkt]] gemessen; der siderische Tag, gemessen an den Fixsternen, ist 8,4 ms länger.\n\nAuch der [[solar-day|Sonnentag]] von 24 Stunden ist nur ein Mittelwert. Die Umlaufbahn ist eine Ellipse; deshalb verschiebt sich die Richtung zur Sonne Anfang Januar, wenn die Erde der Sonne am nächsten ist, um 1,02° pro Tag und Anfang Juli nur um 0,95° pro Tag. Und weil die [[axial-tilt|Achse geneigt]] ist, verläuft die Bahn der Sonne schräg zum Himmelsäquator, was auch ihr Vorrücken nach Osten ungleichmäßig macht. Wahre Sonnentage sind Ende Dezember bis zu 30 s zu lang und Mitte September rund 20 s zu kurz. Die Abweichungen summieren sich zur Zeitgleichung: Eine Sonnenuhr geht Mitte Februar 14 min 15 s gegenüber einer Uhr nach und Anfang November 16 min 25 s vor.[^meeus] Fotografiert man die Sonne das ganze Jahr über zur selben Uhrzeit, zeichnet sie eine Acht an den Himmel, das Analemma. Uhren zeigen die mittlere Sonnenzeit, die Zeit einer gedachten Sonne, die sich gleichmäßig bewegt."
+        },
+        "daylight": {
+          "title": "Geografische Breite, Datum und Tageslänge",
+          "text": "Die Erdachse ist um 23,44° geneigt und zeigt das ganze Jahr über in dieselbe Richtung im Raum. Der Terminator teilt deshalb jeden Breitenkreis in ungleiche Stücke, und wie ungleich, hängt vom Datum ab. Zwei Winkel legen alles fest: die eigene geografische Breite φ und die Deklination δ der Sonne, die im Lauf des Jahres zwischen +23,44° und −23,44° pendelt. Die Tageslänge folgt aus cos ω = −tan φ · tan δ, wobei ω der halbe Tagbogen ist. Bewegen Sie die Regler: Am Äquator bleibt der Tag das ganze Jahr über nahe bei 12 Stunden, jenseits der Polarkreise dagegen kann die Sonne wochenlang über dem Horizont bleiben oder wochenlang darunter.",
+          "alt": "Die geneigte Erde mit einem hervorgehobenen Breitenkreis: Sein sonnenbeschienener Teil ist hell, sein Nachtteil dunkel. Ein Diagramm zeigt für die gewählte Breite und das gewählte Datum die Höhe der Sonne über dem Horizont im Tagesverlauf.",
+          "deep": "Die Formel im Schritt ist die Bedingung dafür, dass die Sonne am Horizont steht. Drei Winkel legen die Position der Sonne am Himmel fest: die [[latitude|geografische Breite]] φ des Beobachters, die [[declination|Deklination]] δ der Sonne und der Stundenwinkel ω, also der Winkel, um den sich die Erde seit dem wahren Mittag am Ort gedreht hat, mit 15° pro Stunde. Die sphärische Trigonometrie, angewandt auf das Dreieck aus Himmelspol, Zenit und Sonne, liefert die Höhe h der Sonne:\n\n= sin h = sin φ · sin δ + cos φ · cos δ · cos ω\n\nSetzt man h = 0 und teilt durch cos φ · cos δ, bleibt\n\n= cos ω₀ = −tan φ · tan δ\n\nDie Sonne steht über dem Horizont, solange der Stundenwinkel von −ω₀ bis +ω₀ läuft; der Tag dauert also 2ω₀ / 15° Stunden.[^meeus]\n\n{{fig:daylight-geometry}}\n\nEin Beispiel: 50° N zur [[solstice|Sonnenwende]] im Juni, wenn δ = +23,44° ist. Dann gilt tan φ · tan δ = 1,192 × 0,434 = 0,517, ω₀ = 121,1°, und der Tag dauert 16 h 09 min. Tatsächlich wird der Sonnenaufgang mit dem Mittelpunkt der Sonne 0,83° unter dem Horizont gerechnet, was 13 Minuten hinzufügt: 16 h 22 min. Im Dezember wechselt δ das Vorzeichen, und das Ergebnis lautet 7 h 51 min, mit der Korrektur 8 h 04 min. Am [[equator|Äquator]] ist tan φ = 0, und der Tag dauert 12 Stunden, gleich an welchem Datum. Wo |tan φ · tan δ| größer als 1 wird, hat die Gleichung keine Lösung: Die Sonne geht nicht unter oder nicht auf. Das geschieht, wenn |φ| > 90° − |δ| ist, zu den Sonnenwenden also jenseits von 66,56°, den Polarkreisen.\n\nAm Mittag steht die Sonne 90° − |φ − δ| über dem Horizont: bei 50° N zu den beiden Sonnenwenden 63,4° und 16,6°. Und die Deklination folgt dem Datum hinreichend genau gemäß\n\n= δ ≈ 23,44° × sin(360° × (N − 81) / 365)\n\nwobei N der Tag des Jahres ist. Eine Sinuskurve ändert sich dort am schnellsten, wo sie durch null geht; die Tageslänge ändert sich deshalb zu den [[equinox|Tagundnachtgleichen]] am schnellsten: um etwa 3,2 × tan φ Minuten pro Tag, also fast 4 Minuten täglich bei 50° und 5,5 Minuten bei 60°. Um eine Sonnenwende herum ändert sie sich wochenlang kaum."
+        },
+        "twilight": {
+          "title": "Drei Tiefen der Dämmerung",
+          "text": "Mit dem Sonnenuntergang wird es nicht dunkel. Die hohen Luftschichten liegen noch im Sonnenlicht und streuen es zum Boden herab. Astronomen teilen das Verblassen in drei Phasen ein, je nachdem, wie tief die Sonne unter den Horizont gesunken ist. In der bürgerlichen Dämmerung, bis 6°, kann man im Freien noch lesen. In der nautischen Dämmerung, bis 12°, bleibt auf See der Horizont sichtbar, und die hellen Sterne erscheinen. Erst unterhalb von 18°, wenn die astronomische Dämmerung endet, ist der Himmel wirklich dunkel. In Äquatornähe taucht die Sonne steil ab, und die Dämmerung ist kurz; in hohen Breiten kann sie im Sommer die ganze Nacht dauern.",
+          "alt": "Ein dunkler Bergrücken mit einem einzelnen Baum vor dem Abendhimmel. Je tiefer die Sonne unter den Horizont sinkt, desto mehr verblasst das Leuchten von Orange über tiefes Blau zu Schwarz, und die Sterne kommen hervor.",
+          "deep": "Wie lange die [[twilight|Dämmerung]] dauert, hängt von dem Winkel ab, unter dem die Bahn der Sonne auf den Horizont trifft.[^usno-twilight] Am [[equator|Äquator]] sinkt die Sonne fast senkrecht, mit 15° pro Stunde: Die bürgerliche Dämmerung ist 21 Minuten nach Sonnenuntergang vorbei, und nach 69 Minuten ist der Himmel völlig dunkel. Auf einer [[latitude|geografischen Breite]] von 50° N verläuft die Bahn schräg, und dieselben ersten 6° dauern 32 Minuten zu den [[equinox|Tagundnachtgleichen]] und 45 Minuten zur [[solstice|Sonnenwende]] im Juni. Zur Sonnenwende des örtlichen Sommers sinkt die Sonne um Mitternacht nur 90° − 23,44° − |φ| unter den Horizont. Polwärts von 48,6° sind das weniger als 18°, und astronomisch dunkel wird es gar nicht. Polwärts von 60,6° sind es weniger als 6°, und die bürgerliche Dämmerung dauert von Sonnenuntergang bis Sonnenaufgang: Das sind die „Weißen Nächte“ der Städte nahe 60°.\n\n{{fig:twilight-angles}}\n\nDie Farben sind eine Frage der Weglänge. Luftmoleküle streuen Licht proportional zu 1/λ⁴; blaues Licht von 450 nm wird deshalb 4,4-mal so stark gestreut wie rotes von 650 nm. Sonnenlicht vom Horizont durchquert etwa 38-mal so viel Luft wie Licht aus dem Zenit und verliert unterwegs den größten Teil seines Blaus; was ankommt, ist orange und rot. Wer sich nach Sonnenuntergang vom Abendglühen abwendet, sieht vom gegenüberliegenden Horizont ein blaugraues Band aufsteigen: den Schatten der Erde auf ihrer eigenen Atmosphäre. Sein rosafarbener oberer Saum, der Venusgürtel, ist Luft, die noch das gerötete Sonnenlicht auffängt. Das tiefe Blau im Zenit während der „Blauen Stunde“ hat eine andere Ursache: Streifend einfallendes Sonnenlicht legt einen langen Weg durch die Ozonschicht zurück, die in der Chappuis-Bande oranges und rotes Licht absorbiert.\n\nDie drei Grenzen sind in Regelwerken festgeschrieben. In der Luftfahrt beginnt die Nacht üblicherweise mit dem Ende der bürgerlichen Abenddämmerung. Navigatoren mit dem Sextanten arbeiten in der nautischen Dämmerung, der einzigen Zeit, in der Sterne und Meereshorizont zugleich sichtbar sind. Mehrere religiöse Kalender legen Gebetszeiten oder den Beginn eines Tages nach der Tiefe der Sonne unter dem Horizont oder nach den ersten Sternen fest, und Sternwarten nehmen die Arbeit auf, wenn die astronomische Dämmerung endet."
+        },
+        "proof": {
+          "title": "Woher wissen wir, dass es die Erde ist, die sich dreht?",
+          "text": "Zweitausend Jahre lang war eine sich drehende Erde die Ansicht einer Minderheit. Aristarch schlug sie im 3. Jahrhundert v. Chr. vor und Aryabhata im Jahr 499 n. Chr., doch der Einwand des Ptolemäus schien entscheidend: Auf einer rotierenden Erde müssten Wolken und geworfene Steine zurückbleiben. Kopernikus griff die Idee 1543 wieder auf, und Galilei erklärte, warum wir nichts spüren, doch der direkte Beweis gelang erst 1851. Léon Foucault hängte unter der Kuppel des Panthéon in Paris einen 28 kg schweren Pendelkörper an einen 67 m langen Draht. Ein Pendel behält seine Schwingungsebene bei, während sich der Boden unter ihm dreht; die Ebene scheint sich deshalb zu drehen: um 15° × sin φ pro Stunde, in Paris einen vollen Kreis in rund 32 Stunden, an den Polen in einem Tag und am Äquator überhaupt nicht.",
+          "alt": "Ein Messingpendel schwingt an einem langen Draht über einem dunklen Boden, der von kleinen Stiften umringt ist. Die Linie seiner Schwingung dreht sich langsam und wirft die Stifte einen nach dem anderen um.",
+          "deep": "Die antiken Argumente gegen eine sich drehende Erde waren physikalischer Natur. Ein senkrecht nach oben geworfener Stein fällt an seinen Ausgangspunkt zurück, sagte Aristoteles; Wolken und alles, was fliegt, bleiben nicht zurück, ergänzte Ptolemäus.[^ptolemy] Herakleides, Aristarch und Aryabhata, der die Sterne mit einem Flussufer verglich, wie man es von einem fahrenden Boot aus sieht, ließen die Erde rotieren, ohne den Einwand zu beantworten.[^aryabhata] Im Paris des 14. Jahrhunderts wog Johannes Buridan die Frage ab, und Nikolaus von Oresme fand die Antwort: Pfeil, Luft und Boden bewegen sich alle gemeinsam. Beide ließen die Erde dennoch ruhen.[^kuhn] Galileis Schiffskajüte von 1632, in der nichts die gleichförmige Bewegung des Schiffes verrät, machte aus der Antwort ein Prinzip.[^galileo]\n\nDoch Rotation ist keine gleichförmige geradlinige Bewegung, und sie hinterlässt Spuren. Newton sagte einen Wulst am [[equator|Äquator]] voraus, im Widerspruch zu französischen Vermessungen, nach denen die Erde zu den [[pole|Polen]] hin gestreckt war. Expeditionen nach Peru (1735–44) und Lappland (1736–37) maßen die Länge eines [[latitude|Breitengrades]] und entschieden die Frage: Der Äquatorradius beträgt 6.378,1 km, der Polradius 6.356,8 km. Ein fallen gelassenes Gewicht sollte außerdem etwas östlich des Lotpunkts auftreffen, weil sich die Spitze eines Turms schneller bewegt als sein Fuß. Guglielmini in Bologna (1791) und Benzenberg in Hamburg (1802) fanden Anzeichen dafür. 1831 ließ Ferdinand Reich in einem Bergwerksschacht bei Freiberg Kugeln 158 m tief fallen und maß 28 mm, wie vorhergesagt.\n\nFoucault machte die Drehung sichtbar. Im Januar 1851 sah er in seinem Keller, wie sich die Schwingung eines Pendels an einem 2 m langen Draht drehte, wiederholte den Versuch in der Pariser Sternwarte und hängte dann das Pendel im Panthéon auf, mit einer Schwingungsdauer von 16,4 s.[^foucault-1851] Die Schwingungsebene eines [[foucault-pendulum|Foucaultschen Pendels]] dreht sich um 360° × sin φ pro [[sidereal-day|Sterntag]]: in Paris um 11,3° pro Stunde, ein voller Kreis in 31,8 Stunden. 1852 baute er einen zweiten Rotationsdetektor und nannte ihn Gyroskop.\n\n{{fig:foucault-rate}}\n\nHeute verfolgen Ringlaserkreisel und Radioteleskope, die ferne Quasare beobachten, die [[rotation|Rotation]] auf wenige Millionstelsekunden genau. Dieselbe Physik heißt in der Meteorologie Corioliseffekt: Er lenkt die Passatwinde nach Westen ab und lässt Tiefdruckwirbel auf den beiden [[hemisphere|Halbkugeln]] in entgegengesetzter Richtung rotieren. Das Wasser in der Badewanne lenkt er nicht; dort ist er viel zu schwach."
+        },
+        "slowing": {
+          "title": "Der Tag wird länger",
+          "text": "Die Länge des Tages ist keine Konstante. Der Mond türmt in den Ozeanen Flutberge auf, und weil die Erde sich schneller dreht, als der Mond sie umkreist, trägt die Reibung die Flutberge dem Mond voraus. Die Anziehung des Mondes auf sie wirkt als Bremse: Der Tag wird pro Jahrhundert um rund 1,7 Millisekunden länger. Im Gegenzug wird der Mond um 3,8 cm pro Jahr nach außen geschoben. Das summiert sich. Wachstumsstreifen in fossilen Korallen zeigen, dass ein Jahr vor 400 Millionen Jahren rund 400 Tage hatte, jeder weniger als 22 Stunden lang.",
+          "alt": "Erde und Mond. Der Ozean wölbt sich auf zwei Seiten der Erde auf, und die Flutberge sind gegenüber der Linie zum Mond ein wenig vorausgedreht.",
+          "deep": "Das Abbremsen ist ein Austausch von Drehimpuls. Die [[rotation|Rotation]] der Erde trägt den Flutberg dem Mond voraus, und die Schwerkraft des Mondes zieht ihn zurück: Dieses Drehmoment bremst die Drehung. Im Gegenzug zieht der Flutberg den Mond nach vorn und hebt ihn auf eine größere [[orbit|Umlaufbahn]]. Was die Erde verliert, gewinnt der Mond; die Energie, die durch [[tidal-friction|Gezeitenreibung]] verloren geht, wird zu Wärme, überwiegend in flachen Meeren. Laserpulse, deren Laufzeit zu den Reflektoren gemessen wird, die Apollo-Besatzungen und sowjetische Mondrover auf dem Mond zurückgelassen haben, zeigen, dass der Abstand um 3,83 cm pro Jahr wächst.[^williams-boggs-2016]\n\nDie Gezeiten allein würden den Tag um 2,3 ms pro Jahrhundert verlängern. Beobachtet werden im Mittel 1,78 ms, vor allem weil der Planet nach der letzten Eiszeit noch immer in seine Form zurückfindet: Land, das einst vom Eis niedergedrückt wurde, hebt sich, die Erde wird weniger abgeplattet, und wie eine Eiskunstläuferin, die die Arme anzieht, dreht sie sich etwas schneller.[^stephenson-2016] Babylonische, chinesische, griechische und arabische Astronomen hielten fest, wann und wo sie Finsternisse sahen, zurück bis 720 v. Chr. Berechnet man sie für eine gleichmäßig rotierende Erde, fallen die ältesten fast eine Vierteldrehung neben den Ort, an dem sie beobachtet wurden. Der Uhrenfehler wächst mit dem Quadrat der Zeit, grob 32,5 × t² Sekunden für t Jahrhunderte ab 1825, und erreicht für 720 v. Chr. fast sechs Stunden.\n\n{{fig:length-of-day}}\n\nFossilien und Gesteine führen die Aufzeichnungen weiter zurück. 1963 zählte John Wells die feinen Tagesrippen innerhalb der Jahresbänder devonischer Korallen und kam auf rund 400 pro Jahr.[^wells-1963] Das Jahr hat sich kaum verändert, 8.766 Stunden, ein Tag dauerte also etwa 21,9 Stunden. Eine Rudistenmuschel aus der späten Kreidezeit, 70 Millionen Jahre alt, zeichnete in der Chemie ihrer Schale 372 Tage pro Jahr auf: ein Tag von 23,5 Stunden.[^dewinter-2020] Gezeitensedimente, die 620 Millionen Jahre alt sind, ergeben rund 21,9 Stunden.[^williams-2000] Die Bremsung verlief nicht gleichmäßig: Sie hängt davon ab, wie stark die Ozeanbecken mit der Gezeit in Resonanz schwingen, und die heutige Rate ist ungewöhnlich hoch. Sich selbst überlassen, würden sich Tag und Monat bei etwa 47 heutigen Tagen treffen. Lange vorher wird die Sonne zu einem Roten Riesen."
+        },
+        "timekeeping": {
+          "title": "Die Drehung, auf die wir bauen",
+          "text": "In der modernen Technik ist die Erdrotation fest eingebaut. Ein Satellit 35.786 km über dem Äquator läuft einmal pro Sterntag um und steht so über einem festen Punkt: Über diese geostationäre Umlaufbahn kommen Fernseh- und Wetterbilder. Raketen starten nach Osten und möglichst nahe am Äquator, um bis zu 465 m/s geschenkt zu bekommen. Die Satellitennavigation muss die Ausrichtung des Planeten auf den Bruchteil einer Millisekunde genau kennen, denn in einer Millisekunde bewegt sich der Äquator um 46 cm weiter. Und weil Atomuhren der langsamer werdenden Erde davonlaufen, wurden der Weltzeit seit 1972 insgesamt 27 Schaltsekunden hinzugefügt.",
+          "alt": "Die Erde aus der Ferne mit zwei maßstabsgetreu eingezeichneten Umlaufbahnen: ein weiter Ring weit draußen, auf dem ein Satellit mit dem Boden unter ihm Schritt hält, und ein kleiner Ring dicht an der Erde, auf dem eine Raumstation herumrast.",
+          "deep": "Die bürgerliche Zeit ist ein Kompromiss zwischen zwei Uhren. Die [[utc|UTC]] zählt Atomsekunden; UT1 ist der gemessene [[rotation|Rotationswinkel]] der Erde. Seit 1972 wurde immer dann eine [[leap-second|Schaltsekunde]] eingefügt, wenn die beiden um mehr als 0,9 s auseinanderzulaufen drohten: 27-mal bis Ende 2016 und seither kein einziges Mal.[^iers] Eine Minute mit 61 Sekunden macht Software zu schaffen. 2012 legte eine Schaltsekunde einen Fehler im Linux-Kernel offen, der große Websites und das Check-in-System einer Fluggesellschaft störte, und 2015 änderten mehrere Börsen vorsorglich ihre Handelszeiten. Große Betreiber verteilen die zusätzliche Sekunde inzwischen über viele Stunden, ein „Leap Smear“. 2022 beschloss die Generalkonferenz für Maß und Gewicht, die Toleranz bis 2035 zu vergrößern.[^cgpm-2022]\n\nDie Satellitennavigation hängt von dieser Differenz ab: Bahnen werden in einem an den Sternen festgemachten Bezugssystem berechnet, Empfänger stehen auf rotierendem Boden, und ein Fehler von 1 ms in der Ausrichtung der Erde verschiebt den [[equator|Äquator]] um 46 cm. Die Höhe der [[geostationary-orbit|geostationären Umlaufbahn]] folgt aus dem dritten Keplerschen Gesetz mit T = 86.164 s und, für die Erde, GM = 398.600 km³/s²:\n\n= r = (GM · T² / 4π²)^(1/3) = 42.164 km\n\nDas ist der Abstand vom Erdmittelpunkt; zieht man den Äquatorradius ab, bleiben 35.786 km. Die Geschwindigkeit, die ein Startplatz gratis nach Osten mitbringt, beträgt 465 m/s × cos φ: 463 m/s in Kourou (5° N), aber 323 m/s in Baikonur (46° N).\n\nAuch Körper tragen die Rotation in sich. Von Tageslicht und Uhren abgeschirmt, läuft die [[circadian-rhythm|innere Uhr]] des Menschen mit einer mittleren Periode von 24,18 Stunden und muss jeden Tag durch Licht neu gestellt werden.[^czeisler-1999] Sie verstellt sich nur um etwa eine Stunde pro Tag, weshalb ein Jetlag tagelang anhält, und langjährige Nachtarbeit geht mit einem erhöhten Risiko für Herz-Kreislauf- und Stoffwechselerkrankungen einher. Volkswirtschaften tragen denselben Abdruck: Die Stromnachfrage folgt einer Tageskurve, die die Kraftwerke Stunde für Stunde nachfahren müssen, und der Devisenhandel ruht nie; er wandert mit der Drehung des Planeten von Sydney und Tokio nach London und New York."
+        },
+        "open": {
+          "title": "Was wir noch nicht wissen",
+          "text": "Tag und Nacht entstehen, weil sich ein Planet im Sonnenlicht dreht, und fast jedes Detail lässt sich auf Jahrhunderte vorausberechnen. Fast: Die Rotation selbst lässt sich nicht vorhersagen. Winde, Meeresströmungen, Erdbeben, schmelzendes Eis und die Strömung des flüssigen Eisens im Erdkern verändern sie alle um Bruchteile einer Millisekunde. Um 2020 wurde die Erde unerwartet schneller; der 29. Juni 2022 war 1,59 ms kürzer als 24 Stunden, der kürzeste Tag, den Atomuhren bis dahin gemessen hatten. Inzwischen verlagert das schmelzende Polareis Masse zum Äquator und bremst die Drehung wieder. Die Hüter der Zeit haben beschlossen, die Schaltsekunde bis 2035 aufzugeben.",
+          "alt": "Die ganze Erde dreht sich langsam im All, der Terminator zieht über Ozeane und Kontinente.",
+          "deep": "Über Jahrzehnte schwankt die Länge des Tages um mehrere Millisekunden, weit mehr, als Winde und Ozeane erklären können. Die gängige Erklärung ist ein Austausch von Drehimpuls zwischen dem flüssigen äußeren Kern und dem Mantel, doch der Kern lässt sich nicht direkt beobachten, und die Schwankungen lassen sich nicht vorhersagen. Kleinere Schwingungen mit Perioden um 6 und 8,6 Jahre wurden dem inneren Kern oder Wellen im äußeren Kern zugeschrieben. Ihre Deutung ist noch umstritten.\n\nAb 2020 war die [[rotation|Rotation]] so schnell, dass Atomuhren Tage von weniger als 86.400 s registrierten; am 29. Juni 2022 erreichte der Fehlbetrag 1,59 ms. Hielte der Trend an, bräuchte die [[utc|UTC]] ihre erste negative [[leap-second|Schaltsekunde]], eine Minute mit 59 Sekunden, wie sie noch kein Computersystem im Betrieb erlebt hat. 2024 berechnete Duncan Agnew, dass der Kern den Rest des Planeten seit etwa 1972 beschleunigt und dass das schmelzende Polareis, das Masse zum [[equator|Äquator]] verlagert und die Drehung bremst, die negative Schaltsekunde um etwa drei Jahre hinausgeschoben hat, auf ungefähr 2029.[^agnew-2024]\n\nDie ferne Vergangenheit ist ebenso ungewiss. Kurz nach der Entstehung des Mondes dauerte ein Tag vermutlich nur wenige Stunden. Einer Hypothese zufolge blieb die Verlängerung im Proterozoikum sehr lange bei etwa 19,5 Stunden stehen. Die Sonne heizt die Atmosphäre auf und erzeugt in ihr eine Gezeit, deren Drehmoment die Erde vorantreibt; bei dieser Länge des Tages hätte die Atmosphäre stark genug in Resonanz geschwungen, um die Bremswirkung des Mondes aufzuheben. Die geologischen Daten sind spärlich, und es bleibt bei einer Hypothese.\n\nAndere Welten zeigen den Endzustand. Viele Planeten, die kleine, kühle Sterne eng umkreisen, dürften durch Gezeitenkräfte gebunden rotieren: eine [[hemisphere|Halbkugel]] in ewigem Tag, die andere in ewiger Nacht. Ob ein solcher Planet eine Atmosphäre halten kann und ob Winde genug Wärme auf die dunkle Seite tragen können, wird derzeit geprüft, indem Weltraumteleskope das Infrarotleuchten beider Seiten messen. Diese Planeten sind natürliche Experimente dazu, was die Rotation für ein Klima bedeutet."
+        }
+      },
+      "labels": {
+        "terminator": "Terminator",
+        "daySide": "Tagseite",
+        "nightSide": "Nachtseite · Stadtlichter",
+        "equatorSpeed": "Äquator\n465 m/s · 1.670 km/h",
+        "toStar": "Zu einem fernen Stern",
+        "toSun": "Zur Sonne",
+        "siderealTurn": "Einen Sterntag später\ngleiche Richtung im Raum",
+        "solarTurn": "Rund 1° weiter bis zur Sonne\n+3 min 56 s",
+        "orbitPath": "Umlaufbahn · rund 1° pro Tag",
+        "enlarged": "Winkel zur Verdeutlichung vergrößert",
+        "axisTilt": "Achsneigung 23,44°",
+        "latitudeCircle": "{lat} · Tageslänge {hours}",
+        "subsolar": "Sonne im Zenit bei {lat}",
+        "subsolarEquator": "Sonne im Zenit am Äquator",
+        "sunAltitude": "Sonne {deg}° über dem Horizont\n{phase}",
+        "sunDepression": "Sonne {deg}° unter dem Horizont\n{phase}",
+        "swingPlane": "Schwingungsebene",
+        "floorTurns": "Der Boden dreht sich mit der Erde",
+        "pendulumRate": "{rate}° pro Stunde\nvoller Kreis in {hours} h",
+        "pendulumStill": "Am Äquator keine Drehung",
+        "moon": "Mond\nrückt jährlich 3,8 cm ab",
+        "bulge": "Flutberg\nvon der Erdrotation vorausgetragen",
+        "brake": "Der Zug des Mondes am Flutberg\nbremst die Rotation",
+        "lengthening": "Tag: +1,7 ms pro Jahrhundert",
+        "geo": "Geostationäre Umlaufbahn\n35.786 km · ein Umlauf pro Sterntag",
+        "station": "Raumstation\n400 km · ein Umlauf in 93 min",
+        "hovering": "Bleibt über demselben Punkt",
+        "shortestDay": "29. Juni 2022\n24 h minus 1,59 ms"
+      },
+      "strings": {
+        "latitude": "Geografische Breite",
+        "date": "Datum",
+        "north": "{deg}° N",
+        "south": "{deg}° S",
+        "equatorName": "Äquator",
+        "hoursMinutes": "{h} h {m} min",
+        "daylight": "Tageslänge",
+        "noonAltitude": "Sonne am Mittag",
+        "sunriseSunset": "Aufgang · Untergang",
+        "solarTime": "Zeiten in wahrer Ortszeit: Die Sonne steht um 12:00 Uhr am höchsten.",
+        "riseSet": "{rise} · {set}",
+        "noRiseSet": "—",
+        "degrees": "{deg}°",
+        "declination": "Deklination",
+        "polarDay": "Polartag: Die Sonne geht nicht unter",
+        "polarNight": "Polarnacht: Die Sonne geht nicht auf",
+        "presetEquator": "Äquator",
+        "presetTropic": "Wendekreis",
+        "presetMid": "45°",
+        "presetCircle": "Polarkreis",
+        "presetPole": "Pol",
+        "marchEquinox": "März-Tagundnachtgleiche",
+        "juneSolstice": "Juni-Sonnenwende",
+        "septemberEquinox": "September-Tagundnachtgleiche",
+        "decemberSolstice": "Dezember-Sonnenwende",
+        "chartTitle": "Sonnenhöhe im Tagesverlauf",
+        "chartHorizon": "Horizont",
+        "chartNoon": "Mittag",
+        "chartMidnight": "Mitternacht",
+        "sunHeight": "Sonnenhöhe",
+        "sunSink": "Sonne sinken lassen",
+        "twilightStage": "Phase",
+        "phaseDay": "Tag",
+        "phaseCivil": "Bürgerliche Dämmerung",
+        "phaseNautical": "Nautische Dämmerung",
+        "phaseAstronomical": "Astronomische Dämmerung",
+        "phaseNight": "Nacht",
+        "pendulumLatitude": "Geografische Breite der Halle",
+        "pendulumParis": "Paris",
+        "pendulumNorthPole": "Nordpol",
+        "pendulumSouthPole": "Südpol",
+        "pendulumTurned": "Drehung der Ebene",
+        "turnedIn": "{deg}° in {h} h {m} min",
+        "swingNote": "Nur die Drehung ist so stark beschleunigt: Eine echte Schwingung dauert 16,4 s.",
+        "spedUp": "{n}-mal schneller dargestellt als in Wirklichkeit",
+        "exaggerated": "Flutberg stark überhöht; Abstand nicht maßstäblich"
+      },
+      "article": {
+        "title": "Die unvollkommene Uhr: Eine kurze Geschichte des Tages",
+        "lead": "Der Wechsel von Tag und Nacht war die erste Uhr. Zweitausend Jahre dauerte es, bis feststand, was sich eigentlich dreht, und ein weiteres Jahrhundert, bis sich zeigte, dass diese Uhr nicht genau geht.",
+        "body": "## Sechzehn Sonnenaufgänge\n\nEin Besatzungsmitglied der Internationalen Raumstation sieht die Sonne in 24 Stunden etwa 16-mal aufgehen. Die Station umrundet die Erde alle 93 Minuten in rund 400 km Höhe und taucht bei jedem Umlauf in den Schatten des Planeten. Von dort oben gibt es nichts zu erklären. Die Sonne scheint ohne Unterbrechung, eine Hälfte der Kugel unter der Station ist beleuchtet, und ob Tag oder Nacht ist, hängt schlicht davon ab, wo man sich befindet.\n\nAm Boden vollzieht sich derselbe Wechsel langsam, lautlos und vollkommen gleichmäßig. Wer am [[equator|Äquator]] steht, wird mit 465 m/s nach Osten getragen, dem 1,4-Fachen der Schallgeschwindigkeit, und spürt nichts.[^nasa-earth-facts] Der Himmel dagegen dreht sich sichtbar. Die längste Zeit der Geschichte war es der vernünftige Schluss, dass der Himmel um eine ruhende Erde kreist. Wie dieser Schluss gekippt wurde, ist eine Geschichte darüber, was als Beweis gilt.\n\n## Warum eine ruhende Erde die vernünftige Annahme war\n\nDie griechischen Astronomen wussten, dass die Erde eine Kugel ist, und ihnen war klar, dass eine tägliche Drehung der Erde genau denselben Himmel ergäbe wie eine tägliche Drehung des Himmels. Herakleides Pontikos schlug die sich drehende Erde im 4. Jahrhundert v. Chr. vor, und Aristarch von Samos fügte eine [[orbit|Umlaufbahn]] um die Sonne hinzu. Verworfen wurde die Idee aus physikalischen Gründen. Aristoteles wies darauf hin, dass ein senkrecht nach oben geworfener Stein an seinen Ausgangspunkt zurückkehrt, was er nicht dürfte, wenn sich der Boden inzwischen weiterbewegt hätte. Ptolemäus dehnte das Argument im 2. Jahrhundert n. Chr. auf die Wolken und auf alles aus, was fliegt: All das müsste die dahinrasende Oberfläche hinter sich lassen.[^ptolemy] Nichts dergleichen ist zu beobachten. In einer Physik, in der jede Bewegung eine fortwirkende Ursache braucht, sind diese Einwände stichhaltig.\n\nDie Alternative verschwand nie ganz. Im Jahr 499 n. Chr. schrieb der indische Astronom Aryabhata, die Sterne schienen sich nur nach Westen zu bewegen, so wie das Flussufer für einen Mann im Boot rückwärts zu ziehen scheint.[^aryabhata] 1377 nahm Nikolaus von Oresme in Paris die griechischen Einwände einen nach dem anderen auseinander: Ein nach oben geschossener Pfeil teilt die Ostbewegung von Boden und Luft, er kehrt also zum Schützen zurück, ob die Erde sich dreht oder nicht. Oresme folgerte, dass keine Beobachtung die Frage entscheiden könne, und schlug sich dann auf die Seite der Tradition.\n\nKopernikus machte die Erde 1543 zu einem Planeten, mit täglicher [[rotation|Rotation]] und jährlichem Umlauf, doch er hatte keine neue Physik und antwortete Ptolemäus ganz ähnlich wie Oresme.[^copernicus] Sein bestes Argument betraf die Größenverhältnisse: Es ist natürlicher, dass sich eine kleine Kugel einmal am Tag dreht, als dass die gesamte Sphäre der Sterne um sie herumrast. Die fehlende Physik lieferte Galilei. In seinem *Dialog* von 1632 beschreibt er eine Kajüte unter Deck eines Schiffes, das über ruhiges Wasser gleitet. Schmetterlinge fliegen wie im Hafen, Tropfen fallen senkrecht in eine Schale, und ein Ball, den man einem Freund zuwirft, braucht zum Bug hin nicht mehr Kraft als zum Heck.[^galileo] Gleichförmige Bewegung lässt sich von innen nicht feststellen. Das ist das Relativitätsprinzip, und es erklärt, warum die Bewegung der Erde nicht zu spüren ist.[^kuhn]\n\nEs trieb auch den Preis für einen Beweis in die Höhe. Wenn gleichförmige Bewegung nicht nachweisbar ist, kann nur die Abweichung von der Gleichförmigkeit eine rotierende Erde verraten: Ein Punkt auf ihrer Oberfläche bewegt sich auf einem Kreis, und Kreisbewegung ist beschleunigt. Der Effekt ist klein. Am Äquator beträgt die Beschleunigung 0,034 m/s², etwa 0,35 % der Schwerebeschleunigung. 1672 stellte der Astronom Jean Richer fest, dass seine in Paris regulierte Pendeluhr in Cayenne, 5° vom Äquator entfernt, täglich rund zweieinhalb Minuten nachging. Newton lieferte den Grund: geringere effektive Schwerkraft auf einem Planeten, den die eigene Rotation abgeplattet hat. Vermessungen in den 1730er-Jahren bestätigten die Abplattung, Fallversuche wiesen eine Ostabweichung von Millimetern nach, und 1851 ließ Léon Foucault das Publikum zusehen, wie sich der Boden des Panthéon unter einem [[foucault-pendulum|Pendel]] drehte.[^foucault-1851] Zu diesem Zeitpunkt musste kein Astronom mehr überzeugt werden. Bedeutsam war das Pendel, weil es die Rotation in einem geschlossenen Raum zeigte, ohne einen Blick zum Himmel.\n\n## Wie der Tag zur Messgröße wurde\n\nDie ersten Uhren waren Schatten. Eine Sonnenuhr zeigt die wahre Sonnenzeit: Mittag ist der Moment, in dem die Sonne den örtlichen [[meridian|Meridian]] überquert, und er tritt mit jedem Grad [[longitude|geografischer Länge]] weiter westlich vier Minuten später ein. Als Pendeluhren in der zweiten Hälfte des 17. Jahrhunderts zuverlässig wurden, wichen sie um bis zu eine Viertelstunde von den Sonnenuhren ab, nach einem Muster, das sich jedes Jahr wiederholte. Die Uhren hatten recht. Der wahre [[solar-day|Sonnentag]] schwankt mit den Jahreszeiten, und die Astronomen definierten die mittlere Sonnenzeit, vorgegeben von einer gedachten Sonne, die sich mit konstanter Geschwindigkeit bewegt. Eisenbahn und Telegraf machten dann die Ortszeit unpraktisch. 1884 wählte eine internationale Konferenz den Meridian von Greenwich als Nullpunkt der Längenzählung, und daraus erwuchs das System der [[time-zone|Zeitzonen]]: 24 Zonen, jede im Idealfall 15° breit, weil sich die Erde in einer Stunde um 15° dreht.\n\nDie Sekunde selbst war ein Bruchteil des Tages. Ihre Definition hat sich zweimal geändert:\n\n| Zeitraum | Definition der Sekunde |\n| bis 1960 | 1/86.400 des mittleren Sonnentages |\n| 1960 bis 1967 | 1/31.556.925,9747 des tropischen Jahres 1900 |\n| seit 1967 | 9.192.631.770 Perioden eines Mikrowellenübergangs des Caesium-133-Atoms |\n\nZur ersten Änderung kam es, weil die Erde als Zeitnormal versagt hatte. Seit den 1930er-Jahren zeigten Quarzuhren, dass der Planet im Rhythmus der Jahreszeiten schneller und langsamer wird, und alte Beobachtungen von Mond und Planeten zeigten, dass er auch über Jahrzehnte schwankt. Die Atomsekunde wurde an die astronomische Sekunde angepasst, die sie ablöste, und diese wiederum spiegelte die mittlere Länge des Tages im 19. Jahrhundert wider. Seither ist die Erde langsamer geworden. In den 1970er-Jahren dauerte ein Tag etwa 3 ms länger als 86.400 Atomsekunden, eine Differenz, die in rund einem Jahr auf eine volle Sekunde anwächst. Dieses Missverhältnis, und keine plötzliche Veränderung des Planeten, ist der Grund, warum [[leap-second|Schaltsekunden]] von Anfang an nötig waren.[^stephenson-2016]\n\n## Eine Rotation, viele Folgen\n\nVieles, was andere Themen erklären, ist dieselbe rotierende Kugel, von einer anderen Seite betrachtet.\n\n- **Jahreszeiten.** Die [[axial-tilt|Achsneigung]], die die Tage lang und kurz macht, hebt und senkt auch die Mittagssonne. Lange Tage und steil einfallende Strahlen ergeben zusammen einen Sommer.\n- **Gezeiten.** Die Erde dreht sich unter zwei Flutbergen aus Meerwasser hindurch, die ungefähr auf der Linie zum Mond bleiben. Weil der Mond inzwischen auf seiner eigenen Umlaufbahn weiterzieht, trifft ein Ort denselben Flutberg erst nach 24 h 50 min wieder, nach derselben Rechnung, die den Sonnentag vom [[sidereal-day|Sterntag]] trennt. Die [[tidal-friction|Reibung dieser Gezeiten]] ist es, die den Tag verlängert.\n- **Die Farbe des Himmels.** [[twilight|Dämmerung]], rote Sonnenuntergänge und das Blau des Mittags entstehen alle durch Sonnenlicht, das von der Luft gestreut wird. Die Rotation ändert nur, wie viel Luft das Licht durchqueren muss.\n- **Mondphasen.** Auch der Mond hat einen [[terminator|Terminator]], und seine Phasen sind unser wechselnder Blick auf seine Tagseite. Ein Tag dauert dort 29,5 Erdtage, weil dieselbe Reibung, auf den Mond wirkend, ihn vor langer Zeit so weit abgebremst hat, dass er der Erde stets dieselbe Seite zuwendet.\n\n## Worin sich gebildete Erwachsene oft irren\n\n- **„Die Erde dreht sich einmal in 24 Stunden.“** Sie dreht sich einmal in 23 h 56 min 4 s. Vierundzwanzig Stunden sind die Zeit von einem Mittag zum nächsten, und dafür sind rund 361° Drehung nötig.\n- **„Sommer ist, wenn die Erde der Sonne am nächsten ist.“** Am nächsten ist die Erde der Sonne Anfang Januar, am fernsten Anfang Juli, und der Abstand ändert sich nur um etwa 3 %. Die Jahreszeiten macht die Neigung der Achse, weshalb sie auf den beiden [[hemisphere|Halbkugeln]] entgegengesetzt sind.\n- **„Zur Tagundnachtgleiche sind Tag und Nacht gleich lang.“** Der Mittelpunkt der Sonne steht 12 Stunden über dem geometrischen Horizont, aber der Sonnenaufgang wird vom oberen Rand an gezählt, und die [[refraction|Lichtbrechung]] hebt die Sonne an. Zur [[equinox|Tagundnachtgleiche]] dauert der Tag am Äquator 12 h 07 min und bei 50° Breite 12 h 10 min. In mittleren Breiten sind Tag und Nacht wenige Tage vor der Frühlings-Tagundnachtgleiche und wenige Tage nach der Herbst-Tagundnachtgleiche wirklich gleich lang.\n- **„Auf der anderen Halbkugel läuft das Wasser andersherum ab.“** Auf Wasser, das sich mit 1 cm/s bewegt, wirkt eine Coriolisbeschleunigung von etwa einem Zehnmillionstel der Schwerebeschleunigung. Über die Richtung entscheiden die Form des Beckens und Restbewegungen im Wasser. Nachgewiesen wurde der Effekt 1962 nur unter Laborbedingungen, in einem symmetrischen, etwa 2 m breiten Becken, dessen Wasser einen Tag lang geruht hatte.\n- **„Ein [[geostationary-orbit|geostationärer Satellit]] ist außer Reichweite der Schwerkraft.“** In 35.786 km Höhe hat die Schwerkraft noch 2,3 % ihrer Stärke an der Oberfläche, 0,22 m/s², und genau sie krümmt die Bahn des Satelliten zum Kreis. Auf der Raumstation sind es fast 90 %. Astronauten schweben, weil sie die ganze Zeit frei fallen.\n\n## Was davon abhängt\n\nWeil sich die Erde um 15° pro Stunde dreht, ist geografische Länge gleich Zeit. Ein Navigator, der die Zeit eines Bezugsmeridians mitführt und den örtlichen Mittag beobachtet, kennt die Länge seines Schiffes: ein Grad für je vier Minuten Unterschied. Am Äquator versetzt ein Uhrenfehler von einer Minute das Schiff um 28 km gegenüber seiner wahren Position. Das war das große praktische Problem des 18. Jahrhunderts, und John Harrisons vierte Seeuhr löste es: Auf einer Reise nach Jamaika 1761–62 ging sie in 81 Tagen etwa 5 s nach.\n\nHeute sind die Rollen vertauscht. Atomuhren geben die Zeit vor, und die Rotation ist die Größe, die gemessen werden muss, jeden Tag, mit Radioteleskopen und Satellitennetzen.[^iers] Satellitennavigation, die Bahnverfolgung von Raumfahrzeugen und die Astronomie müssen alle auf den Bruchteil einer Millisekunde genau wissen, wohin der Planet gerade zeigt. Die älteren Anwendungen bleiben. Die Formeln für den Sonnenaufgang und für die Höhe der Mittagssonne entscheiden über den Ertrag eines Solarmoduls, die Verschattung eines Gebäudes und den Fahrplan eines Stromnetzes. Und der menschliche Körper, dessen innere Uhr auf etwa 24 Stunden abgestimmt ist, bezahlt für jede durchgearbeitete Nacht und jede überquerte Zeitzone.\n\n## Zum Ausprobieren\n\n1. **Den eigenen wahren Mittag finden.** Markieren Sie um die Mittagszeit alle paar Minuten die Schattenspitze eines senkrechten Stabes. Der kürzeste Schatten zeigt den wahren Mittag am Ort an. Er weicht von 12:00 Uhr auf der Uhr ab: um vier Minuten für jedes Grad geografischer Länge zwischen Ihnen und dem Mittelmeridian Ihrer Zeitzone, um die Zeitgleichung (bis zu 16 Minuten) und um eine Stunde, wo Sommerzeit gilt. Ein Online-Sonnenstandsrechner liefert den erwarteten Wert.[^noaa-solcalc]\n2. **Den Erdschatten aufsteigen sehen.** Kehren Sie an einem klaren Abend, etwa eine Viertelstunde nachdem die Sonne verschwunden ist, dem Sonnenuntergang den Rücken zu. Das blaugraue Band, das vom Horizont aufsteigt, ist der Schatten des Planeten auf seiner eigenen Atmosphäre. Der rosafarbene Saum darüber heißt Venusgürtel.\n3. **Bei einem Stern die Zeit nehmen.** Notieren Sie von einem festen Standort aus den Moment, in dem ein heller Stern hinter einer Dachkante verschwindet. In der nächsten Nacht geschieht das 3 min 56 s früher. Damit haben Sie den Sterntag gemessen.\n4. **Die eigene [[latitude|geografische Breite]] abschätzen.** Nehmen Sie die Länge Ihres kürzesten Tages, ziehen Sie für die Lichtbrechung und die Breite der Sonnenscheibe etwa eine Viertelstunde ab und multiplizieren Sie die Stunden mit 7,5°, um den Winkel ω₀ zu erhalten. Dann ist tan φ = 2,31 × cos ω₀. Ein kürzester Tag von 8 h 04 min ergibt 7 h 51 min, ω₀ = 58,9°, tan φ = 1,19 und φ = 50°.\n5. **Ein Foucaultsches Pendel besuchen.** Viele Wissenschaftsmuseen und Universitäten haben eines. Stoppen Sie, wie lange die Schwingungsebene für eine Drehung um 10° braucht, und vergleichen Sie das Ergebnis mit 15° × sin φ pro Stunde.\n\n## Noch offen\n\nDie Rotation der Erde lässt sich auf Millionstelsekunden genau messen und doch nicht vorhersagen: Schaltsekunden werden nur etwa sechs Monate im Voraus angekündigt. Die größten Schwankungen scheinen im flüssigen Kern zu entstehen, den kein Instrument direkt beobachten kann. Seit 2020 dreht sich der Planet so schnell, dass eine negative Schaltsekunde in den Bereich des Möglichen rückt, und einer Studie zufolge hat das schmelzende Polareis, das die Drehung bremst, diesen Moment um etwa drei Jahre hinausgeschoben.[^agnew-2024] Die Hüter der Zeit haben vereinbart, Atomzeit und Erdzeit spätestens ab 2035 weiter auseinanderlaufen zu lassen, doch wie weit, darüber sind sie sich noch nicht einig.[^cgpm-2022] Und die lange Geschichte des Tages, von wenigen Stunden, als der Mond jung war, bis zu 24 Stunden heute, ist nur für eine Handvoll Zeitpunkte bekannt. Jede fossile Schale und jedes gebänderte Sediment, das eine Zählung der Tage pro Jahr bewahrt, fügt einen weiteren hinzu."
+      },
+      "quiz": {
+        "sidereal": {
+          "q": "Gemessen an den fernen Sternen dauert eine Rotation der Erde …",
+          "options": [
+            "23 h 56 min 4 s",
+            "24 h 00 min 00 s",
+            "24 h 03 min 56 s"
+          ],
+          "explain": "Das ist der Sterntag. Der Sonnentag von 24 Stunden ist rund vier Minuten länger, weil sich die Erde ein Stück weiterdrehen muss, um die Sonne wieder einzuholen: Deren Richtung hat sich um etwa 1° verschoben, während die Erde auf ihrer Umlaufbahn weiterzog."
+        },
+        "equator-speed": {
+          "q": "Schätzen Sie: Wie schnell bewegt sich ein Punkt auf dem Äquator durch die Rotation der Erde?",
+          "unit": "km/h",
+          "explain": "Der Äquator ist 40.075 km lang und dreht sich in 23,93 Stunden einmal herum: rund 1.670 km/h oder 465 m/s. Das ist etwa das 1,4-Fache der Schallgeschwindigkeit auf Meereshöhe, und es ist der Bonus, den eine Rakete mitnimmt, wenn sie am Äquator nach Osten startet."
+        },
+        "locked": {
+          "q": "Was würde geschehen, wenn sich die Erde genau einmal pro Jahr um ihre Achse drehte, im selben Drehsinn, in dem sie die Sonne umläuft?",
+          "options": [
+            "Tag und Nacht würden je ein halbes Jahr dauern.",
+            "Nichts würde sich ändern: Ein Tag würde weiterhin 24 Stunden dauern.",
+            "Auf einer Halbkugel wäre immer Tag, auf der anderen immer Nacht."
+          ],
+          "explain": "Die Zahl der Sonnentage in einem Jahr ist die Zahl der Rotationen minus eins. Bei einer einzigen Rotation pro Jahr bleibt keiner übrig: Immer dieselbe Seite wäre der Sonne zugewandt, so wie immer dieselbe Seite des Mondes der Erde zugewandt ist."
+        },
+        "pendulum-equator": {
+          "q": "Wie schnell dreht sich die Schwingungsebene eines Foucaultschen Pendels am Äquator?",
+          "options": [
+            "15° pro Stunde",
+            "Gar nicht",
+            "7,5° pro Stunde"
+          ],
+          "explain": "Die Rate beträgt 15° pro Stunde, multipliziert mit dem Sinus der geografischen Breite. Am Äquator ist der Sinus null: Der Boden wird dort zwar um die Achse herumgetragen, verdreht sich aber nicht unter dem Pendel."
+        },
+        "no-tilt": {
+          "q": "Was würde mit der Tageslänge geschehen, wenn die Erdachse nicht geneigt wäre?",
+          "options": [
+            "Sie läge überall und das ganze Jahr über bei etwa 12 Stunden.",
+            "In Äquatornähe wären die Tage länger als in Polnähe.",
+            "Nichts: Die Tageslänge hängt nur vom Abstand zur Sonne ab."
+          ],
+          "explain": "Ohne Neigung wäre die Deklination der Sonne immer 0°. Der Terminator verliefe jeden Tag durch beide Pole und teilte jeden Breitenkreis genau in zwei Hälften. Jeder Tag wäre eine Tagundnachtgleiche."
+        }
+      }
+    }
+  },
+  "figures": {
+    "torch-and-ball": {
+      "caption": "Die Lampe bleibt an und bleibt an ihrem Platz. Nur der Ball dreht sich, und der Aufkleber fährt vom Licht ins Dunkle und wieder zurück.",
+      "alt": "Eine Taschenlampe scheint auf einen Ball. Die Hälfte des Balls, die zur Taschenlampe zeigt, ist beleuchtet, die andere Hälfte ist dunkel. Ein Aufkleber auf der beleuchteten Hälfte markiert unser Haus, und ein Pfeil zeigt, in welche Richtung der Ball gedreht wird.",
+      "lamp": "Die Lampe ist die Sonne",
+      "ball": "Der Ball ist die Erde",
+      "house": "Aufkleber: unser Haus",
+      "day": "Tag",
+      "night": "Nacht",
+      "turn": "Ball langsam drehen"
+    },
+    "top-view": {
+      "caption": "Die Erde von oben gesehen, mit Blick auf den Nordpol. Das Zifferblatt steht fest, mit dem Mittag auf der Seite, die zur Sonne zeigt. Die Erde dreht sich darin gegen den Uhrzeigersinn, einmal in 24 Stunden.",
+      "alt": "Die Erde von oben gesehen, mit Blick auf den Nordpol, von links beleuchtet, in einem feststehenden Zifferblatt mit 24 Stunden: Mittag auf der Sonnenseite, Sonnenuntergang unten, Mitternacht auf der dunklen Seite und Sonnenaufgang oben. Ein Pfeil zeigt die Drehung gegen den Uhrzeigersinn, ein Keil markiert die 15 Grad einer Stunde, und ein roter Punkt markiert einen Ort.",
+      "sunlight": "Sonnenlicht",
+      "day": "Tag",
+      "night": "Nacht",
+      "noon": "Mittag",
+      "sunset": "Sonnenuntergang",
+      "midnight": "Mitternacht",
+      "sunrise": "Sonnenaufgang",
+      "clock": "{h}:00",
+      "place": "Dein Ort",
+      "turning": "So dreht sich die Erde",
+      "rate": "{deg}° pro Stunde"
+    },
+    "shadow-stick": {
+      "caption": "Der Schatten zeigt immer von der Sonne weg und ist am Mittag am kürzesten. Gezeichnet für einen Frühlingstag nördlich der Tropen, mit Blick zur Mittagssonne. Die kleinen Markierungen zeigen die Spitze des Schattens Stunde für Stunde.",
+      "alt": "Ein Stab steht senkrecht auf einer runden Rasenfläche, während die Sonne von Osten nach Westen über den Himmel zieht. Sein Schatten ist am Morgen lang und zeigt nach Westen, ist am Mittag am kürzesten und ist am Nachmittag lang und zeigt nach Osten.",
+      "morning": "Morgen",
+      "midday": "Mittag",
+      "afternoon": "Nachmittag",
+      "east": "Osten",
+      "west": "Westen",
+      "shadowMorning": "Morgenschatten",
+      "shadowMorningNote": "lang, nach Westen",
+      "shadowMidday": "Mittagsschatten",
+      "shadowMiddayNote": "der kürzeste des Tages",
+      "shadowAfternoon": "Nachmittagsschatten",
+      "shadowAfternoonNote": "lang, nach Osten"
+    },
+    "sidereal-solar": {
+      "caption": "Nach einer vollen Umdrehung zeigt der markierte Meridian wieder auf denselben Stern. Doch die Erde ist auf ihrer Umlaufbahn weitergezogen, die Sonne liegt nun also in einer etwas anderen Richtung. Die Winkel sind stark vergrößert: Der wirkliche beträgt etwa 1°.",
+      "alt": "Die Erde an zwei Punkten ihrer Umlaufbahn um die Sonne, einen Tag auseinander, von oben gesehen. Am zweiten Punkt zeigt ein Pfeil auf der Erde auf denselben fernen Stern wie zuvor und muss sich etwa ein Grad weiterdrehen, um wieder zur Sonne zu zeigen.",
+      "sun": "Sonne",
+      "star": "zum selben fernen Stern",
+      "orbit": "Umlaufbahn: rund 1° pro Tag",
+      "angle": "≈ {deg}°",
+      "startTitle": "Tag 1",
+      "startTime": "Mittag",
+      "startText": "Der markierte Meridian zeigt zur Sonne und, weit dahinter, zu einem Stern.",
+      "siderealTitle": "Einen Sterntag später",
+      "siderealTime": "23 h 56 min 4 s",
+      "siderealText": "Eine volle Umdrehung. Der Meridian zeigt wieder zum selben Stern, aber noch nicht zur Sonne.",
+      "solarTitle": "Einen Sonnentag später",
+      "solarTime": "24 h",
+      "solarText": "Rund 1° weiter, das dauert 3 min 56 s, und der Meridian zeigt wieder zur Sonne."
+    },
+    "daylight-geometry": {
+      "caption": "Zur Juni-Sonnenwende schneidet der Terminator den Breitenkreis 50° N jenseits seines Mittelpunkts, sodass der größte Teil des Kreises im Sonnenlicht liegt. Von oben auf den Pol gesehen, legt der Schnitt den Winkel ω₀ fest und damit die Tageslänge. R ist der Erdradius.",
+      "alt": "Die geneigte Erde, zur Juni-Sonnenwende von links beleuchtet, mit ihrer Achse, dem Äquator, den Polarkreisen und dem Breitenkreis 50 Grad Nord, den der Terminator in einen langen Tagteil und einen kurzen Nachtteil teilt. Darunter derselbe Kreis, von oben auf den Pol gesehen, mit einem Tagbogen von 242 Grad.",
+      "sunlight": "Sonnenlicht",
+      "day": "Tag",
+      "night": "Nacht",
+      "axis": "Achse",
+      "terminator": "Terminator",
+      "equator": "Äquator",
+      "polarCircle": "Polarkreis, {v}°: Die Sonne geht nicht unter",
+      "latitude": "Breite φ = {v}° N",
+      "declination": "δ = {v}°, Deklination der Sonne",
+      "degrees": "{v}°",
+      "delta": "δ",
+      "phi": "φ",
+      "omega": "ω₀",
+      "fromAbove": "Der Breitenkreis {v}° N, von oben auf den Nordpol gesehen",
+      "noon": "Mittag",
+      "sunrise": "Sonnenaufgang",
+      "sunset": "Sonnenuntergang",
+      "offset": "a = R · sin φ · tan δ",
+      "radius": "r = R · cos φ",
+      "formula": "cos ω₀ = −a / r = −tan φ · tan δ = −{v}",
+      "half": "also ω₀ = {deg}°",
+      "dayArc": "Tagbogen: 2ω₀ = {deg}°",
+      "dayTime": "{h} h {m} min Tag",
+      "nightArc": "Nachtbogen: {deg}°",
+      "nightTime": "{h} h {m} min Nacht"
+    },
+    "twilight-angles": {
+      "caption": "Die Dämmerung wird danach eingeteilt, wie tief der Mittelpunkt der Sonne unter den Horizont gesunken ist. Die Winkel sind in wahrer Größe gezeichnet.",
+      "alt": "Ein Beobachter am Horizont und die Sonne in vier Tiefen darunter: am Horizont bei Sonnenuntergang, dann 6, 12 und 18 Grad tiefer, an den Grenzen der bürgerlichen, nautischen und astronomischen Dämmerung, darunter die Nacht.",
+      "sunset": "Sonnenuntergang",
+      "horizon": "Horizont",
+      "observer": "Beobachter",
+      "degrees": "{v}°",
+      "civil": "Bürgerliche Dämmerung",
+      "nautical": "Nautische Dämmerung",
+      "astronomical": "Astronomische Dämmerung",
+      "night": "Nacht",
+      "civilNote": "Bis 6°: hell genug, um im Freien zu lesen",
+      "nauticalNote": "Bis 12°: Der Meereshorizont ist noch sichtbar, und die hellen Sterne erscheinen",
+      "astronomicalNote": "Bis 18°: Der Himmel ist noch nicht wirklich dunkel",
+      "nightNote": "Unter 18°: Der Himmel ist wirklich dunkel"
+    },
+    "length-of-day": {
+      "caption": "Die Länge des Tages zu den wenigen Zeitpunkten, für die Fossilien und Gesteine einen Wert liefern. Die gestrichelte Linie zeigt, wo der Tag gelegen hätte, wenn die Gezeiten immer so stark gebremst hätten wie heute. Der älteste Wert liegt weit darüber: Die Bremsung war früher schwächer.",
+      "alt": "Ein Diagramm der Länge des Tages über der Zeit: rund 21,9 Stunden sowohl vor 620 als auch vor 400 Millionen Jahren, 23,5 Stunden vor 70 Millionen Jahren und 24 Stunden heute, verglichen mit einer Geraden für gleichmäßige Bremsung mit der heutigen Gezeitenrate.",
+      "lengthAxis": "Länge des Tages",
+      "ageAxis": "Millionen Jahre vor heute",
+      "now": "heute",
+      "hours": "{h} h",
+      "steady": "heutige Gezeitenbremsung: {rate} ms pro Jahrhundert",
+      "shell": "eine fossile Muschel: {days} Tage im Jahr",
+      "corals": "Korallen: rund {days} Tage im Jahr",
+      "sediments": "Gezeitensedimente"
+    },
+    "foucault-rate": {
+      "caption": "Die Schwingungsebene dreht sich an den Polen am schnellsten und am Äquator gar nicht. Die kleinen Kreise zeigen den Boden von oben: die Schwingungslinie jetzt und eine Stunde später.",
+      "alt": "Eine Kurve der stündlichen Drehung eines Foucaultschen Pendels über der geografischen Breite. Sie steigt wie der Sinus der Breite von null am Äquator über 11,3 Grad pro Stunde in Paris auf 15 Grad pro Stunde an den Polen.",
+      "rateAxis": "Drehung der Schwingungsebene pro Stunde",
+      "latitudeAxis": "Geografische Breite φ",
+      "degrees": "{v}°",
+      "formula": "{deg}° × sin φ",
+      "equator": "Äquator",
+      "equatorNote": "0° pro Stunde: Die Ebene dreht sich nicht",
+      "paris": "Paris, {lat}° N",
+      "parisNote": "{rate}° pro Stunde: ein voller Kreis in {hours} h",
+      "pole": "Pol",
+      "poleNote": "{rate}° pro Stunde: ein voller Kreis in einem Tag"
+    }
+  }
+}

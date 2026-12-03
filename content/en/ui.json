@@ -88,7 +88,7 @@
     "done": {
       "title": "That was the quiz",
       "title1": "Well done!",
-      "text1": "You know why we have day and night. Shall we play again?",
+      "text1": "You answered every question. Shall we play again?",
       "score": "{right, plural, =0 {None of the {total} answers was right first time. The explanations are the point: try again.} one {You got # of {total} right first time.} other {You got # of {total} right first time.}}",
       "nextLevel": "Go deeper: {name}"
     }

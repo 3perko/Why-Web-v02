@@ -1,0 +1,410 @@
+{
+  "categories": {
+    "space-and-sky": {
+      "name": "Vesmír a obloha",
+      "blurb": "Slnko, Mesiac, hviezdy a všetko, čo máme nad hlavou."
+    },
+    "planet-earth": {
+      "name": "Planéta Zem",
+      "blurb": "Sopky, hory, jaskyne a to, čo sa skrýva hlboko pod našimi nohami."
+    },
+    "water": {
+      "name": "Voda",
+      "blurb": "Dážď, rieky, moria a dlhá cesta každej kvapky."
+    },
+    "weather-and-climate": {
+      "name": "Počasie a podnebie",
+      "blurb": "Oblaky, búrky, dúhy a to, prečo sa počasie stále mení."
+    },
+    "plants-and-fungi": {
+      "name": "Rastliny a huby",
+      "blurb": "Ako rastú a žijú semienka, listy, stromy a huby."
+    },
+    "animals-near-us": {
+      "name": "Zvieratá okolo nás",
+      "blurb": "Domáci miláčikovia, zvieratá z farmy a divokí susedia zo záhrad a miest."
+    },
+    "animals-of-the-world": {
+      "name": "Zvieratá sveta",
+      "blurb": "Zvieratá, ktoré žijú na savane, v džungli, na púšti, v oceáne a na ľade."
+    },
+    "insects-and-small-creatures": {
+      "name": "Hmyz a drobné tvory",
+      "blurb": "Včely, mravce, pavúky a ďalšie maličké tvory s veľkými úlohami."
+    },
+    "prehistory-and-evolution": {
+      "name": "Pravek a vývoj života",
+      "blurb": "Dinosaury, skameneliny, mamuty a to, ako sa život časom menil."
+    },
+    "human-body": {
+      "name": "Ľudské telo",
+      "blurb": "Srdce, pľúca, kosti a svaly, ktoré nás držia v chode."
+    },
+    "senses-and-brain": {
+      "name": "Zmysly a mozog",
+      "blurb": "Ako vidíme, počujeme, cítime, pamätáme si, učíme sa a snívame."
+    },
+    "health-and-self-care": {
+      "name": "Zdravie a starostlivosť o seba",
+      "blurb": "Mikróby, hojenie a každodenné návyky, vďaka ktorým sme zdraví."
+    },
+    "food": {
+      "name": "Jedlo",
+      "blurb": "Odkiaľ sa berie jedlo a čo robí v našom tele."
+    },
+    "feelings-and-relationships": {
+      "name": "City a vzťahy",
+      "blurb": "Radosť, strach, hnev a to, ako vychádzať s inými ľuďmi."
+    },
+    "safety": {
+      "name": "Bezpečnosť",
+      "blurb": "Čo robiť na ceste, doma, pri vode a v núdzi."
+    },
+    "energy-and-electricity": {
+      "name": "Energia a elektrina",
+      "blurb": "Odkiaľ sa berie elektrina a ako sa dostane k nám domov."
+    },
+    "forces-and-motion": {
+      "name": "Sily a pohyb",
+      "blurb": "Prečo veci padajú, kotúľajú sa, odskakujú, točia sa a lepia sa."
+    },
+    "light-sound-and-matter": {
+      "name": "Svetlo, zvuk a látky",
+      "blurb": "Farby, tiene, ozveny a to, z čoho sa všetko skladá."
+    },
+    "transport": {
+      "name": "Doprava",
+      "blurb": "Ako nás autá, vlaky, lode a lietadlá vozia po svete."
+    },
+    "machines-at-home": {
+      "name": "Stroje a veci doma",
+      "blurb": "Chladnička, záchod, zámok a ďalšie dômyselné veci, ktoré máme doma."
+    },
+    "computers-and-digital-world": {
+      "name": "Počítače a digitálny svet",
+      "blurb": "Počítače, mobily, roboty a internet, ktorý ich spája."
+    },
+    "how-things-are-made": {
+      "name": "Ako sa čo vyrába a kto to robí",
+      "blurb": "Od papiera až po domy, a tiež ľudia, na ktorých prácu sa spoliehame."
+    },
+    "time-numbers-and-money": {
+      "name": "Čas, čísla a peniaze",
+      "blurb": "Hodiny, kalendáre, počítanie a to, načo sú peniaze."
+    },
+    "people-society-and-history": {
+      "name": "Ľudia, spoločnosť a dejiny",
+      "blurb": "Jazyky, sviatky, krajiny a to, ako ľudia žili kedysi dávno."
+    },
+    "protecting-nature": {
+      "name": "Ochrana prírody",
+      "blurb": "Odpadky, recyklácia, vzácne zvieratá a to, ako môžeme pomôcť my všetci."
+    }
+  },
+  "topics": {
+    "day-and-night": {
+      "title": "Prečo sa strieda deň a noc?",
+      "short": "Zem je guľa, ktorá sa nikdy neprestáva otáčať. Slnko dokáže naraz osvetliť len jednu jej polovicu: tam je deň a na druhej polovici je noc. Jedna celá otáčka trvá 24 hodín."
+    },
+    "seasons": {
+      "title": "Prečo sa striedajú ročné obdobia?"
+    },
+    "moon-phases": {
+      "title": "Prečo Mesiac mení tvar?"
+    },
+    "black-hole": {
+      "title": "Čo je čierna diera?"
+    },
+    "rocket": {
+      "title": "Ako letí vesmírna raketa?"
+    },
+    "volcano": {
+      "title": "Prečo vybuchujú sopky?"
+    },
+    "earthquake": {
+      "title": "Prečo vznikajú zemetrasenia?"
+    },
+    "crystals": {
+      "title": "Odkiaľ sa berú kryštály a drahokamy?"
+    },
+    "round-earth": {
+      "title": "Prečo nespadneme z guľatej Zeme?"
+    },
+    "tides": {
+      "title": "Prečo more stúpa a klesá?"
+    },
+    "rain": {
+      "title": "Odkiaľ sa berie dážď?"
+    },
+    "salty-sea": {
+      "title": "Prečo je more slané?"
+    },
+    "deep-sea": {
+      "title": "Čo žije na dne oceánu?"
+    },
+    "blue-sky": {
+      "title": "Prečo je obloha modrá?"
+    },
+    "rainbow": {
+      "title": "Ako vzniká dúha?"
+    },
+    "lightning": {
+      "title": "Prečo sa blýska a hrmí?"
+    },
+    "snowflakes": {
+      "title": "Prečo je každá snehová vločka iná?"
+    },
+    "seeds": {
+      "title": "Ako zo semienka vyrastie rastlina?"
+    },
+    "leaf-colours": {
+      "title": "Prečo listy menia farbu a opadávajú?"
+    },
+    "photosynthesis": {
+      "title": "Ako rastliny vyrábajú vzduch, ktorý dýchame?"
+    },
+    "mushrooms": {
+      "title": "Čo sú huby a prečo to nie sú rastliny?"
+    },
+    "dogs-and-cats": {
+      "title": "Prečo psy vrtia chvostom a mačky pradú?"
+    },
+    "hatching-chick": {
+      "title": "Ako sa z vajíčka vyliahne kuriatko?"
+    },
+    "tadpole-to-frog": {
+      "title": "Ako sa zo žubrienky stane žaba?"
+    },
+    "bird-migration": {
+      "title": "Prečo sa vtáky sťahujú?"
+    },
+    "zebra-stripes": {
+      "title": "Prečo majú zebry pruhy?"
+    },
+    "whales": {
+      "title": "Prečo veľryby a delfíny nie sú ryby?"
+    },
+    "animal-records": {
+      "title": "Ktoré zvieratá sú najrýchlejšie, najväčšie a najsilnejšie?"
+    },
+    "polar-animals": {
+      "title": "Ktoré zvieratá žijú na ľade?"
+    },
+    "honey": {
+      "title": "Ako včely vyrábajú med?"
+    },
+    "butterfly": {
+      "title": "Ako sa z húsenice stane motýľ?"
+    },
+    "spider-web": {
+      "title": "Ako pavúk tká pavučinu?"
+    },
+    "fireflies": {
+      "title": "Prečo svätojánske mušky svietia?"
+    },
+    "dinosaurs": {
+      "title": "Kto boli dinosaury?"
+    },
+    "dinosaur-extinction": {
+      "title": "Prečo dinosaury vyhynuli?"
+    },
+    "fossils": {
+      "title": "Čo sú skameneliny a ako ich hľadáme?"
+    },
+    "ice-age": {
+      "title": "Čo bola doba ľadová a kto boli mamuty?"
+    },
+    "heartbeat": {
+      "title": "Prečo mi bije srdce?"
+    },
+    "breathing": {
+      "title": "Prečo dýchame?"
+    },
+    "digestion": {
+      "title": "Čo sa deje s jedlom v mojom brušku?"
+    },
+    "baby-teeth": {
+      "title": "Prečo vypadávajú mliečne zuby?"
+    },
+    "sight": {
+      "title": "Ako vidíme?"
+    },
+    "hearing": {
+      "title": "Ako počujeme?"
+    },
+    "why-we-sleep": {
+      "title": "Prečo spíme a snívame?"
+    },
+    "optical-illusions": {
+      "title": "Prečo nás optické klamy nachytajú?"
+    },
+    "germs": {
+      "title": "Čo sú mikróby a prečo z nich ochorieme?"
+    },
+    "vaccines": {
+      "title": "Ako nás chráni očkovanie?"
+    },
+    "brushing-teeth": {
+      "title": "Prečo si čistíme zuby?"
+    },
+    "healing": {
+      "title": "Ako sa hojí rana alebo zlomená kosť?"
+    },
+    "chocolate": {
+      "title": "Ako sa vyrába čokoláda?"
+    },
+    "bread": {
+      "title": "Ako sa pečie chlieb?"
+    },
+    "why-we-eat": {
+      "title": "Prečo musíme jesť?"
+    },
+    "food-around-the-world": {
+      "title": "Čo jedia deti po celom svete?"
+    },
+    "crying-and-laughing": {
+      "title": "Prečo plačeme a prečo sa smejeme?"
+    },
+    "fear": {
+      "title": "Prečo sa bojíme?"
+    },
+    "anger": {
+      "title": "Čo môžem robiť, keď sa hnevám?"
+    },
+    "friendship": {
+      "title": "Aký je dobrý kamarát?"
+    },
+    "crossing-the-road": {
+      "title": "Ako bezpečne prejdem cez cestu?"
+    },
+    "fire-safety": {
+      "title": "Čo mám robiť, keď horí?"
+    },
+    "emergency-number": {
+      "title": "Kedy mám volať na tiesňovú linku?"
+    },
+    "getting-lost": {
+      "title": "Čo mám robiť, keď sa stratím?"
+    },
+    "electricity": {
+      "title": "Čo je elektrina?"
+    },
+    "battery": {
+      "title": "Ako funguje batéria?"
+    },
+    "wind-turbine": {
+      "title": "Ako veterná turbína vyrába elektrinu?"
+    },
+    "solar-panels": {
+      "title": "Ako solárne panely menia slnečné svetlo na elektrinu?"
+    },
+    "gravity": {
+      "title": "Prečo veci padajú dole?"
+    },
+    "magnets": {
+      "title": "Ako funguje magnet?"
+    },
+    "bicycle": {
+      "title": "Prečo sa bicykel počas jazdy neprevráti?"
+    },
+    "bouncing-ball": {
+      "title": "Prečo sa lopta odrazí?"
+    },
+    "sunset-colours": {
+      "title": "Prečo je západ slnka červený?"
+    },
+    "sound-and-echo": {
+      "title": "Čo je zvuk a odkiaľ sa berie ozvena?"
+    },
+    "atoms": {
+      "title": "Z čoho sa všetko skladá?"
+    },
+    "fire": {
+      "title": "Čo je oheň?"
+    },
+    "aeroplane": {
+      "title": "Ako sa lietadlo udrží vo vzduchu?"
+    },
+    "floating-ship": {
+      "title": "Prečo ťažká loď pláva?"
+    },
+    "trains": {
+      "title": "Prečo vlaky jazdia po koľajniciach?"
+    },
+    "submarine": {
+      "title": "Ako sa ponorka ponorí a zase vynorí?"
+    },
+    "fridge": {
+      "title": "Prečo je v chladničke zima?"
+    },
+    "toilet": {
+      "title": "Kam tečie voda, keď spláchnem záchod?"
+    },
+    "microwave": {
+      "title": "Ako mikrovlnka ohrieva jedlo?"
+    },
+    "lock-and-key": {
+      "title": "Ako kľúč odomkne zámok?"
+    },
+    "internet": {
+      "title": "Čo je internet?"
+    },
+    "robots": {
+      "title": "Čo je robot?"
+    },
+    "artificial-intelligence": {
+      "title": "Čo je umelá inteligencia?"
+    },
+    "gps": {
+      "title": "Ako mobil vie, kde som?"
+    },
+    "paper": {
+      "title": "Ako sa vyrába papier?"
+    },
+    "house-building": {
+      "title": "Ako sa stavia dom?"
+    },
+    "firefighters": {
+      "title": "Ako hasiči hasia požiar?"
+    },
+    "parcel-delivery": {
+      "title": "Ako balík nájde cestu až k mojim dverám?"
+    },
+    "time-zones": {
+      "title": "Prečo je v iných krajinách iný čas?"
+    },
+    "calendar": {
+      "title": "Prečo má rok 12 mesiacov a týždeň 7 dní?"
+    },
+    "numbers": {
+      "title": "Kto vymyslel čísla?"
+    },
+    "money": {
+      "title": "Čo sú peniaze a načo ich potrebujeme?"
+    },
+    "languages": {
+      "title": "Prečo ľudia hovoria rôznymi jazykmi?"
+    },
+    "pyramids": {
+      "title": "Ako sa stavali pyramídy?"
+    },
+    "festivals": {
+      "title": "Prečo ľudia slávia sviatky?"
+    },
+    "castles": {
+      "title": "Ako žili ľudia na hradoch?"
+    },
+    "recycling": {
+      "title": "Ako funguje recyklácia?"
+    },
+    "ocean-plastic": {
+      "title": "Prečo je plast v mori problém?"
+    },
+    "endangered-animals": {
+      "title": "Prečo niektoré zvieratá miznú?"
+    },
+    "helping-nature": {
+      "title": "Čo môžem urobiť pre prírodu?"
+    }
+  }
+}

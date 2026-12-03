@@ -1,0 +1,410 @@
+{
+  "categories": {
+    "space-and-sky": {
+      "name": "Weltall und Himmel",
+      "blurb": "Die Sonne, der Mond, die Sterne und alles über unseren Köpfen."
+    },
+    "planet-earth": {
+      "name": "Planet Erde",
+      "blurb": "Vulkane, Berge, Höhlen und was tief unter unseren Füßen liegt."
+    },
+    "water": {
+      "name": "Wasser",
+      "blurb": "Regen, Flüsse und Meere – und die lange Reise jedes Tropfens."
+    },
+    "weather-and-climate": {
+      "name": "Wetter und Klima",
+      "blurb": "Wolken, Stürme, Regenbögen und warum sich das Wetter ständig ändert."
+    },
+    "plants-and-fungi": {
+      "name": "Pflanzen und Pilze",
+      "blurb": "Wie Samen, Blätter, Bäume und Pilze wachsen und leben."
+    },
+    "animals-near-us": {
+      "name": "Tiere in unserer Nähe",
+      "blurb": "Haustiere, Tiere auf dem Bauernhof und die wilden Nachbarn in Gärten und Städten."
+    },
+    "animals-of-the-world": {
+      "name": "Tiere der Welt",
+      "blurb": "Tiere aus Savanne, Dschungel, Wüste, Ozean und Eis."
+    },
+    "insects-and-small-creatures": {
+      "name": "Insekten und Krabbeltiere",
+      "blurb": "Bienen, Ameisen, Spinnen und andere Winzlinge mit großen Aufgaben."
+    },
+    "prehistory-and-evolution": {
+      "name": "Urzeit und die Entwicklung des Lebens",
+      "blurb": "Dinosaurier, Fossilien, Mammuts und wie sich das Leben im Lauf der Zeit verändert hat."
+    },
+    "human-body": {
+      "name": "Der menschliche Körper",
+      "blurb": "Herz, Lunge, Knochen und Muskeln, die uns am Laufen halten."
+    },
+    "senses-and-brain": {
+      "name": "Sinne und Gehirn",
+      "blurb": "Wie wir sehen, hören, fühlen, uns erinnern, lernen und träumen."
+    },
+    "health-and-self-care": {
+      "name": "Gesundheit und Körperpflege",
+      "blurb": "Keime, Heilung und die Gewohnheiten im Alltag, die uns gesund halten."
+    },
+    "food": {
+      "name": "Essen",
+      "blurb": "Woher das Essen kommt und was es im Körper macht."
+    },
+    "feelings-and-relationships": {
+      "name": "Gefühle und Beziehungen",
+      "blurb": "Freude, Angst, Wut und wie man mit anderen Menschen gut auskommt."
+    },
+    "safety": {
+      "name": "Sicherheit",
+      "blurb": "Was auf der Straße, zu Hause, am Wasser und im Notfall zu tun ist."
+    },
+    "energy-and-electricity": {
+      "name": "Energie und Strom",
+      "blurb": "Woher der Strom kommt und wie er zu uns nach Hause gelangt."
+    },
+    "forces-and-motion": {
+      "name": "Kräfte und Bewegung",
+      "blurb": "Warum Dinge fallen, rollen, hüpfen, sich drehen und haften bleiben."
+    },
+    "light-sound-and-matter": {
+      "name": "Licht, Schall und Materie",
+      "blurb": "Farben, Schatten, Echos und woraus alles besteht."
+    },
+    "transport": {
+      "name": "Verkehrsmittel",
+      "blurb": "Wie Autos, Züge, Schiffe und Flugzeuge uns durch die Welt bringen."
+    },
+    "machines-at-home": {
+      "name": "Maschinen und Dinge zu Hause",
+      "blurb": "Der Kühlschrank, die Toilette, das Türschloss und andere schlaue Dinge im Haus."
+    },
+    "computers-and-digital-world": {
+      "name": "Computer und die digitale Welt",
+      "blurb": "Computer, Handys, Roboter und das Internet, das sie verbindet."
+    },
+    "how-things-are-made": {
+      "name": "Wie Dinge entstehen und wer sie macht",
+      "blurb": "Vom Papier bis zum Haus – und die Menschen, auf deren Arbeit wir uns verlassen."
+    },
+    "time-numbers-and-money": {
+      "name": "Zeit, Zahlen und Geld",
+      "blurb": "Uhren, Kalender, Zählen und wozu Geld da ist."
+    },
+    "people-society-and-history": {
+      "name": "Menschen, Gesellschaft und Geschichte",
+      "blurb": "Sprachen, Feste, Länder und wie die Menschen vor langer Zeit lebten."
+    },
+    "protecting-nature": {
+      "name": "Naturschutz",
+      "blurb": "Müll, Recycling, seltene Tiere und wie wir alle helfen können."
+    }
+  },
+  "topics": {
+    "day-and-night": {
+      "title": "Warum wechseln sich Tag und Nacht ab?",
+      "short": "Die Erde ist eine Kugel, die sich unaufhörlich dreht. Die Sonne kann immer nur eine Hälfte von ihr beleuchten: Dort ist Tag, und auf der anderen Hälfte ist Nacht. Eine ganze Umdrehung dauert 24 Stunden."
+    },
+    "seasons": {
+      "title": "Warum wechseln die Jahreszeiten?"
+    },
+    "moon-phases": {
+      "title": "Warum ändert der Mond seine Form?"
+    },
+    "black-hole": {
+      "title": "Was ist ein Schwarzes Loch?"
+    },
+    "rocket": {
+      "title": "Wie fliegt eine Weltraumrakete?"
+    },
+    "volcano": {
+      "title": "Warum brechen Vulkane aus?"
+    },
+    "earthquake": {
+      "title": "Warum gibt es Erdbeben?"
+    },
+    "crystals": {
+      "title": "Woher kommen Kristalle und Edelsteine?"
+    },
+    "round-earth": {
+      "title": "Warum fallen wir nicht von der runden Erde herunter?"
+    },
+    "tides": {
+      "title": "Warum steigt und fällt das Meer?"
+    },
+    "rain": {
+      "title": "Woher kommt der Regen?"
+    },
+    "salty-sea": {
+      "title": "Warum ist das Meer salzig?"
+    },
+    "deep-sea": {
+      "title": "Was lebt auf dem Grund des Ozeans?"
+    },
+    "blue-sky": {
+      "title": "Warum ist der Himmel blau?"
+    },
+    "rainbow": {
+      "title": "Wie entsteht ein Regenbogen?"
+    },
+    "lightning": {
+      "title": "Warum blitzt und donnert es?"
+    },
+    "snowflakes": {
+      "title": "Warum ist jede Schneeflocke anders?"
+    },
+    "seeds": {
+      "title": "Wie wird aus einem Samen eine Pflanze?"
+    },
+    "leaf-colours": {
+      "title": "Warum werden die Blätter bunt und fallen ab?"
+    },
+    "photosynthesis": {
+      "title": "Wie machen Pflanzen die Luft, die wir atmen?"
+    },
+    "mushrooms": {
+      "title": "Was sind Pilze und warum sind sie keine Pflanzen?"
+    },
+    "dogs-and-cats": {
+      "title": "Warum wedeln Hunde mit dem Schwanz und schnurren Katzen?"
+    },
+    "hatching-chick": {
+      "title": "Wie schlüpft ein Küken aus dem Ei?"
+    },
+    "tadpole-to-frog": {
+      "title": "Wie wird aus einer Kaulquappe ein Frosch?"
+    },
+    "bird-migration": {
+      "title": "Warum ziehen Vögel fort?"
+    },
+    "zebra-stripes": {
+      "title": "Warum haben Zebras Streifen?"
+    },
+    "whales": {
+      "title": "Warum sind Wale und Delfine keine Fische?"
+    },
+    "animal-records": {
+      "title": "Welche Tiere sind die schnellsten, größten und stärksten?"
+    },
+    "polar-animals": {
+      "title": "Welche Tiere leben im Eis?"
+    },
+    "honey": {
+      "title": "Wie machen Bienen Honig?"
+    },
+    "butterfly": {
+      "title": "Wie wird aus einer Raupe ein Schmetterling?"
+    },
+    "spider-web": {
+      "title": "Wie spinnt eine Spinne ihr Netz?"
+    },
+    "fireflies": {
+      "title": "Warum leuchten Glühwürmchen?"
+    },
+    "dinosaurs": {
+      "title": "Wer waren die Dinosaurier?"
+    },
+    "dinosaur-extinction": {
+      "title": "Warum sind die Dinosaurier ausgestorben?"
+    },
+    "fossils": {
+      "title": "Was sind Fossilien und wie findet man sie?"
+    },
+    "ice-age": {
+      "title": "Was war die Eiszeit und wer waren die Mammuts?"
+    },
+    "heartbeat": {
+      "title": "Warum schlägt mein Herz?"
+    },
+    "breathing": {
+      "title": "Warum atmen wir?"
+    },
+    "digestion": {
+      "title": "Was passiert mit dem Essen in meinem Bauch?"
+    },
+    "baby-teeth": {
+      "title": "Warum fallen Milchzähne aus?"
+    },
+    "sight": {
+      "title": "Wie sehen wir?"
+    },
+    "hearing": {
+      "title": "Wie hören wir?"
+    },
+    "why-we-sleep": {
+      "title": "Warum schlafen und träumen wir?"
+    },
+    "optical-illusions": {
+      "title": "Warum fallen wir auf optische Täuschungen herein?"
+    },
+    "germs": {
+      "title": "Was sind Keime und warum machen sie uns krank?"
+    },
+    "vaccines": {
+      "title": "Wie schützt uns eine Impfung?"
+    },
+    "brushing-teeth": {
+      "title": "Warum putzen wir uns die Zähne?"
+    },
+    "healing": {
+      "title": "Wie heilt eine Schnittwunde oder ein gebrochener Knochen?"
+    },
+    "chocolate": {
+      "title": "Wie wird Schokolade gemacht?"
+    },
+    "bread": {
+      "title": "Wie wird Brot gemacht?"
+    },
+    "why-we-eat": {
+      "title": "Warum müssen wir essen?"
+    },
+    "food-around-the-world": {
+      "title": "Was essen Kinder in aller Welt?"
+    },
+    "crying-and-laughing": {
+      "title": "Warum weinen wir und warum lachen wir?"
+    },
+    "fear": {
+      "title": "Warum bekommen wir Angst?"
+    },
+    "anger": {
+      "title": "Was kann ich tun, wenn ich wütend bin?"
+    },
+    "friendship": {
+      "title": "Was macht gute Freunde aus?"
+    },
+    "crossing-the-road": {
+      "title": "Wie komme ich sicher über die Straße?"
+    },
+    "fire-safety": {
+      "title": "Was soll ich tun, wenn es brennt?"
+    },
+    "emergency-number": {
+      "title": "Wann soll ich den Notruf wählen?"
+    },
+    "getting-lost": {
+      "title": "Was soll ich tun, wenn ich mich verlaufe?"
+    },
+    "electricity": {
+      "title": "Was ist Strom?"
+    },
+    "battery": {
+      "title": "Wie funktioniert eine Batterie?"
+    },
+    "wind-turbine": {
+      "title": "Wie macht ein Windrad Strom?"
+    },
+    "solar-panels": {
+      "title": "Wie verwandeln Solarzellen Sonnenlicht in Strom?"
+    },
+    "gravity": {
+      "title": "Warum fallen Dinge nach unten?"
+    },
+    "magnets": {
+      "title": "Wie funktioniert ein Magnet?"
+    },
+    "bicycle": {
+      "title": "Warum fällt ein fahrendes Fahrrad nicht um?"
+    },
+    "bouncing-ball": {
+      "title": "Warum springt ein Ball wieder hoch?"
+    },
+    "sunset-colours": {
+      "title": "Warum ist der Sonnenuntergang rot?"
+    },
+    "sound-and-echo": {
+      "title": "Was ist Schall und woher kommt das Echo?"
+    },
+    "atoms": {
+      "title": "Woraus besteht alles?"
+    },
+    "fire": {
+      "title": "Was ist Feuer?"
+    },
+    "aeroplane": {
+      "title": "Wie bleibt ein Flugzeug in der Luft?"
+    },
+    "floating-ship": {
+      "title": "Warum schwimmt ein schweres Schiff?"
+    },
+    "trains": {
+      "title": "Warum fahren Züge auf Schienen?"
+    },
+    "submarine": {
+      "title": "Wie taucht ein U-Boot ab und wieder auf?"
+    },
+    "fridge": {
+      "title": "Warum ist es im Kühlschrank kalt?"
+    },
+    "toilet": {
+      "title": "Wohin fließt das Wasser, wenn ich die Toilette spüle?"
+    },
+    "microwave": {
+      "title": "Wie macht die Mikrowelle das Essen warm?"
+    },
+    "lock-and-key": {
+      "title": "Wie öffnet ein Schlüssel ein Schloss?"
+    },
+    "internet": {
+      "title": "Was ist das Internet?"
+    },
+    "robots": {
+      "title": "Was ist ein Roboter?"
+    },
+    "artificial-intelligence": {
+      "title": "Was ist künstliche Intelligenz?"
+    },
+    "gps": {
+      "title": "Woher weiß ein Handy, wo ich bin?"
+    },
+    "paper": {
+      "title": "Wie wird Papier gemacht?"
+    },
+    "house-building": {
+      "title": "Wie wird ein Haus gebaut?"
+    },
+    "firefighters": {
+      "title": "Wie löscht die Feuerwehr ein Feuer?"
+    },
+    "parcel-delivery": {
+      "title": "Wie findet ein Paket den Weg zu meiner Tür?"
+    },
+    "time-zones": {
+      "title": "Warum haben andere Länder eine andere Uhrzeit?"
+    },
+    "calendar": {
+      "title": "Warum hat ein Jahr 12 Monate und eine Woche 7 Tage?"
+    },
+    "numbers": {
+      "title": "Wer hat die Zahlen erfunden?"
+    },
+    "money": {
+      "title": "Was ist Geld und warum brauchen wir es?"
+    },
+    "languages": {
+      "title": "Warum sprechen Menschen verschiedene Sprachen?"
+    },
+    "pyramids": {
+      "title": "Wie wurden die Pyramiden gebaut?"
+    },
+    "festivals": {
+      "title": "Warum feiern Menschen Feste?"
+    },
+    "castles": {
+      "title": "Wie lebten die Menschen auf Burgen?"
+    },
+    "recycling": {
+      "title": "Wie funktioniert Recycling?"
+    },
+    "ocean-plastic": {
+      "title": "Warum ist Plastik im Meer ein Problem?"
+    },
+    "endangered-animals": {
+      "title": "Warum verschwinden manche Tiere?"
+    },
+    "helping-nature": {
+      "title": "Was kann ich für die Natur tun?"
+    }
+  }
+}

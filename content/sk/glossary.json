@@ -1,0 +1,129 @@
+{
+  "terms": {
+    "axis": {
+      "term": "Os",
+      "l2": "Myslená priamka, ktorá prechádza stredom otáčajúceho sa telesa a okolo ktorej sa toto teleso otáča. Zemská os vedie od severného pólu k južnému pólu.",
+      "l3": "Priamka, okolo ktorej teleso rotuje; body, ktoré na nej ležia, zostávajú pri rotácii na mieste. Zemská os prechádza zemepisnými pólmi a od kolmice na rovinu obežnej dráhy je odklonená o 23,44°. V priestore si zachováva takmer stály smer a mení ho len pomaly, precesiou s periódou približne 26 000 rokov."
+    },
+    "rotation": {
+      "term": "Rotácia",
+      "l2": "Otáčanie telesa okolo vlastnej osi, ako keď sa krúti vĺčok. Vďaka rotácii Zeme máme deň a noc.",
+      "l3": "Pohyb telesa okolo osi, ktorá ním prechádza, na rozdiel od obehu okolo iného telesa. Zem sa vzhľadom na hviezdy otočí smerom na východ raz za 86 164,09 s, čo zodpovedá uhlovej rýchlosti 7,292 × 10⁻⁵ rad/s a rýchlosti 465 m/s na rovníku."
+    },
+    "orbit": {
+      "term": "Obežná dráha",
+      "l2": "Dráha, po ktorej jedno teleso obieha vo vesmíre okolo druhého a na ktorej ho drží gravitácia. Zem potrebuje na jeden obeh okolo Slnka jeden rok.",
+      "l3": "Dráha telesa, ktoré sa pohybuje pod vplyvom gravitácie iného telesa; pri dvoch telesách je to elipsa, v ktorej jednom ohnisku leží ich spoločné ťažisko. Tretí Keplerov zákon spája obežnú dobu T s veľkou polosou a: T² = 4π²a³ / GM. Obežná dráha Zeme má stredný polomer 149,6 milióna km a excentricitu 0,0167."
+    },
+    "equator": {
+      "term": "Rovník",
+      "l2": "Myslená kružnica, ktorá obopína planétu v polovici cesty medzi jej dvoma pólmi. Rozdeľuje Zem na severnú a južnú polovicu.",
+      "l3": "Hlavná kružnica na rotujúcom telese, ktorá leží v rovine kolmej na jeho os; má zemepisnú šírku 0°. Zemský rovník meria 40 075 km a bod na ňom sa v dôsledku rotácie pohybuje rýchlosťou 465 m/s. Jeho priemetom na oblohu je nebeský rovník."
+    },
+    "pole": {
+      "term": "Pól",
+      "l2": "Jeden z dvoch bodov, v ktorých os planéty vychádza z jej povrchu. Zem má severný pól a južný pól.",
+      "l3": "Jeden z dvoch bodov, v ktorých rotačná os telesa pretína jeho povrch; majú zemepisnú šírku +90° a −90°. Zemepisné póly sa nezhodujú s magnetickými pólmi, v ktorých je magnetické pole zvislé a ktoré sa z roka na rok posúvajú. Pri pohľade zo zemepisného pólu Slnko krúži takmer rovnobežne s obzorom a nad obzorom zostáva približne pol roka."
+    },
+    "hemisphere": {
+      "term": "Pologuľa",
+      "l2": "Polovica gule. Rovník rozdeľuje Zem na severnú a južnú pologuľu.",
+      "l3": "Polovica gule ohraničená hlavnou kružnicou. Rovník oddeľuje severnú a južnú pologuľu Zeme, na ktorých sú ročné obdobia opačné; poludníky 0° a 180° oddeľujú východnú a západnú pologuľu. Slnko v každom okamihu osvetľuje jednu pologuľu planéty, jej dennú stranu."
+    },
+    "latitude": {
+      "term": "Zemepisná šírka",
+      "l2": "Číslo, ktoré udáva, ako ďaleko na sever alebo na juh od rovníka nejaké miesto leží; meria sa v stupňoch. Rovník má 0° a póly 90°.",
+      "l3": "Uhlová vzdialenosť miesta na sever alebo na juh od rovníka, od 0° do 90°, značka φ. Rovná sa výške nebeského pólu nad obzorom a jeden stupeň zemepisnej šírky zodpovedá na zemskom povrchu približne 111 km. Zemepisná šírka určuje ročné rozpätie dĺžky dňa aj výšku Slnka na poludnie."
+    },
+    "longitude": {
+      "term": "Zemepisná dĺžka",
+      "l2": "Číslo, ktoré udáva, ako ďaleko na východ alebo na západ nejaké miesto leží; meria sa v stupňoch od čiary, ktorá prechádza cez Greenwich v Londýne.",
+      "l3": "Uhol medzi poludníkom daného miesta a nultým poludníkom, ktorý prechádza cez Greenwich; meria sa na východ alebo na západ od 0° do 180°, značka λ. Keďže sa Zem otočí o 15° za hodinu, rozdiel 1° zemepisnej dĺžky znamená rozdiel 4 minút miestneho slnečného času. Na zemskom povrchu zodpovedá jednému stupňu zemepisnej dĺžky približne 111 km × cos φ, kde φ je zemepisná šírka."
+    },
+    "meridian": {
+      "term": "Poludník",
+      "l2": "Myslená čiara na zemskom povrchu, ktorá vedie od severného pólu k južnému pólu. Všetky miesta na tom istom poludníku majú poludnie v tej istej chvíli.",
+      "l3": "Polovica hlavnej kružnice na zemskom povrchu, ktorá spája oba póly; všetky jej body majú rovnakú zemepisnú dĺžku. Miestny nebeský poludník je zodpovedajúca kružnica na oblohe, ktorá prechádza zenitom a nebeskými pólmi; Slnko ním prechádza v pravé miestne poludnie, keď stojí najvyššie. Nultý poludník, so zemepisnou dĺžkou 0°, prechádza cez Greenwich."
+    },
+    "terminator": {
+      "term": "Terminátor",
+      "l2": "Čiara medzi osvetlenou a tmavou stranou planéty alebo mesiaca. Na Zemi prechádza miestami, kde Slnko práve vychádza alebo zapadá.",
+      "l3": "Rozhranie medzi osvetlenou a tmavou pologuľou planéty alebo mesiaca; pri vzdialenom zdroji svetla je takmer hlavnou kružnicou. Na Zemi sa posúva na západ rýchlosťou približne 1 670 km/h × cos φ (φ = zemepisná šírka) a atmosféra ho rozmazáva do pásu súmraku. Na Mesiaci, ktorý atmosféru nemá, je ostrý a šikmé slnečné svetlo pozdĺž neho vytvára dlhé tiene."
+    },
+    "twilight": {
+      "term": "Súmrak",
+      "l2": "Čas pred východom slnka a po západe slnka, keď je obloha ešte čiastočne svetlá, hoci je Slnko pod obzorom.",
+      "l3": "Obdobie, počas ktorého je Slnko pod obzorom, no horné vrstvy atmosféry ešte rozptyľujú jeho svetlo až k zemskému povrchu. Člení sa podľa uhla, o ktorý je stred Slnka pod obzorom: občiansky súmrak do 6°, nautický súmrak do 12°, astronomický súmrak do 18°. Jeho trvanie rastie so zemepisnou šírkou: od približne 21 minút občianskeho súmraku na rovníku až po celú noc vo vysokých zemepisných šírkach v lete."
+    },
+    "time-zone": {
+      "term": "Časové pásmo",
+      "l2": "Oblasť, v ktorej všetky hodiny ukazujú rovnaký čas. Susedné pásma sa zvyčajne líšia o jednu hodinu, aby poludnie všade nastalo vtedy, keď je Slnko vysoko na oblohe.",
+      "l3": "Oblasť, v ktorej platí jednotný občiansky čas, určený ako pevný posun voči UTC. Ideálne by bolo každé pásmo široké 15° zemepisnej dĺžky, pretože Zem sa otočí o 15° za hodinu, skutočné hranice však kopírujú politické hranice. Používané posuny siahajú od UTC−12 po UTC+14 a niektoré obsahujú aj polhodiny alebo štvrťhodiny."
+    },
+    "utc": {
+      "term": "UTC (koordinovaný svetový čas)",
+      "l2": "Jednotný čas pre celý svet, ktorý udržiavajú veľmi presné atómové hodiny. Každá krajina má hodiny nastavené o pevný počet hodín napred alebo pozadu oproti UTC.",
+      "l3": "Koordinovaný svetový čas, od roku 1972 základ občianskeho času na celom svete. Plynie v sekundách SI, ktoré odpočítavajú atómové hodiny, a vkladaním priestupných sekúnd sa udržiava v rozmedzí 0,9 s od času UT1, daného uhlom rotácie Zeme. Je veľmi blízky strednému slnečnému času na nultom poludníku."
+    },
+    "solar-day": {
+      "term": "Slnečný deň",
+      "l2": "Čas od jedného poludnia, keď je Slnko na oblohe najvyššie, do nasledujúceho poludnia. V priemere trvá 24 hodín.",
+      "l3": "Interval medzi dvoma po sebe nasledujúcimi prechodmi Slnka tým istým poludníkom. Pravý slnečný deň sa počas roka mení až približne o pol minúty, pretože obežná dráha je eliptická a os je naklonená. Jeho ročný priemer, stredný slnečný deň, má 86 400 s, čo je o 3 min 56 s viac než hviezdny deň."
+    },
+    "sidereal-day": {
+      "term": "Hviezdny deň",
+      "l2": "Čas, za ktorý sa Zem raz otočí, keď to meriame vzhľadom na vzdialené hviezdy: 23 hodín a 56 minút. Je asi o 4 minúty kratší než deň, podľa ktorého idú naše hodiny.",
+      "l3": "Perióda rotácie Zeme vzhľadom na hviezdy (presnejšie vzhľadom na jarný bod): 23 h 56 min 4,09 s, čiže 86 164,09 s. Je o 3 min 56 s kratší než stredný slnečný deň, pretože obeh Zeme posúva smer k Slnku približne o 1° za deň. Rok obsahuje o jeden hviezdny deň viac, než má slnečných dní."
+    },
+    "axial-tilt": {
+      "term": "Sklon zemskej osi",
+      "l2": "Uhol, o ktorý je os planéty naklonená oproti tomu, keby na dráhe okolo svojej hviezdy stála celkom vzpriamene. Sklon zemskej osi je približne 23 stupňov a spôsobuje ročné obdobia.",
+      "l3": "Uhol medzi rotačnou osou planéty a kolmicou na rovinu jej obežnej dráhy, nazývaný aj oblikvita. V prípade Zeme je to 23,44° a v cykle dlhom zhruba 41 000 rokov sa mení približne medzi 22,1° a 24,5°. Spôsobuje ročné obdobia a určuje zemepisné šírky obratníkov (23,44°) a polárnych kruhov (66,56°)."
+    },
+    "declination": {
+      "term": "Deklinácia",
+      "l2": "Číslo, ktoré udáva, ako ďaleko na sever alebo na juh od nebeského rovníka stojí Slnko alebo hviezda; meria sa v stupňoch. Je to niečo ako zemepisná šírka, ibaže na oblohe.",
+      "l3": "Uhlová vzdialenosť nebeského telesa na sever (+) alebo na juh (−) od nebeského rovníka, značka δ; obdoba zemepisnej šírky na oblohe. Deklinácia Slnka sa počas roka mení medzi +23,44° a −23,44°. Rovná sa zemepisnej šírke, na ktorej Slnko v daný deň na poludnie prechádza zenitom."
+    },
+    "solstice": {
+      "term": "Slnovrat",
+      "l2": "Jeden z dvoch dní v roku, v júni a v decembri, keď Slnko na poludnie vystúpi najvyššie alebo najnižšie za celý rok. Sú to najdlhší a najkratší deň roka.",
+      "l3": "Jeden z dvoch okamihov v roku, keď deklinácia Slnka dosahuje krajnú hodnotu: +23,44° okolo 21. júna a −23,44° okolo 21. decembra. Júnový slnovrat prináša severnej pologuli najdlhší deň a južnej najkratší; v decembri je to naopak. V období okolo slnovratu sa dĺžka dňa mení len veľmi pomaly."
+    },
+    "equinox": {
+      "term": "Rovnodennosť",
+      "l2": "Jeden z dvoch dní v roku, v marci a v septembri, keď Slnko stojí priamo nad rovníkom. Deň a noc sú vtedy všade na Zemi takmer rovnako dlhé.",
+      "l3": "Jeden z dvoch okamihov v roku, okolo 20. marca a 22. alebo 23. septembra, keď Slnko prechádza nebeským rovníkom a jeho deklinácia je 0°. Terminátor vtedy prechádza oboma pólmi a Slnko všade vychádza presne na východe a zapadá presne na západe. Denné svetlo v ten deň trvá o niečo dlhšie než 12 hodín, a to pre atmosférickú refrakciu a šírku slnečného kotúča."
+    },
+    "refraction": {
+      "term": "Lom svetla (refrakcia)",
+      "l2": "Zmena smeru svetla, keď prechádza z jednej priehľadnej látky do druhej, napríklad zo vzduchu do vody. Preto slamka v pohári vody vyzerá ako zlomená.",
+      "l3": "Zmena smeru vlnenia, keď sa pri prechode z jedného prostredia do druhého zmení jeho rýchlosť; opisuje ju Snellov zákon: n₁ · sin θ₁ = n₂ · sin θ₂. Atmosférická refrakcia zakrivuje svetlo prichádzajúce z oblohy smerom k zemi, takže objekty sa javia vyššie, než v skutočnosti sú: pri obzore približne o 34′ (0,57°), smerom k zenitu rozdiel klesá na nulu."
+    },
+    "tidal-friction": {
+      "term": "Slapové trenie",
+      "l2": "Pomalé brzdenie otáčania planéty prílivom a odlivom, ktoré na nej vyvoláva jej mesiac. Pre slapové trenie sa dni na Zemi celkom nepatrne predlžujú.",
+      "l3": "Strata energie v slapoch, ktoré jedno teleso vyvoláva na druhom; prenáša sa pri nej moment hybnosti medzi rotáciou a obehom. Na Zemi slapy vyvolané Mesiacom predlžujú deň približne o 2,3 ms za storočie (pozorovaná hodnota po započítaní ostatných vplyvov je 1,78 ms) a vzďaľujú Mesiac o 3,83 cm za rok. Konečným stavom je viazaná rotácia, pri ktorej teleso obracia k svojmu partnerovi stále tú istú stranu, ako to už robí Mesiac."
+    },
+    "leap-second": {
+      "term": "Priestupná sekunda",
+      "l2": "Sekunda navyše, ktorá sa občas pridáva k času na hodinách celého sveta. Je potrebná, lebo Zem sa neotáča úplne rovnomerne a hodiny by sa inak pomaly rozchádzali so Slnkom.",
+      "l3": "Úprava UTC o jednu sekundu, ktorá sa vykonáva na konci júna alebo decembra, aby sa jeho rozdiel oproti UT1, času danému rotáciou Zeme, udržal do 0,9 s. Od roku 1972 do konca roka 2016 bolo vložených dvadsaťsedem priestupných sekúnd, všetky kladné. V roku 2022 Generálna konferencia pre váhy a miery rozhodla, že do roku 2035 sa prípustný rozdiel zväčší, čím sa táto prax v dnešnej podobe skončí."
+    },
+    "foucault-pendulum": {
+      "term": "Foucaultovo kyvadlo",
+      "l2": "Ťažké závažie, ktoré sa kýve na veľmi dlhom drôte. Smer, ktorým sa kýve, sa počas dňa pomaly stáča, a to ukazuje, že Zem sa pod ním otáča.",
+      "l3": "Kyvadlo, ktoré sa môže voľne kývať v ľubovoľnej zvislej rovine; prvý raz ho verejne predviedol Léon Foucault v Paríži v roku 1851. Vzhľadom na zem sa jeho rovina kyvu stáča rýchlosťou 15° × sin φ za hodinu (φ = zemepisná šírka): na póloch raz za hviezdny deň, na rovníku vôbec, na severnej pologuli v smere hodinových ručičiek a na južnej proti ich smeru. Rotáciu Zeme dokazuje bez akéhokoľvek pozorovania oblohy."
+    },
+    "geostationary-orbit": {
+      "term": "Geostacionárna dráha",
+      "l2": "Dráha vysoko nad rovníkom, po ktorej družica obieha Zem presne tak rýchlo, ako sa Zem otáča. Pri pohľade zo zeme sa zdá, že družica stojí na oblohe na jednom mieste.",
+      "l3": "Kruhová obežná dráha v rovine rovníka, ktorej obežná doba sa rovná perióde rotácie Zeme, 86 164 s. Z tretieho Keplerovho zákona vychádza jej polomer 42 164 km od stredu Zeme, čo zodpovedá výške 35 786 km; družica sa na nej pohybuje rýchlosťou 3,07 km/s a zostáva nad jedným bodom rovníka. Využívajú ju telekomunikačné a meteorologické družice."
+    },
+    "circadian-rhythm": {
+      "term": "Cirkadiánny rytmus",
+      "l2": "Vnútorné hodiny živých tvorov, ktorých chod sa opakuje približne každých 24 hodín. Vďaka nim sme v noci ospalí a cez deň bdelí, aj keď nemáme hodinky.",
+      "l3": "Biologický cyklus dlhý približne 24 hodín, ktorý vzniká vnútri organizmu a pretrváva aj v stálych podmienkach. U človeka sídli centrálny oscilátor v suprachiazmatickom jadre hypotalamu; jeho voľne bežiaca perióda je v priemere asi 24,2 hodiny a so slnečným dňom ho synchronizuje najmä svetlo. Riadi spánok, telesnú teplotu a vylučovanie hormónov, napríklad melatonínu."
+    }
+  }
+}

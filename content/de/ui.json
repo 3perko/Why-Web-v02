@@ -1,0 +1,134 @@
+{
+  "brand": "Warum?",
+  "tagline": "Eine Enzyklopädie, die du in den Händen drehen kannst",
+  "loading": "Szene wird aufgebaut …",
+  "close": "Schließen",
+  "nav": {
+    "home": "Alle Themen",
+    "skip": "Zum Text springen"
+  },
+  "error": {
+    "topic": "Dieses Thema konnte nicht geöffnet werden."
+  },
+  "level": {
+    "1": {
+      "name": "Bilderbuch",
+      "age": "3–6 Jahre",
+      "blurb": "Eine Geschichte zum gemeinsamen Anschauen und Zuhören."
+    },
+    "2": {
+      "name": "Entdecker",
+      "age": "7–15 Jahre",
+      "blurb": "Wie es funktioniert – mit Modellen zum Ausprobieren."
+    },
+    "3": {
+      "name": "Vertieft",
+      "age": "ab 16 Jahren",
+      "blurb": "Der Mechanismus, die Zahlen und die Geschichte."
+    },
+    "label": "Stufe",
+    "switch": "Stufe {n}: {name}, {age}"
+  },
+  "step": {
+    "count": "Schritt {i} von {n}",
+    "goto": "Schritt {i}: {title}",
+    "next": "Weiter",
+    "previous": "Vorheriger Schritt",
+    "nav": "Schritte"
+  },
+  "deep": {
+    "title": "Mehr dazu",
+    "parentGuide": "Für Eltern",
+    "openArticle": "Artikel lesen",
+    "openGuide": "Ganzen Leitfaden lesen"
+  },
+  "narration": {
+    "title": "Vorlesen",
+    "listen": "Anhören",
+    "pause": "Pause",
+    "resume": "Fortsetzen",
+    "voice": "Stimme",
+    "speed": "Tempo",
+    "slower": "Langsamer",
+    "normal": "Normal",
+    "faster": "Schneller",
+    "auto": "Jeden Schritt vorlesen",
+    "cont": "Automatisch zum nächsten Schritt gehen",
+    "noVoice": "Dieses Gerät hat keine Stimme für {language}. Der Text bleibt auf dem Bildschirm.",
+    "noVoiceShort": "Keine Stimme auf diesem Gerät"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "language": "Sprache",
+    "labels": "Beschriftungen in der Szene",
+    "private": "Deine Einstellungen und Quizergebnisse bleiben in diesem Browser. Nichts wird irgendwohin gesendet."
+  },
+  "sim": {
+    "title": "Probier es aus"
+  },
+  "hint": {
+    "rotate": "Zieh die Szene, um dich umzusehen."
+  },
+  "quiz": {
+    "title": "Quiz",
+    "count": "Quiz · Frage {i} von {n}",
+    "options": "Antworten",
+    "next": "Nächste Frage",
+    "finish": "Abschließen",
+    "again": "Noch einmal",
+    "right": "Richtig!",
+    "notQuite": "Nicht ganz.",
+    "tapHint": "Tippe im Bild auf die Antwort.",
+    "estimate": {
+      "label": "Deine Schätzung",
+      "check": "Meine Schätzung prüfen",
+      "close": "Nah dran! Es sind etwa {answer} {unit}.",
+      "far": "Es sind etwa {answer} {unit}."
+    },
+    "done": {
+      "title": "Das war das Quiz",
+      "title1": "Gut gemacht!",
+      "text1": "Du hast alle Fragen beantwortet. Spielen wir noch einmal?",
+      "score": "{right, plural, =0 {Keine der {total} Antworten war auf Anhieb richtig. Auf die Erklärungen kommt es an: Versuch es noch einmal.} one {Du hattest # von {total} auf Anhieb richtig.} other {Du hattest # von {total} auf Anhieb richtig.}}",
+      "nextLevel": "Tiefer eintauchen: {name}"
+    }
+  },
+  "glossary": {
+    "title": "Glossar",
+    "inTopic": "Wörter in diesem Thema"
+  },
+  "sources": {
+    "title": "Quellen",
+    "further": "Zum Weiterlesen",
+    "imagery": "Bildmaterial"
+  },
+  "related": {
+    "title": "Verwandte Themen"
+  },
+  "catalogue": {
+    "soon": "In Vorbereitung",
+    "featured": "Frage im Fokus",
+    "explore": "Antwort entdecken",
+    "intro": "Große Fragen, in 3D beantwortet auf drei Stufen: ein Bilderbuch für die Kleinsten, Modelle zum Ausprobieren für Schulkinder und die ganze Geschichte für Erwachsene.",
+    "chooseLevel": "Wer liest?",
+    "levelNote": "Die Stufe kannst du jederzeit wechseln, auf jeder Seite.",
+    "categories": "Alle Themenbereiche",
+    "growing": "Die Enzyklopädie wächst. Ein Thema ist fertig, die anderen folgen.",
+    "topicCount": "{n, plural, one {# Frage} other {# Fragen}}",
+    "open": "Öffnen: {title}",
+    "search": {
+      "label": "Suche",
+      "placeholder": "Fragen und Wörter suchen …",
+      "clear": "Suche löschen",
+      "results": "{n, plural, =0 {Für „{query}“ wurde nichts gefunden.} one {# Ergebnis für „{query}“} other {# Ergebnisse für „{query}“}}",
+      "hint": "Versuch es mit einem kürzeren Wort oder stöbere unten in den Themenbereichen.",
+      "topic": "Thema",
+      "step": "Schritt in: {topic}",
+      "term": "Glossar"
+    },
+    "footer": {
+      "about": "„Warum?“ hat keine Konten, keine Werbung und kein Tracking. Alles läuft in deinem Browser.",
+      "imagery": "Fotos der Erde und des Mondes: NASA."
+    }
+  }
+}
