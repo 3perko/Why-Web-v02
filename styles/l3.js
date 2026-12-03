@@ -19,9 +19,10 @@ const ROUGH = { brass: .24, steel: .3, metal: .26, water: .08, glass: .05, wood:
 const PRESETS = {
   space: { top: '#010103', hor: '#020308', bot: '#010103', glowAmt: 0,
     sun: '#fff4e6', sunI: 3.6, sky: '#141c30', gnd: '#05070c', hemiI: .12, rim: '#6f88c8', rimI: 0, fog: '#000000', fogD: 0, envI: .04, stars: 1, expo: 1 },
-  // dark hall for an exhibit: almost black, with cool light from behind
+  // dark hall for an exhibit on a polished floor: almost black, lit from above. No rim light: the floor would
+  // mirror it as a glare. The fog swallows the far walls and whatever hangs from high above.
   hall: { top: '#0b0c12', hor: '#16171f', bot: '#060608', glow: '#3a4058', glowAmt: .2, glowPow: 2,
-    sun: '#ffe9cf', sunI: 2.6, sky: '#3a4666', gnd: '#1a1410', hemiI: .4, rim: '#9fb8ff', rimI: .55, fog: '#0b0c12', fogD: .012, envI: .45, expo: 1 },
+    sun: '#ffe9cf', sunI: 2.6, sky: '#3a4666', gnd: '#1a1410', hemiI: .16, rim: '#9fb8ff', rimI: 0, fog: '#0b0c12', fogD: .022, envI: .45, expo: 1 },
   dusk: { top: '#213c88', hor: '#f08a44', bot: '#2a1f28', glow: '#ff8c3a', glowAmt: 1.6, glowPow: 7, band: .85,
     sun: '#ff8a4a', sunI: 1.1, sky: '#5a6cae', gnd: '#3a2c30', hemiI: .5, rim: '#ffb080', rimI: 0, fog: '#a8705a', fogD: .011, envI: .12, expo: 1 },
 };

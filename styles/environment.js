@@ -88,6 +88,8 @@ export function setupEnvironment(L, presets, { first = 'day', shadow = 2048 } = 
   /** Sets environment values at once, for animation inside a loop. */
   L.envSet = (vals) => { for (const k in vals) { if (COLOURS.includes(k)) st.c[k].set(vals[k]); else st.n[k] = vals[k]; } apply(); };
   L.envPreset = (name) => full(presets[name]);
+  /** duskSky(elevation, out?) for scene files, which do not import from styles/. */
+  L.duskSky = duskSky;
 
   /** The direction from the scene towards the main light. */
   L.sunFrom = (x, y, z, dur = 1.6) => {
@@ -115,16 +117,18 @@ export function setupEnvironment(L, presets, { first = 'day', shadow = 2048 } = 
  * twilights, night. Returns values for L.envSet().
  */
 const DUSK = [
-  [-18, { top: '#02040c', hor: '#070b18', bot: '#030509', glow: '#1a2244', glowAmt: 0, glowPow: 4, band: 1, sun: '#8fa4d8', sunI: .1, sky: '#111a36', gnd: '#05070c', hemiI: .08, fog: '#060912', stars: 1 }],
-  [-12, { top: '#050b22', hor: '#18274f', bot: '#060a14', glow: '#2c4488', glowAmt: .45, glowPow: 4, band: 1, sun: '#8fa4d8', sunI: .08, sky: '#1c2a55', gnd: '#080a12', hemiI: .14, fog: '#0e1730', stars: .8 }],
-  [-6, { top: '#0c1a48', hor: '#a85a3c', bot: '#12101c', glow: '#ff7a36', glowAmt: 1.0, glowPow: 5, band: 1, sun: '#ff9a5a', sunI: 0, sky: '#31427e', gnd: '#141018', hemiI: .3, fog: '#4a3440', stars: .3 }],
-  [0, { top: '#213c88', hor: '#f08a44', bot: '#2a1f28', glow: '#ff8c3a', glowAmt: 1.6, glowPow: 7, band: .85, sun: '#ff8a4a', sunI: 1.1, sky: '#5a6cae', gnd: '#3a2c30', hemiI: .5, fog: '#a8705a', stars: 0 }],
-  [3, { top: '#2a56a6', hor: '#f4c088', bot: '#4a4048', glow: '#ffb468', glowAmt: 1.5, glowPow: 16, band: .6, sun: '#ffb47a', sunI: 2.3, sky: '#7f9ad6', gnd: '#504438', hemiI: .7, fog: '#c8a68a', stars: 0 }],
-  [10, { top: '#2f6fc0', hor: '#b9d4ea', bot: '#8fa8b8', glow: '#fff2d0', glowAmt: .9, glowPow: 60, band: .2, sun: '#fff1dc', sunI: 3.4, sky: '#9cc0f0', gnd: '#6a6250', hemiI: .9, fog: '#b9d4ea', stars: 0 }],
+  [-18, { top: '#02040c', hor: '#070b18', bot: '#030509', glow: '#1a2244', glowAmt: 0, glowPow: 4, band: 1, sun: '#8fa4d8', sunI: .1, sky: '#111a36', gnd: '#05070c', hemiI: .08, fog: '#060912', stars: 1, envI: .015 }],
+  [-12, { top: '#050b22', hor: '#18274f', bot: '#060a14', glow: '#2c4488', glowAmt: .45, glowPow: 4, band: 1, sun: '#8fa4d8', sunI: .08, sky: '#1c2a55', gnd: '#080a12', hemiI: .14, fog: '#0e1730', stars: .8, envI: .03 }],
+  [-6, { top: '#0c1a48', hor: '#a85a3c', bot: '#12101c', glow: '#ff7a36', glowAmt: 1.0, glowPow: 5, band: 1, sun: '#ff9a5a', sunI: 0, sky: '#31427e', gnd: '#141018', hemiI: .3, fog: '#4a3440', stars: .3, envI: .07 }],
+  [0, { top: '#213c88', hor: '#f08a44', bot: '#2a1f28', glow: '#ff8c3a', glowAmt: 1.6, glowPow: 7, band: .85, sun: '#ff8a4a', sunI: 1.1, sky: '#5a6cae', gnd: '#3a2c30', hemiI: .5, fog: '#a8705a', stars: 0, envI: .14 }],
+  [3, { top: '#2a56a6', hor: '#f4c088', bot: '#4a4048', glow: '#ffb468', glowAmt: 1.5, glowPow: 16, band: .6, sun: '#ffb47a', sunI: 2.3, sky: '#7f9ad6', gnd: '#504438', hemiI: .7, fog: '#c8a68a', stars: 0, envI: .18 }],
+  [10, { top: '#2f6fc0', hor: '#b9d4ea', bot: '#8fa8b8', glow: '#fff2d0', glowAmt: .9, glowPow: 60, band: .2, sun: '#fff1dc', sunI: 3.4, sky: '#9cc0f0', gnd: '#6a6250', hemiI: .9, fog: '#b9d4ea', stars: 0, envI: .22 }],
 ];
-export function duskSky(elevation) {
+for (const row of DUSK) for (const k in row[1]) if (typeof row[1][k] === 'string') row[1][k] = C(row[1][k]);
+/** Pass the object of an earlier call as `out` to reuse it (no allocation inside an animation loop). */
+export function duskSky(elevation, out = {}) {
   let i = 0; while (i < DUSK.length - 2 && elevation > DUSK[i + 1][0]) i++;
-  const [e0, a] = DUSK[i], [e1, b] = DUSK[i + 1], t = clamp((elevation - e0) / (e1 - e0)), out = {};
-  for (const k in a) out[k] = typeof a[k] === 'number' ? lerp(a[k], b[k], t) : C(a[k]).lerp(C(b[k]), t);
+  const a = DUSK[i][1], b = DUSK[i + 1][1], t = clamp((elevation - DUSK[i][0]) / (DUSK[i + 1][0] - DUSK[i][0]));
+  for (const k in a) out[k] = typeof a[k] === 'number' ? lerp(a[k], b[k], t) : (out[k] || new THREE.Color()).lerpColors(a[k], b[k], t);
   return out;
 }
