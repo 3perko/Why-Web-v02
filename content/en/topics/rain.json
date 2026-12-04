@@ -1,0 +1,625 @@
+{
+  "title": "Where does rain come from?",
+  "short": "The Sun lifts water from the seas into the air as invisible vapour. High up in the cold it gathers into clouds, and when the drops grow heavy they fall as rain. Rivers carry the water back to the sea, and the journey starts again.",
+  "levels": {
+    "1": {
+      "steps": {
+        "sea": {
+          "title": "A little drop in the big sea",
+          "text": "This is a little drop of water. She lives in the big blue sea with all her friends. Look, the Sun is waving!",
+          "alt": "A little floating island, half green land and half blue sea. A small drop of water with a happy face and a pink bow bobs in the waves among her smaller friends, and the smiling Sun waves from the sky.",
+          "deep": "The scene shows a little island, half land and half sea, a drop of water with a face, and the Sun waving from the sky. These are the characters of the whole story: the sea where the water waits, the Sun that will set it moving, and one drop for your child to follow.\n\nBefore you go on, ask: \"Where have you seen a lot of water?\" A bath, a pond, a puddle and the sea all count. A child of three to six cannot picture how big the sea is, and need not. \"More water than in all the baths in the world\" is enough.\n\nMany children think that rain is made in the sky, new every time. This step quietly plants the opposite idea: rain begins down here, in the sea.\n\nTry it: fill a glass at the tap and say, \"This water was in the sea once, and one day it will be there again.\""
+        },
+        "up": {
+          "title": "Up into the sky",
+          "text": "The Sun makes the sea nice and warm. The little drop gets as light as a feather. Up she floats, high into the sky! Now she is so tiny that nobody can see her.",
+          "alt": "A beam of sunshine falls on the sea. The little drop floats up into the air and gets smaller; higher up, tiny sparkles rise where other drops have become too small to see.",
+          "deep": "The scene shows sunshine on the sea and the little drop floating up, shrinking until only sparkles are left. The sparkles are our way of drawing what nobody can see: water that has gone into the air.\n\nThis is the hardest step of the six. Small children believe that the water of a dried puddle has stopped existing. That it is still there, only invisible, is a big idea, and it does not have to land today. Say \"the water went up into the air\", never \"the water disappeared\".\n\nOne simplification: a drop does not fly up whole. Water leaves the sea in bits far too small to see. For a small child the floating drop is close enough.\n\nTry it: on a warm day, paint with plain water on a sunny pavement. Watch the picture fade, and ask: \"Where did it go?\""
+        },
+        "cloud": {
+          "title": "Friends make a cloud",
+          "text": "High up it is cold. Brr! The little drops cuddle close together. And look: together they are a fluffy white cloud.",
+          "alt": "High in the blue sky, tiny drops fly together from all sides and slip into a fluffy white cloud with a happy face. The Sun smiles next to it.",
+          "deep": "The scene shows tiny drops flying together high in the sky and turning into a white cloud with a face. The message: a cloud is made of water. It is a great crowd of drops, each too small to see on its own.\n\nAsk first: \"What do you think a cloud is made of?\" Cotton wool, smoke and candyfloss are common answers, and sensible guesses from the ground. Do not correct too fast. Say: \"It does look like that. Really it is lots and lots of tiny drops of water.\"\n\nA child can accept that it is cold high up, especially one who has seen snow on a mountain. Why the cold makes drops gather can wait: \"they cuddle together\" will do.\n\nTry it: breathe on a cold window. The mist is made of tiny drops, like a cloud, and it came out of air that looked empty."
+        },
+        "rain": {
+          "title": "The cloud gets heavy",
+          "text": "More and more drops come to the cloud. It gets big, grey and heavy. The drops grow too heavy to float. Plip, plop, the drops fall down. It is raining!",
+          "alt": "A big grey cloud hangs over the green hill and chubby raindrops fall from it; the flowers dance. With the button, more drops fly from the sea up into the cloud until it rains.",
+          "deep": "The scene shows a big grey cloud over the hill, falling raindrops and dancing flowers. The button sends more drops up from the sea. Let your child press it: the cloud grows, turns grey, and then it rains, and your child made it happen.\n\nAsk: \"Why do the drops fall down?\" The answer to listen for is \"because they got heavy\". Tiny drops float and big ones fall. That is the whole secret of rain, and a small child can understand it.\n\nTwo pictures to steer away from: the cloud does not burst, and it has no holes. Nothing \"holds\" the drops like a bag. They simply grow too heavy to float. The cloud looks grey because it is thick, and little sunshine gets through.[^metoffice-clouds]\n\nTry it: in the next shower, catch drops on dark paper and compare the spots."
+        },
+        "river": {
+          "title": "Down the river, back to the sea",
+          "text": "The rain gives the flowers and the trees a drink. The other drops run into a stream. The stream runs into a river, and the river runs all the way home to the sea.",
+          "alt": "Rain falls on the hill. A stream runs down from a spring, grows into a river on the meadow and flows into the sea; the little drop and her friends ride along on the water.",
+          "deep": "The scene shows rain on the hill and a stream that starts at a spring, grows into a river and runs into the sea, with the little drop riding along. The rain has done two things: it gave the plants a drink, and it set off for home.\n\nAsk: \"Where does the water go when the rain stops?\" Children often say that it soaks in and is gone. Follow it together: from the roof into the gutter, along the kerb, down the drain. Water always runs downhill, and the sea is the lowest place of all.\n\nA child of this age follows water as far as the eye can see. That every river ends in the sea has to be taken on trust, and that is fine. The water under the ground that feeds the spring can wait.\n\nTry it: on a wet walk, float a leaf down a gutter or a stream and follow it."
+        },
+        "remember": {
+          "title": "What to remember",
+          "text": "Rain is water on a journey. Up from the sea, into a cloud, down as rain, and back along the river. Round and round it goes, again and again.",
+          "alt": "The whole island with three big arrows in a circle: up from the sea to the cloud, down from the cloud to the hill as rain, and along the river back to the sea.",
+          "deep": "The scene shows the whole island with three big arrows in a circle: up from the sea to the cloud, down as rain, and back along the river. This is the one thing to keep: the water goes round. It is never used up, and no new water is made.\n\nLet your child tell the story back, with a finger on the arrows. Telling it is how it stays. If a part is missing, ask: \"And then what happened?\"\n\nDo not expect the circle to be understood as a circle. Most small children remember a story with a beginning and an end, and the \"again\" comes later. The quiz that follows checks three things only: who warms the sea, where rain falls from, and where the river goes.\n\nTry it: next time it rains, look out of the window and ask: \"Where were these drops before?\" Any stop on the journey is a right answer."
+        }
+      },
+      "strings": {
+        "moreDrops": "More drops!",
+        "rainHint": "Press the button and fill the cloud."
+      },
+      "article": {
+        "title": "Explaining rain to a small child",
+        "lead": "What to say, rain you can make in your own kitchen, and honest answers to the questions that follow.",
+        "body": "## The explanation in three sentences\n\nThe Sun warms the sea, and a little of the water rises into the air in bits so tiny that nobody can see them. High up it is cold, and there the tiny bits gather into drops, and the drops into clouds. When the drops grow big and heavy, they fall as rain, and the rivers carry the water back to the sea.\n\n{{fig:drop-journey}}\n\n## Rain in the kitchen\n\nYou need a pot, a little water and a lid or a large plate. Put the lid in the freezer for ten minutes first.\n\n> **This one is yours to do.** Hot water and steam scald. You warm the water and you hold the lid, with an oven glove. Your child watches from a step away and never leans over the pot.\n\n1. Warm the water until it steams gently, then turn the heat off: \"This is the sea, and the Sun has warmed it.\"\n2. Hold the cold lid a hand's width above the pot and tilt it a little: \"High up in the sky it is cold, like this lid.\"\n3. Watch the underside. It mists over, the mist gathers into drops, and the drops run towards the low edge: \"A cloud is growing.\"\n4. Wait. When a drop is heavy enough, it lets go and falls: \"It is raining!\"\n\n{{fig:kitchen-rain}}\n\nThen ask: \"We put no water on the lid. So where did those drops come from?\" They rose from the pot through the air, and nobody saw them travel.\n\n## Two experiments without any heat\n\n**A handprint.** On a sunny day, dip a hand in water and press it on a warm paving stone or a wall. Watch the print shrink and vanish, and ask where the water went. A puddle shows the same thing more slowly: draw round it with chalk and come back every hour.\n\n**A saucer on the window sill.** Fill a saucer with water, stand it in the sun and mark the level with a pen each morning. Nobody drinks from it, and still there is less every day. Stand a second saucer in a cool, shady place. It loses its water more slowly, which shows who does the lifting: the warmth of the Sun.\n\n## The questions that come next\n\n### Where does the water go when a puddle dries?\n\nInto the air. The water breaks up into bits far too small to see, and they float away. Some of the puddle soaks into the ground as well. None of it is gone: it has only moved.\n\n### What are clouds made of?\n\nWater, and nothing else you would notice. A cloud is an enormous crowd of drops so small that they float in the air. It is not cotton wool, and it is not smoke.\n\n### Is fog a cloud?\n\nYes. Fog is a cloud that sits on the ground.[^metoffice-fog] On a foggy morning you can tell your child, quite truthfully: \"Today we are walking inside a cloud.\"\n\n### Why are rain clouds grey?\n\nA cloud is white because its drops throw the sunlight in every direction. A rain cloud is thick and its drops are bigger, so very little light comes through to the underside, and from below we look at its shady side.[^metoffice-clouds] For a child: \"That cloud is so thick that the sunshine cannot get through.\" Seen from an aeroplane above, the same cloud is dazzling white.\n\n### Does a cloud burst? Does it have holes?\n\nNeither. A cloud is not a bag of water, and nothing has to break. Inside it the tiny drops bump into each other and join up, until they are too heavy to float.\n\n### Why does rain not taste salty when it comes from the sea?\n\nBecause only the water rises. The salt stays behind in the sea. You can show it: stir salt into a saucer of water and let it dry on the window sill. The water leaves, and the salt is still there as a white crust.\n\n### Does it rain everywhere?\n\nAlmost everywhere, but not equally. Some places have rain nearly every day. In some deserts years go by without a drop. Where the air is cold enough, the water comes down as snow.\n\n### Where does the rain go?\n\nSome of it is drunk by plants. Some sinks into the ground. The rest runs into streams, the streams into rivers and the rivers into the sea. The water from your tap was rain once, too.\n\n### Will the rain run out?\n\nNo. The water is never used up. It goes round and round, and it has done so since long before the dinosaurs. The drops falling on your umbrella have been rain many, many times before.\n\n## What your child need not know yet\n\nThe adult words are [[evaporation|evaporation]] for water rising into the air, [[water-vapour|water vapour]] for the invisible water in the air, and [[condensation|condensation]] for vapour gathering into drops. None of them is needed now. \"Rises\", \"floats\" and \"gathers\" carry the whole story.\n\nThe hardest idea is that something can be there and still be invisible. Most small children believe that the water of a dried puddle has simply stopped existing. Do not push. Every puddle, every wet handprint and every steamed-up window is another small piece of evidence, and the idea grows from many of them.\n\nClouds made of cotton wool or smoke, rain from holes in the sky, clouds that burst like balloons: these are a child's first theories, not mistakes to worry about. Ask \"What do you think?\" before you explain.\n\n## Words to use and words to avoid\n\n- Say \"the water goes up into the air\". Avoid \"the water disappears\" and \"the water is gone\".\n- Say \"the Sun warms the sea\". Avoid \"the Sun drinks the water\" and \"the Sun sucks the water up\": nothing is pulling.\n- Say \"a cloud is made of tiny drops\". Avoid \"a cloud is full of water\" and \"the cloud bursts\", which paint the cloud as a bag.\n- The white \"steam\" over a pot or a kettle is already a little cloud of tiny drops. The real vapour is the clear gap just above the water, where you see nothing at all."
+      },
+      "quiz": {
+        "who-warms": {
+          "q": "Who warms the sea, so that the drops can float up? Tap!",
+          "targets": {
+            "sun": "The Sun",
+            "cloud": "The cloud"
+          },
+          "right": "Yes! The Sun warms the sea, and the drops float up.",
+          "wrong": "That is the cloud. It brings the rain. Try again!"
+        },
+        "where-rain": {
+          "q": "Where does the rain fall from? Tap!",
+          "targets": {
+            "cloud": "The cloud",
+            "sea": "The sea"
+          },
+          "right": "Yes! The rain falls from the cloud.",
+          "wrong": "That is the sea. The drops start their journey there. Try again!"
+        },
+        "where-home": {
+          "q": "Where does the river carry the drops? Tap!",
+          "targets": {
+            "sea": "The sea",
+            "hill": "The hill"
+          },
+          "right": "Yes! The river carries the drops back home to the sea.",
+          "wrong": "That is the hill. The river starts up there. Try again!"
+        }
+      }
+    },
+    "2": {
+      "steps": {
+        "cycle": {
+          "title": "Water goes round and round",
+          "text": "The rain that falls on you today has fallen many times before. Water never gets used up: it travels in a circle called the water cycle. It rises from the sea into the air, forms clouds, falls as rain or snow, and flows back to the sea. The Sun drives the whole journey.",
+          "alt": "A model of a landscape on a white stand, cut open at the sides: sea, coast with a village, a lake, rivers and a mountain range with dry land behind it. The Sun shines above, clouds rain on the mountains. Four arrows show the round trip: up from the sea, across to the clouds, down as rain, and back to the sea along a river. The cut face shows soil, rock and blue groundwater.",
+          "deep": "Is it really the same water? Yes. Earth has had its water for billions of years, and almost none is added or lost. Rain does not make new water: it moves old water around, and the [[water-cycle|water cycle]] is the route.\n\nThe amounts are known. Every year about 500,000 km³ of water rise into the air, and the same amount falls back as [[precipitation|precipitation]].[^nasa-water-cycle] Spread evenly over the globe, that is a layer about one metre deep. But the air holds only enough for about 25 mm at any moment. So its water is replaced about 40 times a year, and a molecule of water spends only about nine days in the air.\n\nElsewhere the stops are far longer: days or weeks in a river, years in a lake, thousands of years in the deep sea or in an ice sheet. The cycle is fast in the air and slow almost everywhere else.\n\nWork it out yourself: about 1,000 mm of rain a year come from a store of 25 mm. How many times a year must the store be refilled, and how many days does one filling last?\n\nA common mistake is to picture one tidy loop from sea to land and back. In fact most rain falls straight back into the sea. A drop may go round many times before it lands on a continent."
+        },
+        "evaporation": {
+          "title": "The Sun lifts water into the air",
+          "text": "When the Sun warms water, tiny bits of it escape into the air as water vapour, a gas you cannot see. This is evaporation. It is how a puddle disappears and how washing dries. Plants give off vapour through their leaves as well. Move the slider: the warmer it is, the faster the water evaporates.",
+          "alt": "The same landscape. White dots rise from the sea, from the lake and from the forest; a caption says that water vapour is invisible and is only shown as dots. A slider sets the temperature of the air from 0 to 35 °C: the warmer it is, the bigger the Sun and the more dots rise. Readouts give an example of how many millimetres of water rise in a day and how long a puddle lasts.",
+          "deep": "Water is made of molecules, particles far too small to see, and they never stop moving. At the surface the fastest ones break free and fly off into the air: that is [[evaporation|evaporation]]. Warmth makes them move faster, so more escape. Wind helps by sweeping the damp air away, and so does dry air. At a [[relative-humidity|relative humidity]] of 100 % as many molecules return to the water as leave it, and washing will not dry.\n\nThe numbers in the scene are an example for a light wind and fairly moist air: about 2 mm of water a day at 10 °C, 4 mm at 20 °C and 8 mm at 30 °C. Over a whole year the sea loses a layer more than a metre thick.\n\nAbout nine tenths of the vapour in the air comes from seas, lakes and rivers. Most of the rest comes from plants, which draw water up through their roots and let it out through their leaves: [[transpiration|transpiration]].[^nasa-water-cycle]\n\nTwo common mistakes. Water does not have to boil to evaporate: a puddle dries at 5 °C, only slowly. And the white mist over a pan is not [[water-vapour|water vapour]]. Vapour is invisible, and the mist is droplets that have already turned back into liquid.\n\nTry it: tie a clear plastic bag over a leafy twig in the sun and look inside after a few hours."
+        },
+        "cloud": {
+          "title": "How a cloud is born",
+          "text": "Warm air rises, and the higher it gets, the colder it becomes: about 6 °C colder with every kilometre. When air cools enough, some of its vapour has to turn back into liquid water. This is condensation. The water gathers on specks of dust as droplets so small that they float. Billions of them together are what we see as a cloud.",
+          "alt": "A small round piece of country with a tall measuring staff beside it. Marks on the staff: 20 °C at the ground, 14 °C at 1 km, 8 °C at 2 km, 2 °C at 3 km. A bubble of warm air rises beside an orange arrow. At 2 km a cloud with a flat base begins. A magnifying glass shows the inside of the cloud: droplets of water, each around a speck of dust.",
+          "deep": "Why is it colder higher up? Air near the ground is squeezed by the weight of all the air above it. When air rises, the pressure around it falls and it spreads out. Spreading out costs energy, and the air pays with its own heat. A bicycle pump shows the opposite: squeezed air gets warm. The 6 °C per kilometre in the scene is a round average. Rising air without cloud in it cools by nearly 10 °C per kilometre.\n\nCooler air has room for less vapour. The temperature at which it becomes full is its [[dew-point|dew point]], and below it vapour must turn into liquid: [[condensation|condensation]]. That is why clouds often have flat bottoms: they mark the height at which rising air reaches its dew point.\n\nVapour needs something to settle on: specks of dust, pollen, smoke and sea salt, the [[condensation-nucleus|condensation nuclei]].[^ucar-clouds] A droplet is about 0.02 mm across and sinks about 1 cm a second, so the gentlest rising air holds it up. Fog is the same thing on the ground.[^metoffice-fog]\n\nWork it out yourself: the bottom of the clouds lies about 125 m higher for every degree between the air temperature and the dew point at the ground.[^lawrence-2005] It is 20 °C, and the dew point is 12 °C. How high do the clouds begin?"
+        },
+        "falling": {
+          "title": "Rain, snow or hail?",
+          "text": "Cloud droplets are far too small to fall: it takes about a million of them to make one raindrop. Inside the cloud they bump into each other and merge, or freeze into ice crystals that grow into snowflakes. When they are heavy enough, they fall. Whether they arrive as rain or snow depends on how cold it is on the way down. Hail needs a thundercloud, whose rising air holds the ice up while it grows. Try both.",
+          "alt": "A cloud cut open above a small piece of country, beside a staff 12 km tall. A blue line marks the height where it is 0 °C: above it there are ice crystals and snowflakes, below it droplets and raindrops. A slider sets the temperature at the ground from −10 to 30 °C; the line moves, and rain, sleet or snow arrives. A second cloud can be chosen, a thundercloud 11 km tall: orange arrows show its rising air, a hailstone is tossed round inside it and grows, and a round inset shows the stone cut in half with its layers of ice.",
+          "deep": "A cloud droplet is about 0.02 mm across and a raindrop about 2 mm. A hundred times wider means 100 × 100 × 100 times more water: a million droplets for one drop. In warm clouds the bigger droplets fall a little faster, catch the smaller ones and swallow them: [[coalescence|coalescence]]. In cold clouds ice crystals grow into snowflakes. Outside the tropics much of the rain begins as ice or snow, even in summer, and melts on the way down.[^nasa-gpm-faq]\n\nSo the air below the cloud decides what arrives: rain if it is warmer than 0 °C, snow if it is freezing all the way, and sleet, half-melted snow mixed with rain, in between. Raindrops are 0.5 to 6 mm across.[^metoffice-rain] They are not tear-shaped: small ones are round, and big ones are flat underneath.\n\nHail needs a thundercloud, where the [[updraft|updraft]] can blow at more than 100 km/h. The scene shows a hailstone circling neatly inside the cloud. Real stones travel less tidily, and their layers form as they pass through wetter and drier, colder and warmer parts of the cloud.[^nssl-hail]\n\nWork it out yourself: it is 12 °C at the ground, and the air gets about 6 °C colder with every kilometre. At what height do the snowflakes start to melt?"
+        },
+        "mountains": {
+          "title": "Why mountains get more rain",
+          "text": "Wind from the sea carries moist air towards the mountains. The air has to climb, so it cools, and its vapour turns into clouds and rain on the side that faces the wind. By the time the air comes down the other side, it has lost much of its water, and the land there stays dry. This dry side is called a rain shadow. Change the wind and see where the rain falls.",
+          "alt": "The landscape with arrows of wind crossing it. With wind from the sea, clouds pile up and rain falls on the side of the mountains that faces the sea, which is green, while the land behind the mountains is dry and yellow. With wind from the land it is the other way round, and there is less rain altogether. A slider sets the strength of the wind. Readouts give example rainfall for both sides.",
+          "deep": "Rain that falls because air has to climb over high ground is called orographic rain, from the Greek word for mountain.[^metoffice-rain] The air cools as it climbs, and cloud and rain form on the side that faces the wind.\n\nLosing water is only half of the reason why the [[rain-shadow|rain shadow]] is dry. On the way down the air is squeezed and warms. Warm air has room for more vapour, so the last cloud droplets evaporate and the sky clears. The air often arrives warmer than it set out, because it cooled slowly inside the cloud and warms quickly in clear air. In the Alps this warm, dry wind is called the foehn.[^metoffice-foehn]\n\nA real example: the Hoh valley, on the Pacific side of the Olympic Mountains in the United States, gets about 3,600 mm of rain a year. The town of Sequim, behind the mountains, gets about 410 mm.[^nps-olympic] The numbers in the scene are an example, not a real place.\n\nWork it out yourself: how many times more rain falls in the Hoh valley than in Sequim? Then take a map of the world and look for deserts that lie behind mountain ranges.\n\nA common mistake: \"Clouds cannot get over mountains.\" The air does cross. It leaves much of its water behind on the way up."
+        },
+        "ground": {
+          "title": "Where the water goes",
+          "text": "Some rain runs over the ground into streams and rivers. Some soaks into the soil, where roots drink it. And some sinks deeper and fills the gaps in the rock: this is groundwater, which feeds springs and wells. Sooner or later almost all of it reaches the sea. The trip can take days in a river, or thousands of years deep underground.",
+          "alt": "A close view of the front cut of the landscape while it rains. Water runs over the ground into a stream. Below the grass is a thin band of soil with tree roots, then rock full of gaps: pale and dry higher up, blue where groundwater fills the gaps. A well reaches down into the groundwater, a spring comes out where it meets the surface, and small arrows show it creeping towards the sea. Solid grey rock lies underneath.",
+          "deep": "A raindrop that lands has three ways to go. It can evaporate again, often by way of a plant. It can run off over the surface. Or it can soak in, which is called infiltration. Over all the land together, about two thirds of the rain and snow go back into the air. Only about one third reaches the sea as [[runoff|runoff]].\n\n[[groundwater|Groundwater]] is not an underground lake. It is water in the gaps between grains of sand and gravel and in the cracks of rock, like water in a sponge. The top of the soaked zone is called the water table. A well dug below it fills with water. Where it meets the surface, a spring flows. Groundwater creeps far more slowly than any river, and that is why rivers keep flowing weeks after the last rain: they are fed from below.\n\nThere is more of it than you might think. Of all fresh water, nearly 70 % is ice and about 30 % is groundwater. That is about a hundred times more than all fresh-water lakes and rivers hold.[^shiklomanov-1993]\n\nTry it: fill a glass with dry sand and pour in water from a measuring jug until it reaches the top of the sand. The water you used fills the gaps between the grains, often about a third of the glass. Then find out where your tap water comes from: a river, a reservoir or a well?"
+        },
+        "remember": {
+          "title": "What to remember",
+          "text": "The Sun turns water into invisible vapour. Rising air cools, and the vapour becomes the tiny droplets of a cloud. When droplets or ice crystals grow heavy enough, they fall as rain, snow or hail. Rivers and groundwater carry the water back to the sea. No water is lost and none is made: it only keeps moving.",
+          "alt": "The whole landscape once more, with the Sun, the clouds, the rain on the mountains and the four arrows of the water cycle: evaporation, condensation, rain and snow, and rivers that carry the water back to the sea.",
+          "deep": "The steps have names worth knowing: [[evaporation|evaporation]], [[condensation|condensation]], [[precipitation|precipitation]] and runoff. Each has a relative at home. Washing that dries on the line is evaporation. Drops on a cold bottle from the fridge are condensation. Dew is condensation that needs no cloud: the cold grass cools the air next to it below its dew point.\n\nThree things to check yourself on. A cloud is not vapour, and it is not light: a small one carries about 500 tonnes of water.[^usgs-cloud-weight] Rain is measured as a depth: one millimetre is one litre on every square metre. And the Sun does the lifting, while the wind only moves the clouds along.\n\nHow do we know that rain is enough to fill the rivers? Somebody measured. Around 1670 Pierre Perrault compared the rain and snow that fell around the upper Seine with the water in the river. The river carried only about one sixth of it.[^perrault-dsb]\n\nWork it out yourself: a roof of 100 m² stands in a town with 600 mm of rain a year. How many litres fall on it in a year? Then look up your own town. The driest place measured, Arica in Chile, gets less than 1 mm a year, and the wettest, Mawsynram in India, nearly 12,000 mm.[^wmo-extremes]"
+        }
+      },
+      "labels": {
+        "sun": "The Sun\ndrives the whole cycle",
+        "evaporation": "Evaporation\nwater turns into vapour",
+        "condensation": "Condensation\nvapour turns into clouds",
+        "precipitation": "Rain and snow",
+        "runoff": "Rivers carry it back",
+        "sea": "Sea",
+        "groundwater": "Groundwater",
+        "vapour": "Water vapour\ninvisible: shown here as dots",
+        "fromSea": "From the sea",
+        "fromLake": "From lakes and rivers",
+        "fromLeaves": "From the leaves of plants",
+        "sunHeat": "The Sun's heat",
+        "moistAir": "Moist air from the sea",
+        "dryAir": "Drier air from the land",
+        "wetSide": "Wet side\nabout {mm} mm a year",
+        "rainShadow": "Rain shadow\nabout {mm} mm a year",
+        "overland": "Runoff\nover the ground into streams",
+        "soil": "Soil\nroots drink here",
+        "waterTable": "Groundwater\nfills the gaps in the rock",
+        "spring": "Spring",
+        "well": "Well",
+        "solidRock": "Solid rock\nwater cannot pass",
+        "toSea": "Back to the sea",
+        "rainfall": "Rain",
+        "groundTemp": "Ground · {temp} °C",
+        "heightTemp": "{km} km up · {temp} °C",
+        "risingAir": "Warm air rises\nand cools on the way",
+        "cloudBase": "Cloud base\nhere the vapour starts to condense",
+        "cloudIs": "Cloud\nbillions of droplets",
+        "dust": "Speck of dust",
+        "droplet": "Cloud droplet\nabout 0.02 mm across",
+        "vapourDots": "Water vapour",
+        "groundIs": "Ground · {temp}",
+        "zeroLevel": "0 °C",
+        "crystals": "Ice crystals grow\ninto snowflakes",
+        "droplets": "Droplets merge\na million make one raindrop",
+        "asRain": "Rain",
+        "asSleet": "Sleet",
+        "asSnow": "Snow",
+        "updraft": "Rising air\ncan top 100 km/h",
+        "hailstone": "Hailstone",
+        "hailLayers": "Cut in half\nlayers of clear and cloudy ice",
+        "cloudTop": "Top of the cloud\nabout 11 km up"
+      },
+      "strings": {
+        "airTemperature": "Temperature of the air",
+        "degrees": "{t} °C",
+        "evaporationRate": "Water rising from the sea",
+        "mmPerDay": "about {mm} mm a day",
+        "puddleGone": "A puddle 1 cm deep is gone in",
+        "aboutDays": "about {n, plural, one {# day} other {# days}}",
+        "windFrom": "The wind blows",
+        "windFromSea": "from the sea",
+        "windFromLand": "from the land",
+        "windStrength": "Strength of the wind",
+        "kmPerHour": "{v} km/h",
+        "rainSeaSide": "Rain on the side of the sea",
+        "rainFarSide": "Rain behind the mountains",
+        "mmPerYear": "about {mm} mm a year",
+        "exampleNote": "These numbers",
+        "exampleOnly": "an example, not a real place",
+        "degreesBelow": "−{t} °C",
+        "cloudKind": "Kind of cloud",
+        "rainCloud": "Rain cloud",
+        "thunderCloud": "Thundercloud",
+        "groundTemperature": "Temperature at the ground",
+        "reachesGround": "What reaches the ground",
+        "fallsRain": "rain",
+        "fallsSleet": "sleet: rain and wet snow",
+        "fallsSnow": "snow",
+        "fallsHailRain": "hail and rain",
+        "fallsHailSleet": "hail and sleet",
+        "fallsHailSnow": "hail and snow",
+        "zeroLevelAt": "It is 0 °C",
+        "kmUp": "{km} km up",
+        "frostAllTheWay": "or colder all the way down",
+        "hailReadout": "Hailstone",
+        "noHail": "none: the rising air is too weak",
+        "hailTrip": "growing · about {mm} mm across",
+        "hailFalls": "too heavy: it falls · about {mm} mm"
+      },
+      "article": {
+        "title": "The water cycle: how we know, and what follows from it",
+        "lead": "Rain looks simple, yet 350 years ago most scholars were sure that it could never fill the rivers. Here is how the journey of water was measured, how much water there is and where, and why one side of a mountain can be a rainforest and the other nearly a desert.",
+        "body": "## The short answer\n\nThe Sun's heat turns water from seas, lakes, soil and leaves into [[water-vapour|water vapour]], an invisible gas: this is [[evaporation|evaporation]]. Where air rises, it cools, and the vapour turns back into tiny droplets: [[condensation|condensation]] makes clouds. When droplets or ice crystals grow heavy enough, they fall as [[precipitation|precipitation]]: rain, snow or hail. Rivers and [[groundwater|groundwater]] carry the water back to the sea. The whole circuit is the [[water-cycle|water cycle]].\n\n{{fig:water-cycle}}\n\n## How people found out\n\nFor two thousand years the obvious answer seemed wrong. Rain falls now and then, but rivers flow all the time, so surely rain was not enough. Aristotle taught that river water forms inside the Earth, where vapour cools in cold caverns. Later scholars believed that sea water runs through hidden channels to the mountains and loses its salt on the way.[^barontini-2020]\n\nThen somebody measured. From 1668 to 1671 the Frenchman Pierre Perrault recorded the rain and snow falling on the land that drains into the upper Seine, and estimated how much water the river carried away. The river needed only about one sixth of what fell from the sky.[^perrault-dsb] His countryman Edme Mariotte repeated the work more carefully for the Seine at Paris and again found several times more rain than river.\n\nOne question was left: can the sea supply so much? In 1687 the English astronomer Edmond Halley warmed a pan of salt water to the temperature of a summer day and weighed how much it lost. Scaled up to the Mediterranean, the loss was greater than all the water its rivers bring in.[^halley-1687] The circle was closed.\n\n## How much water there is, and where\n\nEarth has about 1.4 billion km³ of water.[^shiklomanov-1993] Almost all of it is salty.[^nasa-water-cycle]\n\n| Where | Share of all water |\n| Oceans | about 96.5 % |\n| Ice caps, glaciers and lasting snow | about 1.7 % |\n| Groundwater, lakes, rivers and soil | about 1.7 % |\n| The air | about 0.001 % |\n\nOnly about 2.5 % of all water is fresh, and more than two thirds of that is frozen.[^shiklomanov-1993] The air holds almost nothing: if all its vapour fell at once, it would cover the globe about 25 mm deep. Yet close to 500,000 km³ pass through the air every year, so its water is replaced about 40 times a year. A water molecule that leaves the sea stays in the air for nine days on average.\n\n## A cloud weighs hundreds of tonnes\n\nA small fair-weather cloud, 1 km long, wide and tall, holds about half a gram of water in every cubic metre. That is a billion cubic metres, so about 500 tonnes of water.[^usgs-cloud-weight] It floats because the water is divided into droplets about 0.02 mm across, which sink through the air at roughly 1 cm per second. Any [[updraft|updraft]], even a gentle one, carries them up faster than they fall. And the air inside that cubic kilometre weighs about a million tonnes: the water is a small extra load.\n\n## Rain, snow, sleet and hail\n\nIt takes about a million cloud droplets to make one raindrop. In warm clouds droplets collide and merge, which is called [[coalescence|coalescence]]. In cold clouds ice crystals grow into snowflakes. Outside the tropics much of the rain starts as ice or snow and melts on the way down.[^nasa-gpm-faq]\n\n{{fig:rain-snow-hail}}\n\nRaindrops are 0.5 to 6 mm across, and smaller drops are called drizzle.[^metoffice-rain] Sleet is snow that has partly melted. Hail needs a thundercloud. There, air rises fast enough to hold lumps of ice aloft while water freezes onto them. Water that freezes at once traps air and makes cloudy ice, and water that freezes slowly makes clear ice, which is why a cut hailstone shows layers.[^nssl-hail] When a stone is too heavy for the rising air, it falls. Stones of 5 to 10 cm arrive at about 70 to 115 km/h.\n\n## Mountains and rain shadows\n\nMountains make rain. Air that is pushed up a slope cools and drops its water on the side that faces the wind. Sinking on the far side, it warms and dries, and the land there lies in a [[rain-shadow|rain shadow]].\n\n{{fig:rain-shadow}}\n\nIn the north-west of the United States, the Hoh valley on the Pacific side of the Olympic Mountains receives about 3,600 mm of rain a year and grows a rainforest. The town of Sequim, behind the mountains and less than 100 km away, gets about 410 mm.[^nps-olympic] In India the Western Ghats catch the summer monsoon in the same way and leave the plateau behind them far drier. The Atacama Desert in Chile lies behind the Andes: of the rain that comes from the east, only a few drops make it over the mountains. A cold ocean current and sinking air keep rain away from the side of the sea, too.[^noaa-atacama] In the Alps the dry, warm wind that comes down the lee side has a name of its own: the foehn.[^metoffice-foehn]\n\n## Records\n\n| Record | Where | How much |\n| Wettest place on average | Mawsynram, India | 11,872 mm a year |\n| Most rain in 12 months | Cherrapunji, India, 1860–1861 | 26,470 mm |\n| Most rain in 24 hours | Foc-Foc, La Réunion, 1966 | 1,825 mm |\n| Most rain in one minute | Unionville, USA, 1956 | 31.2 mm |\n| Driest place on average | Arica, Chile | 0.76 mm a year |\n| Heaviest hailstone | Gopalganj, Bangladesh, 1986 | 1.02 kg |\n\nAll of these come from the archive of extremes kept by the World Meteorological Organization.[^wmo-extremes] Arica once went without rain for more than 14 years. The widest hailstone measured in the United States, 20 cm across, fell at Vivian in South Dakota in 2010.[^nssl-hail]\n\n## Why it matters\n\nOne millimetre of rain is one litre of water on every square metre. Rain and snow are the only supply of fresh water on land: they refill rivers, lakes, soil and groundwater, and everything we drink or grow depends on them. When rain falls faster than the ground can take it in, the [[runoff|runoff]] swells the rivers and they flood. When it stays away for months, there is drought. Warm air can hold more vapour, about 7 % more for every degree, so in a warming world the heaviest downpours grow heavier.\n\n## Common mix-ups\n\n- **\"Clouds are water vapour.\"** Vapour is invisible. A cloud is liquid droplets or ice crystals.\n- **\"Water evaporates only when it boils.\"** Water evaporates at any temperature. A puddle dries on a cold day too, only more slowly.\n- **\"A cloud is a sponge that rains when it is full.\"** There is no container. Rain begins when droplets grow big enough to fall.\n- **\"Raindrops are shaped like tears.\"** Small drops are round. Bigger ones are flattened underneath, like a burger bun.\n\n## Things to try\n\n### A water cycle in a bag\n\nPour a little water into a clear zip bag, seal it and tape it to a sunny window. Within hours the inside mists over, the mist gathers into drops, and the drops run back down. Nothing gets in or out: the same water goes round. Tape a second bag to a shady window and compare.\n\n### A rain gauge\n\nStand a straight-sided jar in the open, away from walls and trees. After rain, measure the depth of the water with a ruler. That is the rainfall in millimetres, and you can compare it with the figure your weather service reports.\n\n### Find the dew point\n\nHalf fill a shiny tin with water and put a thermometer in. Add ice a little at a time and stir. Read the temperature at the moment the outside of the tin mists over. That is the [[dew-point|dew point]] of the air in your room: the temperature at which its vapour starts to condense."
+      },
+      "quiz": {
+        "cloud-made": {
+          "q": "What is a cloud made of?",
+          "options": [
+            "Smoke and dust",
+            "Tiny droplets of water or crystals of ice",
+            "Water vapour, a gas"
+          ],
+          "explain": "Water vapour is invisible. A cloud appears only when the vapour has turned into billions of tiny droplets or ice crystals that float in the air."
+        },
+        "engine": {
+          "q": "What drives the water cycle?",
+          "options": [
+            "The heat of the Sun",
+            "The wind",
+            "The tides"
+          ],
+          "explain": "The Sun's heat makes water evaporate and warm air rise. The wind only carries the clouds along, and the tides move sea water, not rain."
+        },
+        "rain-shadow": {
+          "q": "Wind blows from the sea across a range of mountains. Where does the most rain fall?",
+          "options": [
+            "On the side that faces away from the wind",
+            "Equally on both sides",
+            "On the side that faces the wind"
+          ],
+          "explain": "The air is pushed up the side that faces the wind. There it cools and loses its water as rain. The far side lies in the rain shadow and stays dry."
+        },
+        "hail": {
+          "q": "Why does hail fall mostly from thunderclouds?",
+          "options": [
+            "Because thunderclouds are the coldest clouds",
+            "Because their strong rising winds hold the ice up while it grows",
+            "Because lightning freezes the rain"
+          ],
+          "explain": "In a thundercloud, air rushes upwards so fast that it holds pieces of ice aloft. Droplets of very cold water freeze onto them, layer after layer, until the hailstone is too heavy to be held."
+        },
+        "old-water": {
+          "q": "How old is the water in your glass?",
+          "options": [
+            "It was made in the cloud it fell from",
+            "A few days: as old as the last rain",
+            "Billions of years: the same water keeps going round"
+          ],
+          "explain": "Almost all the water on Earth has been here for billions of years. It only changes place and form. A dinosaur may once have drunk the water in your glass."
+        }
+      }
+    },
+    "3": {
+      "steps": {
+        "budget": {
+          "title": "A planet that distils its ocean",
+          "text": "Every year about 505,000 km³ of water evaporate from the Earth's surface and fall back as precipitation: a layer nearly one metre deep over the whole globe. About 86 % of it rises from the oceans, and 79 % falls straight back into them. Yet at any moment the atmosphere holds only about 12,900 km³, enough to cover the planet 25 mm deep. Dividing the stock by the flow gives the residence time: a water molecule spends about nine days in the air before it falls. Rain is the fast, thin, visible end of an enormous machine driven by sunlight.",
+          "alt": "The Earth seen from space, with South America, the Atlantic and Africa in daylight. Luminous arrows of different widths show the yearly water cycle: a broad arrow rising from the ocean, a broad one falling back into it, a thin one carrying vapour to land, rain over the Amazon, evaporation from land and a river flowing back to the sea. Each arrow is labelled with its volume.",
+          "deep": "The [[residence-time|residence time]] in the step is the simplest calculation in hydrology: a stock divided by the flow that passes through it.\n\n= τ = M / F = 12,900 km³ ÷ 505,000 km³ per year ≈ 0.026 years ≈ 9 days\n\nThe same division gives about 3,100 years for the oceans (1.34 × 10⁹ km³ against 434,000 km³ a year) and two to three weeks for the 2,120 km³ in the world's rivers.[^shiklomanov-1993] It is a mean and nothing more: some [[water-vapour|vapour]] falls again within hours, some travels for weeks.\n\n{{fig:water-budget}}\n\nThree things in the diagram deserve a second look. First, the oceans lose 36,000 km³ more by [[evaporation|evaporation]] than they receive as rain, and exactly that surplus is carried over the continents by the wind. It comes back as [[runoff|runoff]], in rivers and as [[groundwater|groundwater]], which is what keeps the sea level steady. Second, the [[precipitation|precipitation]] on land is three times that import. The continents use their water more than once: about two-thirds of what falls on them returns to the air by evaporation and the [[transpiration|transpiration]] of plants, and the net import from the oceans amounts to only about a third of what rains on land.[^dai-trenberth-2025] Third, the budget is a budget of energy. Evaporating 505,000 km³ a year takes 1.2 × 10²⁴ J, a flux of about 80 W/m² averaged over the globe and about half of all the sunlight the surface absorbs. The [[water-cycle|water cycle]] is the main way the Earth moves heat from its surface into its atmosphere.\n\nNone of these numbers is measured directly. Over the oceans, where most of the exchange takes place, there are almost no rain gauges, and evaporation is computed from wind, temperature and humidity. The fluxes in the step are a classic set.[^chahine-1992] A later budget built on satellite data and weather analyses arrives at 486,000 km³ a year, with 413,000 evaporating from the oceans, 113,000 falling on land and 40,000 running off.[^trenberth-2007] The estimates differ by several per cent, more than the cycle has yet changed through global warming, so a trend in the global total is still hard to demonstrate. The residence time is robust all the same: every modern budget puts it between eight and ten days."
+        },
+        "saturation": {
+          "title": "How much vapour the air can carry",
+          "text": "Above any water surface, molecules escape and return. The two rates balance at the saturation vapour pressure, which depends only on temperature, and steeply: by the Clausius–Clapeyron relation it rises about 7 % per degree Celsius and doubles roughly every ten degrees. At 30 °C a cubic metre of air can contain 30 g of water vapour, at 0 °C less than 5 g. Relative humidity is the vapour present as a share of that limit. Cool a parcel of air and the limit sinks towards what the air already contains; the temperature at which the two meet is the dew point. Below it, the excess must condense. The sealed jar holds a fixed amount of water: cool it and watch.",
+          "alt": "A sealed glass jar on a dark base in a dim hall. Pale blue water molecules fly about inside it, and a chart shows the saturation curve with the state of the air in the jar as a point. When the jar is cooled below the dew point, fog fills it, dew beads on the glass and water gathers at the bottom.",
+          "deep": "The steep rise of the [[saturation-vapour-pressure|saturation vapour pressure]] E follows from thermodynamics. For the balance between a liquid and its vapour, the Clausius–Clapeyron equation gives\n\n= d(ln E) / dT = L / (R T²)\n\nwhere L = 2.5 × 10⁶ J/kg is the [[latent-heat|latent heat]] of vaporisation, R = 461.5 J/(kg·K) the gas constant of water vapour and T the absolute temperature. At 15 °C (288 K) the right-hand side is 0.065 per kelvin: 6.5 % per degree. It is 7.3 % at 0 °C and 5.9 % at 30 °C, and the round 7 % belongs to the temperatures of the lower atmosphere, where most of the vapour is.[^held-soden-2006] A constant relative growth is an exponential, so the limit doubles every ln 2 ÷ 0.065 ≈ 11 degrees. Because L itself falls slightly with temperature, practical work uses a fitted curve, the Magnus formula, with T in °C:[^wmo-8]\n\n= E = 6.112 hPa × exp(17.62 T / (243.12 + T))\n\nIt gives 6.1 hPa at 0 °C, 12.3 hPa at 10 °C, 23.3 hPa at 20 °C and 42.3 hPa at 30 °C, within half a per cent of the best laboratory values.\n\n{{fig:saturation-curve}}\n\nTwo cautions about the usual wording. The air does not \"hold\" water as a sponge does. The saturation pressure is a property of water alone and would be the same if no air were present; John Dalton showed in 1802 that vapour behaves independently of the other gases.[^middleton-1965] And [[relative-humidity|relative humidity]] says little about the amount of water. Desert air at 30 °C and 30 % contains 9 g of vapour per cubic metre, almost twice as much as a fog at 0 °C, which is saturated at 4.8 g. The [[dew-point|dew point]] is the more honest measure, because it depends only on the vapour actually present. Inverting the Magnus formula gives it directly:\n\n= dew point = 243.12 × ln(e / 6.112) / (17.62 − ln(e / 6.112))\n\nFor the parcel in the figure, e = 15.8 hPa and the dew point is 13.9 °C.\n\nBelow 0 °C there are two curves. Molecules are bound more firmly in ice than in liquid water (sublimation takes 2.83 MJ/kg, vaporisation 2.50), so the saturation pressure over ice is lower: by 9 % at −10 °C and by 18 % at −20 °C. The gap is never wider than 0.28 hPa, near −12 °C. Small as it is, most of the rain of the middle latitudes depends on it, as the step on growth shows."
+        },
+        "lifting": {
+          "title": "Why air cools as it rises",
+          "text": "Almost every cloud is made the same way: air is lifted. Pressure falls with height, so rising air expands, and the work of expanding is paid for from its own heat: unsaturated air cools by 9.8 °C per kilometre without exchanging any heat with its surroundings. At some height its temperature meets its dew point. This lifting condensation level is the flat base of a cumulus cloud, roughly 125 m up for every degree between the surface temperature and the dew point. Three things do the lifting: heated ground (convection), mountains (orographic lift) and the wedge of colder air at a front.",
+          "alt": "A landscape seen from the side with a scale of heights in kilometres. A marked parcel of air rises from the ground; a dashed line shows the level where it reaches saturation, and cumulus clouds have their flat bases exactly on that line. Controls set the surface temperature, the dew point and what lifts the air: heated ground, a mountain ridge or a wedge of cold air.",
+          "deep": "The figure of 9.8 °C per kilometre can be derived in two lines. A parcel of air that rises without exchanging heat obeys the first law of thermodynamics in the form c dT = dp / ρ, with c the specific heat of air at constant pressure and ρ its density: its temperature changes only because the pressure on it does. In an atmosphere at rest the pressure falls with height as dp = −ρ g dz. Combining the two,\n\n= c dT = −g dz,   so   −dT/dz = g / c = 9.81 m/s² ÷ 1,004 J/(kg·K) = 9.8 K per km\n\nThis is [[adiabatic-cooling|adiabatic cooling]], and it is the only process in the atmosphere that cools air fast enough to make rain: an [[updraft|updraft]] of 1 m/s cools its air by 0.6 °C every minute.\n\nThe [[dew-point|dew point]] of the rising parcel falls too, because its vapour expands with it, but only by about 1.8 °C per km. The two temperatures therefore approach each other at 8 °C per km, and they meet at the height\n\n= z ≈ 125 m × (temperature − dew point)\n\na rule that goes back to James Espy in the 1830s.[^lawrence-2005] Air at 25 °C with a dew point of 13.9 °C reaches its [[lifting-condensation-level|lifting condensation level]] at about 1,400 m. Cumulus clouds have flat bases because the air below them is well mixed: every parcel starts with nearly the same temperature and dew point.\n\nAbove that level [[condensation|condensation]] releases heat, and the parcel cools more slowly: by about 4 °C per km in warm, humid air near the ground, by about 6 in the middle troposphere, and by nearly the dry rate in the cold air high up, which has little vapour left.[^wallace-hobbs] The air around it is, on average, 6.5 °C colder with each kilometre. That value lies between the two rates, with a consequence that shapes the weather: a clear parcel pushed upwards soon becomes colder and denser than its surroundings and sinks back, while a cloudy one can stay warmer and go on rising by itself.\n\nThe three kinds of lifting differ mainly in speed. Along a front, air climbs a few centimetres per second, which gives layered cloud and hours of steady rain. Convection reaches 1 to 10 m/s and more. A mountain range lifts whatever the wind brings, and it leaves a mark on the far side. Air that has rained on the way up cools at the cloudy rate but warms on the way down at the full 9.8 °C per km. After a ridge 2,000 m high it arrives up to 8 °C warmer than it set out, and dry. This is the föhn of the Alps, and the cause of every [[rain-shadow|rain shadow]]."
+        },
+        "nuclei": {
+          "title": "No droplet without a seed",
+          "text": "Clean air resists condensation. A droplet of pure water only a few molecules across has such a tightly curved surface that it evaporates at once; to form unaided it would need a relative humidity of several hundred per cent. Real clouds form at barely 100.1 to 101 %, because the air carries seeds: cloud condensation nuclei, particles of sea salt, sulphate, soot and dust about 0.1 µm across, from a hundred to several thousand in every cubic centimetre. A soluble particle lowers the vapour pressure of the water around it, which offsets the curvature. Köhler theory combines the two effects and gives the threshold beyond which a droplet grows freely.",
+          "alt": "A close-up of the air at the scale of a tenth of a micrometre: a cube of sea salt, a small sulphate droplet, a chain of soot spherules and a grain of dust. Beside them floats a larger droplet with a last grain of salt dissolving inside it, and on the right the curved edge of a far larger droplet that keeps growing. A tiny droplet of pure water shrinks away to nothing.",
+          "deep": "Two effects compete in every droplet. The first is curvature. A molecule at the surface of a small droplet has fewer neighbours to hold it than one at a flat surface, so it escapes more easily, and the vapour pressure needed for balance rises. Lord Kelvin derived the effect in 1871:\n\n= e(r) / E = exp(A / r),   A = 2σ / (ρ R T) ≈ 1.2 nm\n\nHere E is the saturation pressure over a flat surface, σ the surface tension of water, ρ its density, R the gas constant of water vapour and r the radius of the droplet. A droplet with a radius of 1 µm needs a [[relative-humidity|relative humidity]] of 100.12 %; one of 1 nm, a cluster of about 140 molecules, needs 330 %. In air cleaned of every particle, droplets appear only when the vapour reaches several times its saturation pressure: C. T. R. Wilson, with his expansion chamber in the 1890s, needed at least four times.[^pruppacher-klett]\n\nThe second effect is the solute. Dissolved salt lowers the vapour pressure of water (Raoult's law), and the smaller the droplet, the stronger the solution. Hilding Köhler combined the two effects:[^kohler-1936]\n\n= e(r) / E ≈ 1 + A / r − B / r³\n\nThe constant B grows with the mass of salt. For a grain of table salt with a dry radius of 0.05 µm, B = 1.7 × 10⁻²² m³, and the curve peaks at the critical radius r* = √(3B / A) = 0.66 µm, where the supersaturation is √(4A³ / 27B) = 0.11 %.\n\n{{fig:kohler-curve}}\n\nTo the left of the peak a droplet is in stable balance: it swells and shrinks with the humidity. Such droplets form haze, even below 100 %. A droplet that has passed the peak needs less humidity the larger it becomes, and it grows for as long as [[water-vapour|vapour]] is supplied. It has been activated.\n\nThe critical supersaturation falls steeply with the size of the particle: 1.3 % for a dry radius of 0.01 µm, 0.04 % for 0.1 µm. In a rising parcel the largest and most soluble particles are therefore activated first. Their growth consumes vapour, the supersaturation peaks within the first hundred metres above the cloud base, usually below 1 %, and the smaller particles are left behind as haze.[^rogers-yau] The number of droplets is settled there for the life of the cloud: about 100 per cm³ in ocean air, several hundred to a few thousand over land.[^wallace-hobbs] The same liquid water shared among more [[condensation-nucleus|nuclei]] makes smaller droplets. With 0.3 g of water per cubic metre, 100 droplets per cm³ come out at a radius of 9 µm and 1,000 at 4 µm. A cloud of smaller droplets is whiter, and slower to rain."
+        },
+        "sizes": {
+          "title": "Why clouds float and rain falls",
+          "text": "A typical cloud droplet is about 20 µm across and sinks through still air at about one centimetre per second, so the gentlest updraft keeps it aloft. A raindrop 2 mm across holds a million times as much water and falls at 6.5 m/s. Small drops are spheres, held round by surface tension. Above about 1 mm the pressure of the air flattens the underside: a large raindrop looks like a hamburger bun, never like a teardrop. Beyond roughly 5 to 6 mm it breaks apart, which is why no rain falls faster than about 9 m/s. Change the size and watch the shape and the speed.",
+          "alt": "A single drop of clear water against a dark background, with thin streaks of air flowing upwards around it. At 2 mm it is slightly flattened from below; a scale bar and a speck beside it, a cloud droplet drawn to the same scale, show how large it is. Smaller sizes are perfect spheres, larger ones flat-bottomed buns, and beyond 6 mm the drop is blown up into a bag and bursts.",
+          "deep": "A droplet ten times smaller falls a hundred times more slowly, and two forces explain why. The weight of a sphere grows with its volume, (4/3)π r³ ρ g. The drag on a very small sphere grows only with its radius: 6π η r v, as George Stokes showed in 1851. Setting the two equal gives the [[terminal-velocity|terminal velocity]]\n\n= v = 2 r² g ρ / (9 η) ≈ 1.2 × 10⁸ m⁻¹s⁻¹ × r²\n\nwith ρ the density of water and η the viscosity of air. A droplet of radius 10 µm sinks at 1.2 cm/s, one of 1 µm at 0.1 mm/s. The law holds up to a radius of about 30 µm. Larger drops leave a turbulent wake, the drag grows with the area and with v², and the speed rises only as √r. Finally the drop flattens, presents more area, and the speed stops rising.[^rogers-yau] The measurements Ross Gunn and Gilbert Kinzer made in 1949 are still the standard:[^gunn-kinzer-1949]\n\n| Diameter | Fall speed | Height ÷ width |\n| 0.1 mm | 0.27 m/s | 1.00 |\n| 0.5 mm | 2.1 m/s | 1.00 |\n| 1 mm | 4.0 m/s | 0.98 |\n| 2 mm | 6.5 m/s | 0.93 |\n| 3 mm | 8.1 m/s | 0.85 |\n| 5 mm | 9.1 m/s | 0.71 |\n\nBetween 0.6 and 5.8 mm the formula v = 9.65 − 10.3 × exp(−0.6 D), in m/s with D in mm, fits them to within 2 %.[^atlas-1973]\n\n{{fig:drop-sizes}}\n\nThe shape is a contest of pressures. Surface tension squeezes a drop of radius r with a pressure 2σ / r: 146 Pa for a drop 2 mm across. The air it falls through presses on its underside with half its density times the square of the speed, 25 Pa: too little to deform it much. For a drop of 5 mm the two are 58 Pa and 50 Pa, and the drop gives way: the base flattens, and the weight of the water spreads it sideways. The shapes in the figure, and the ratios in the table, are the equilibrium forms computed by Beard and Chuang in 1987.[^beard-chuang-1987]\n\nBeyond about 6 mm the hollow under the drop deepens, and the drop inflates into a thin bag on a thick rim, which bursts into a spray of small drops.[^villermaux-bossa-2009] In heavy rain, collisions break most drops long before that. The largest ever recorded, at least 8.8 mm across, were met by research aircraft beneath a smoky cumulus in Brazil and in clean air over the Marshall Islands.[^hobbs-rangno-2004]\n\nThe numbers also answer the question in the title: a cloud does not float. Its droplets fall all the time, at a centimetre per second, through air that rises faster than that."
+        },
+        "growth": {
+          "title": "Two ways to make a raindrop",
+          "text": "Condensation alone is too slow: it would take days to grow a droplet to the size of a raindrop, yet showers form in half an hour. In warm clouds, larger droplets fall faster, collide with smaller ones and merge with them: collision and coalescence. In cold clouds, liquid droplets stay supercooled far below 0 °C, and the few ice crystals among them have the advantage, because the saturation vapour pressure over ice is lower than over water. The crystals grow while the droplets evaporate: the Bergeron process. Outside the tropics most rain begins this way, as snow that melts on the way down.",
+          "alt": "Two pictures side by side, drawn to the same scale. On the left a large droplet with smaller droplets streaming past it: some strike it and merge with it, the smallest slide around it with the air. On the right a six-armed ice crystal among small droplets; faint streams of vapour run from the droplets to the crystal, which grows while they shrink.",
+          "deep": "The slowness of [[condensation|condensation]] can be stated exactly. Vapour must diffuse to the droplet and the heat of condensation away from it, and both flows grow with the radius, while the mass to be added grows with its cube:\n\n= r × dr/dt = (S − 1) / F,   and   r² = r₀² + 2 (S − 1) t / F\n\nwhere S − 1 is the supersaturation and F depends on the diffusivity of vapour and the conductivity of air.[^rogers-yau] The radius grows only as the square root of time. At a supersaturation of 0.5 % a droplet reaches a radius of 20 µm in about ten minutes and 50 µm in about an hour; a raindrop with a radius of 1 mm would take more than two weeks.\n\nCollection works the other way: the bigger the drop, the faster it grows. A drop of radius R that falls at speed v through a cloud holding a mass w of liquid water per cubic metre sweeps up a share E of the droplets in its path, and\n\n= dR/dt = E w v / (4 ρ)\n\nWith w = 1 g/m³ and E near 1, a drop of 0.1 mm in radius gains 10 µm a minute, and one of 0.5 mm almost six times as much. Because v rises with R, the growth is roughly exponential, tenfold in about 20 minutes: the time a shower needs. The difficulty lies at the start. For collectors smaller than about 20 µm in radius E is close to zero, because small droplets follow the air around the collector. [[coalescence|Coalescence]] begins only when a few droplets have somehow become larger than the rest.[^grabowski-wang-2013]\n\nIce offers a second route to rain. At −15 °C, air that is just saturated for [[supercooled-water|supercooled droplets]] is supersaturated by 16 % for ice, some thirty times the excess that droplets ever meet. A crystal in such a cloud can grow to a millimetre across in about twenty minutes, at the expense of the droplets, and then gathers more by colliding with them and with other crystals.[^rogers-yau] The [[bergeron-process|Bergeron process]] depends on ice being scarce. Particles that can start a crystal number about one per litre of air at −20 °C, against hundreds of thousands of droplets in the same litre, so each crystal has an enormous supply to itself.[^wallace-hobbs]\n\nAlfred Wegener proposed the mechanism in 1911, Tor Bergeron made it a theory of rain in 1935, and Walter Findeisen worked it out in 1938.[^bergeron-1935][^findeisen-1938] Satellites have since shown where each route matters. Over the tropical oceans much rain falls from clouds that contain no ice. Over land outside the tropics only about 1 % of rain events come from such clouds: nearly all the rain there has been ice on the way.[^mulmenstadt-2015]"
+        },
+        "engine": {
+          "title": "Latent heat, the engine of storms",
+          "text": "Evaporating one kilogram of water takes about 2.5 million joules, and condensation gives all of it back. That is why rising cloudy air cools by only about 6 °C per kilometre instead of 9.8: it is heated from within, stays warmer than its surroundings and keeps rising. A thunderstorm is a heat engine fed by vapour. One millimetre of rain over one square kilometre releases 2.5 × 10¹² J, the energy of about 600 tonnes of TNT. A mature hurricane releases latent heat at about 6 × 10¹⁴ W, well over a hundred times the rate at which the world generates electricity.",
+          "alt": "A towering thunderstorm cloud over a plain, its top spread into a flat anvil at about twelve kilometres. Orange arrows show warm, moist air rising through the tower and spreading out under the tropopause; blue arrows show cold air sinking with the rain and spreading along the ground. A grey shaft of rain hangs below the cloud base.",
+          "deep": "Water stores heat in its changes of state on a scale that everyday experience hides. Warming a kilogram of water from 0 to 100 °C takes 0.42 MJ; evaporating it takes 2.5 MJ, six times as much. That [[latent-heat|latent heat]] travels with the vapour, unfelt, and reappears wherever the vapour condenses. For a kilogram of air, with a specific heat c of about 1,000 J/(kg·K), in which Δq grams of vapour condense, the warming is\n\n= ΔT = L × Δq / c ≈ 2.5 °C for every gram\n\nAir rising from a warm sea carries 15 to 20 g of vapour per kilogram, enough to warm it by tens of degrees on the way up. This is why cloudy air cools at about 6 °C per km and not at 9.8, and why it can stay warmer than its surroundings.\n\nWarmer means lighter, and the buoyancy does work. A parcel that is 2 °C warmer than the air around it at 273 K is pushed upwards with an acceleration g × ΔT / T = 0.07 m/s². Kept up over 5 km, that would give w = √(2 × 0.07 × 5,000) ≈ 27 m/s. Mixing with drier air and the weight of the condensed water roughly halve the figure, but [[updraft|updrafts]] of 10 to 20 m/s are common in thunderstorms, and those of the most violent storms exceed 50 m/s.[^wallace-hobbs]\n\nThe quantities are large because rain is heavy. A shower that leaves 10 mm on 50 km² has condensed 5 × 10⁸ kg of water and released 1.25 × 10¹⁵ J, the energy of 300,000 tonnes of TNT, spread harmlessly over half an hour and several cubic kilometres of air. An average hurricane rains about 1.5 cm a day over a circle 665 km in radius. That is 5.2 × 10¹⁹ J a day, or 6 × 10¹⁴ W, and only about a quarter of one per cent of it becomes wind.[^noaa-hurricane-energy] The world's power stations deliver on average 3.5 × 10¹² W, some 170 times less.[^ember-2025]\n\nOn the scale of the planet the same heat is the main fuel of the weather. The yearly [[precipitation|precipitation]] releases about 80 W/m² in the atmosphere, as much as the air absorbs directly from the Sun, and most of it in the tropics, in the towers of cloud near the equator. The air warmed there rises, flows towards the poles at a height of 10 to 15 km and sinks in the subtropics, where it dries the great deserts. The heat must leave again as infrared radiation to space. How fast the atmosphere can radiate it away sets the limit on how much rain the planet can have, and that limit returns in the last step.[^allen-ingram-2002]"
+        },
+        "measuring": {
+          "title": "Measuring rain",
+          "text": "A rain gauge is a funnel and a ruler: one millimetre of rain is one litre on every square metre. But each gauge samples only a few hundred square centimetres, so the rain between them is measured by radar. A weather radar sends out microwave pulses and records the echo from the drops, the reflectivity Z, on a logarithmic scale in dBZ. The echo grows with the sixth power of the drop diameter: one 3 mm drop returns as much as 729 drops of 1 mm. Light rain shows near 20 dBZ, a downpour near 50, hail above 60. Turning Z into a rain rate means assuming the sizes of the drops, and that is the main source of error.",
+          "alt": "A rain gauge on a meadow in the rain: a funnel above a narrow glass tube in which the water level rises. On the horizon stands a distant storm, cut through by a vertical radar scan coloured from blue and green at the edges to yellow and red in the core. A slider sets the rain rate; read-outs give the radar reflectivity and the share of large drops.",
+          "deep": "Even the simple gauge errs. Wind carries drops past the funnel, so gauges catch 2 to 10 % too little rain and far less of the snow.[^wmo-8] And they are few: the collecting areas of all the gauges in the world, put together, would cover less than half a football pitch.[^kidd-2017]\n\nA radar measures something else. For drops much smaller than its wavelength of 3 to 10 cm, each drop scatters back a power proportional to the sixth power of its diameter (Rayleigh scattering), so the echo from a volume of air measures the [[radar-reflectivity|reflectivity factor]]\n\n= Z = Σ D⁶ per unit volume,   dBZ = 10 log₁₀ (Z ÷ 1 mm⁶/m³)\n\nThe rain rate R is a different sum over the same drops: their volumes times their fall speeds, which grows roughly as the 3.7th power of D. Z is dominated by the few largest drops, R by the many of middle size. Only knowledge of the mixture connects the two. In 1948 Stewart Marshall and Walter Palmer in Montreal, who caught raindrops on dyed filter paper, found that the number of drops falls off exponentially with size, the more gently the heavier the rain:[^marshall-palmer-1948]\n\n= N(D) = N₀ exp(−Λ D),   N₀ = 8,000 m⁻³ mm⁻¹,   Λ = 4.1 R^−0.21 mm⁻¹\n\nThe relation that goes with it, Z = 200 R^1.6, turns 23 dBZ into 1 mm/h, 39 dBZ into 10 mm/h and 55 dBZ into 100 mm/h. Every 10 dBZ multiplies the echo by ten and the rain by about four.\n\nThe mixture is not always the same. Weather services use Z = 300 R^1.4 for thunderstorms and Z = 250 R^1.2 for tropical rain, and an echo of 40 dBZ then means 12 mm/h in one case and 22 mm/h in the other. There are other traps. Melting snowflakes, wet outside and still as large as flakes, return a band of exaggerated echo. And the beam climbs away from the curved Earth: 200 km from the radar it passes about 4 km above the ground.\n\nModern radars exploit the flattening of large drops. They transmit horizontally and vertically polarised waves; a flat drop returns more of the horizontal one, and the difference reveals the size of the drops.[^wmo-8] Over the oceans and wherever there is no radar, rain is measured from orbit. The Tropical Rainfall Measuring Mission carried the first rain radar in space from 1997 to 2015. Its successor, the Global Precipitation Measurement Core Observatory, launched in February 2014, carries a two-frequency radar between 65° north and 65° south and serves as the reference for a fleet of microwave satellites. Together they give a map of the world's rain and snow every half hour.[^skofronick-jackson-2017]"
+        },
+        "open": {
+          "title": "What we still do not know",
+          "text": "The physics of a single drop is well understood; the behaviour of a whole cloud is not. Models still struggle to explain how droplets cross the gap between about 15 and 40 µm in radius quickly enough: there neither condensation nor collisions work well, and turbulence is the leading suspect. How aerosol particles change clouds and rainfall remains the largest uncertainty in estimates of the human influence on climate. And while warmer air can carry about 7 % more vapour per degree, global rainfall rises by only 1–3 %: the heaviest downpours intensify while dry spells lengthen. Where the extra water will fall is an open problem.",
+          "alt": "The whole Earth turning slowly in space, half in daylight, with swirling cloud systems over the oceans. Two labels: warmer air holds about 7 % more vapour per degree while global rainfall rises by only 1 to 3 %, and the effect of aerosols on clouds is the largest uncertainty.",
+          "deep": "Each of the three problems in the step can be made more precise, and a fourth, ice, belongs beside them.\n\n**The gap.** Small cumulus clouds over warm seas produce rain within about half an hour of forming. Calculations that include only condensation and collisions under gravity need longer, because between about 15 and 40 µm in radius both processes are slow.[^grabowski-wang-2013] Three explanations compete. Turbulence makes droplets cluster and collide more often, by a factor that is still disputed. A few giant [[condensation-nucleus|nuclei]], above 1 µm, may start as drops big enough to collect others. And dry air mixed in at the edges lets some droplets grow at the expense of their neighbours. The difficulty is one of scale: the smallest eddies measure a millimetre, the cloud a kilometre, and no simulation covers the six powers of ten between them.\n\n**Ice.** Clouds only a few degrees below 0 °C can contain a thousand times more ice crystals than particles able to start them. Crystals multiply, by splintering when droplets freeze onto them, but no theory predicts how many there will be.[^wallace-hobbs]\n\n**Aerosols.** More particles mean more and smaller droplets, a whiter cloud and probably a slower start of rain. The cooling this has caused since 1750 is estimated at 0.84 W/m², but anywhere between 0.25 and 1.45, set against a warming of 2.16 W/m² by carbon dioxide: the widest error bar in the whole account of human influence.[^ipcc-ar6-wg1] Whether pollution also strengthens thunderstorms or only delays their rain is unsettled.\n\n**Rain in a warmer world.** The 7 % per degree applies to the vapour. The global [[precipitation|precipitation]] is tied to the energy budget: the heat of [[condensation|condensation]] has to be radiated away, and that capacity grows by only 1 to 3 % per degree.[^allen-ingram-2002][^held-soden-2006] So vapour stays longer in the air, and the rain is redistributed more than it is increased. The heaviest daily falls grow by about 7 % per degree, as the vapour does, and hourly extremes in some regions by more; light rain becomes rarer.[^ipcc-ar6-wg1] The simple rule that wet regions get wetter and dry ones drier describes the oceans well and the continents poorly.[^byrne-ogorman-2015] For many land regions the models do not agree even on the sign of the change, because it depends on shifts of the winds and on storms smaller than their grid cells, which are about a hundred kilometres wide."
+        }
+      },
+      "labels": {
+        "evapOcean": "Evaporation from the oceans\n434,000 km³ a year",
+        "rainOcean": "Precipitation over the oceans\n398,000 km³ a year",
+        "transport": "Vapour carried to land\n36,000 km³ a year",
+        "rainLand": "Precipitation over land\n107,000 km³ a year",
+        "evapLand": "Evaporation from land\n71,000 km³ a year",
+        "runoff": "Rivers and groundwater\n36,000 km³ a year back to the sea",
+        "inTheAir": "In the air at any moment\n12,900 km³ · a layer of 25 mm · 9 days",
+        "moreVapour": "Warmer air: +7 % vapour per °C\nglobal rainfall only +1–3 %",
+        "aerosols": "Aerosols and clouds\nthe largest uncertainty of the human influence",
+        "cloudBase": "Cloud base {h} m\nthe air has cooled to {t}",
+        "fogBase": "Saturated at the ground\nfog",
+        "parcelDry": "Rising air {t}\ndew point {td} · −9.8 °C per km",
+        "parcelWet": "Cloudy air {t}\nsaturated · about −6 °C per km",
+        "parcelNoCloud": "Rising air {t}\ndew point {td} · not saturated",
+        "heatedGround": "Heated ground\nwarm air breaks away as a thermal",
+        "windwardSlope": "Windward slope\nthe wind is forced uphill",
+        "coldAir": "Cold air\nslides under the warm air and lifts it",
+        "tropopause": "Tropopause, about 12 km\nabove it the air is stable: the cloud spreads into an anvil",
+        "updraft": "Updraft\n10 to 50 metres per second",
+        "latentHeat": "Condensation\nreleases 2.5 MJ per kg of water",
+        "rainEnergy": "1 mm of rain on 1 km²\n2.5 × 10¹² J of latent heat",
+        "downdraft": "Downdraft\nair chilled by evaporating rain",
+        "gaugeLevel": "{mm} mm\nafter {min} min of this rain",
+        "radar": "Weather radar\nmicrowave pulses, wavelength 3 to 10 cm",
+        "echo": "Echo of the rain: {dbz} dBZ\nvertical scan through the storm",
+        "levelOnly": "Condensation level {h} m\nthis lifting ends below it: no cloud",
+        "jarVapour": "Water vapour · {rho}\nrelative humidity {rh} %",
+        "jarClear": "The glass stays clear\ndew would form at {dew}",
+        "jarDew": "Fog and dew\n{n} had to condense",
+        "jarFrost": "Fog and frost\n{n} had to leave the air",
+        "jarLiquid": "Liquid water\nas many molecules leave as return",
+        "jarFrozen": "Below 0 °C it freezes\nover ice the limit is lower still",
+        "seaSalt": "Sea salt · ≈ 0.1 µm\nsoluble: a good seed",
+        "sulphate": "Sulphate droplet\nsoluble",
+        "soot": "Soot\nrepels water while fresh",
+        "mineralDust": "Mineral dust\ninsoluble",
+        "pureWater": "Pure water needs ≈ 400 % relative humidity\nthis droplet evaporates",
+        "hazeDroplet": "Curvature raises, salt lowers the vapour pressure\nin balance: a haze droplet",
+        "activated": "Activated droplet · grows freely\n{d} µm across and growing",
+        "microScaleMicron": "{n} µm",
+        "microScaleMillimetre": "{n} mm",
+        "shapeSphere": "A sphere\nsurface tension holds it round",
+        "shapeFlattened": "Flattened from below\nheight : width = {ratio}",
+        "shapeBreaking": "Bag break-up\nthe air blows the drop apart",
+        "fallSpeed": "Falls at {speed}\nthe air streams past it",
+        "twinDroplet": "Cloud droplet · 20 µm\nto the same scale",
+        "twinRaindrop": "Raindrop · 2 mm\nto the same scale",
+        "growthWarm": "Warm cloud\ncollision and coalescence",
+        "growthCold": "Cold cloud · −15 °C\nthe Bergeron process",
+        "collector": "Collector droplet · {d} µm\nhas swept up {n} droplets",
+        "followTheAir": "The smallest follow the air around it",
+        "overWater": "Supercooled droplet\nover water: 1.91 hPa",
+        "overIce": "Ice crystal\nover ice: only 1.65 hPa",
+        "growthScale": "100 µm\nboth pictures to the same scale"
+      },
+      "strings": {
+        "celsius": "{t} °C",
+        "km": "{n} km",
+        "metres": "{n} m",
+        "percent": "{n} %",
+        "millimetres": "{n} mm",
+        "litres": "{n} l",
+        "dbz": "{n} dBZ",
+        "mmPerHour": "{n} mm/h",
+        "liftWay": "What lifts the air",
+        "wayConvection": "Heated ground",
+        "wayMountain": "Mountain",
+        "wayFront": "Cold front",
+        "surfaceTemperature": "Temperature at the ground",
+        "surfaceDewPoint": "Dew point at the ground",
+        "baseHeight": "Condensation level (cloud base)",
+        "baseTemperature": "Temperature there",
+        "groundHumidity": "Relative humidity at the ground",
+        "atGround": "at the ground",
+        "statusCloud": "A cloud forms: the air reaches saturation on its way up.",
+        "statusNone": "No cloud: this lifting ends at about {h} m, below the condensation level.",
+        "statusFog": "Fog: the air is saturated already at the ground.",
+        "frontExaggerated": "The front is drawn far too steep: a real cold front rises about 1 km in 50 to 100 km.",
+        "chartTitle": "The rising air: temperature and dew point",
+        "chartTemperature": "Temperature",
+        "chartDewPoint": "Dew point",
+        "chartCloud": "Cloud",
+        "rainRate": "Rain rate",
+        "rateDrizzle": "Drizzle",
+        "rateModerate": "Moderate rain",
+        "rateDownpour": "Downpour",
+        "rateCloudburst": "Cloudburst",
+        "reflectivity": "Radar reflectivity",
+        "waterPerHour": "Water on 1 m² in an hour",
+        "typicalDrop": "Median drop by volume",
+        "bigDropsCount": "Drops over 2 mm: by number",
+        "bigDropsWater": "Their share of the water",
+        "bigDropsEcho": "Their share of the echo",
+        "scaleTitle": "Colours of a radar map, dBZ",
+        "marshallPalmer": "Assumes the Marshall–Palmer distribution of drop sizes, which gives Z = 200 R^1.6 with R in mm/h. Real rain departs from it: the same echo can mean half or twice the rain.",
+        "gaugeSpeed": "The gauge is shown {n} times faster than in reality. Its tube has a tenth of the funnel's area, so each millimetre of rain raises the level by a centimetre.",
+        "microCelsius": "{t} °C",
+        "microGramsPerCubicMetre": "{n} g/m³",
+        "microHectopascal": "{n} hPa",
+        "microPercent": "{n} %",
+        "jarTemperature": "Temperature",
+        "jarWater": "Water in the jar",
+        "jarCool": "Cool the jar",
+        "jarSaturationPressure": "Saturation vapour pressure",
+        "jarSaturationDensity": "Most vapour the air can hold",
+        "jarHumidity": "Relative humidity",
+        "jarDewPoint": "Dew point",
+        "jarChart": "Saturation curve and the air in the jar",
+        "jarChartCondenses": "condenses",
+        "jarChartDewPoint": "dew point {t}",
+        "jarScale": "Each molecule drawn stands for about 3 × 10¹⁹ real ones in a jar of 8 litres. The nitrogen and oxygen of the air, far more numerous, are not drawn.",
+        "microMicrometres": "{n} µm",
+        "microMillimetres": "{n} mm",
+        "microCentimetresPerSecond": "{n} cm/s",
+        "microMetresPerSecond": "{n} m/s",
+        "microHoursMinutes": "{h} h {m} min",
+        "microMinutesSeconds": "{m} min {s} s",
+        "dropDiameter": "Diameter of the drop",
+        "dropPresetCloud": "Cloud droplet",
+        "dropPresetDrizzle": "Drizzle",
+        "dropPresetRain": "Raindrop",
+        "dropPresetLarge": "Large drop",
+        "dropPresetTooLarge": "Too large",
+        "dropTerminalVelocity": "Terminal velocity",
+        "dropFallTime": "Time to fall 1 km",
+        "dropVolume": "Cloud droplets in it",
+        "dropRegime": "Behaviour",
+        "dropRegimeCloud": "Floats in any updraft",
+        "dropRegimeDrizzle": "Drizzle",
+        "dropRegimeRain": "Rain",
+        "dropRegimeBreaking": "Breaks apart",
+        "dropRescaled": "The picture is rescaled with the size: the bar and the neighbours give the true scale. The streaks trace the air; their speed only hints at the real one."
+      },
+      "article": {
+        "title": "Out of Thin Air: A Short History of Rain",
+        "lead": "That rain falls from clouds was never in doubt. Where the clouds get their water, whether rain is enough to feed the rivers, and how a cloud makes a drop took more than two thousand years to settle, and the last of these questions is not closed yet.",
+        "body": "## The arithmetic of a river\n\nA river is a standing argument against rain. The Seine flows through Paris day and night, through weeks of drought and months of frost, while rain falls on about one day in three and seems to vanish into the ground. For most of history the reasonable conclusion was that rivers have another source.\n\nAristotle saw half of the truth. In the *Meteorologica*, written about 340 BCE, the Sun draws moisture up from land and sea, the vapour cools as it rises, turns into cloud and falls as rain. But he judged the rain too meagre to supply the rivers, and supposed that air also turns into water inside the cold mountains, which drip like great sponges.[^biswas-1970] Later authors preferred the sea: its water was thought to pass through hidden channels under the land, losing its salt on the way, and to rise into the mountains. As late as 1665 Athanasius Kircher drew those channels in his *Mundus Subterraneus*, fed by whirlpools in the ocean.\n\nThe French potter Bernard Palissy argued in 1580 that springs are fed by rain alone, and was ignored. What settled the matter was a measurement. Pierre Perrault, in a book published anonymously in 1674, estimated the rain and snow that fall in a year on the basin of the upper Seine and compared them with the water the river carries away. The river took one-sixth.[^biswas-1970] Rain was not merely sufficient: five-sixths of it had to be accounted for. Edme Mariotte confirmed the result with better measurements of the flow at Paris. In 1687 Edmond Halley supplied the other half of the ledger. He warmed a pan of salt water to the temperature of a summer day, weighed what it lost, and scaled the loss up to the Mediterranean: 5,280 million tons of water a day, nearly three times what he reckoned its nine great rivers bring in.[^halley-1687] The sea could supply all the rain, and the rain all the rivers. On paper, the [[water-cycle|water cycle]] was closed before 1700.\n\n## What lifts the water, and what a cloud is\n\nHow the [[water-vapour|vapour]] gets up, and what a cloud is made of, took longer. Well into the nineteenth century many physicists held that cloud particles were hollow bubbles, lighter than air: how else could water float?[^middleton-1965] The foundations came from elsewhere. In 1802 John Dalton showed that water vapour is a gas like any other, with a pressure of its own that at saturation depends on temperature alone. In the 1830s the American James Espy recognised the engine. Air that rises expands and cools. When its vapour condenses, the heat that Joseph Black had named [[latent-heat|latent]] is set free, and the air stays warmer than its surroundings and goes on rising. Espy published the theory in *The Philosophy of Storms* in 1841.[^middleton-1965] It displaced the idea of James Hutton that rain forms where warm and cold air mix. Mixing can make fog, but it never frees enough water for rain; only [[adiabatic-cooling|adiabatic cooling]] does.\n\nOne thing was still missing, and it was found twice. Paul-Jean Coulier in France in 1875 and John Aitken in Scotland in 1880 let moist air expand in a glass vessel and saw fog. When they filtered the air first, no fog came. Every droplet needs a particle to form on.[^middleton-1965] Aitken built an instrument to count the particles and found them everywhere, a few hundred in a cubic centimetre of the cleanest country air and hundreds of thousands in a city. C. T. R. Wilson, who had admired the coloured rings around his own shadow on the clouds of Ben Nevis in 1894, tried to make such clouds in the laboratory. He found that even in perfectly clean air the vapour does condense in the end, at four times the saturation pressure and more, on electrically charged molecules. His cloud chamber later made the tracks of radiation visible and earned him a Nobel Prize in 1927. It began as an experiment on fog. In 1936 the Swedish meteorologist Hilding Köhler gave the theory of the [[condensation-nucleus|condensation nucleus]] its final form.[^kohler-1936]\n\n## Ice in the summer rain\n\nBy 1930 the puzzle had moved inside the cloud. Droplets a hundredth of a millimetre across do not fall, and nobody could say how they turn into rain within the hour. The Swedish meteorologist Tor Bergeron had noticed something on walks through a hillside forest near Oslo in 1922. On days above freezing, the cloud that covered the hill reached down between the trees. On days below freezing it stopped at the treetops. He concluded that the ice on the branches was taking up the vapour, so that the droplets evaporated. Building on an idea of Alfred Wegener, Bergeron proposed in Lisbon in 1933 that practically all rain begins as ice crystals growing among [[supercooled-water|supercooled droplets]], and that summer rain is melted snow.[^bergeron-1935] Walter Findeisen worked the theory out in 1938.[^findeisen-1938]\n\nIt claimed too much. In the tropics rain falls from clouds that never reach the freezing level, and attention turned to the second mechanism, the [[coalescence|coalescence]] of colliding droplets.[^rogers-yau] But the ice theory had a spectacular consequence. If a cloud of supercooled droplets is only waiting for ice, someone might supply it. In July 1946 Vincent Schaefer, who worked with Irving Langmuir at General Electric in Schenectady, put a piece of dry ice into a freezer filled with supercooled fog and saw the fog turn at once into ice crystals.[^schaefer-1946] On 13 November he scattered crushed dry ice from an aeroplane into a layer of cloud over western Massachusetts, and streamers of snow fell from it. Within weeks his colleague Bernard Vonnegut found that a smoke of silver iodide, whose crystals resemble ice, does the same. Control of the weather seemed close. Eighty years on, the results are modest. Only in 2017 did radar follow lines of seeded cloud over the mountains of Idaho until snow fell from them, and the amounts were small.[^french-2018]\n\n## Counting drops by radio\n\nThe war gave meteorology a new instrument. Radar operators of the early 1940s found their screens cluttered by showers, and afterwards the clutter became the signal. In Montreal, Stewart Marshall and Walter Palmer showed in 1948 how the sizes of raindrops tie the [[radar-reflectivity|radar echo]] to the rate of rainfall.[^marshall-palmer-1948] A year later Ross Gunn and Gilbert Kinzer timed electrically charged drops as they fell through a series of rings, and fixed the [[terminal-velocity|fall speeds]] that every textbook still quotes.[^gunn-kinzer-1949] Since 1997 rain radars have also looked down from orbit, and since 2014 a fleet of satellites has mapped the rain and snow of nearly the whole globe every half hour.[^skofronick-jackson-2017] The oceans, which receive four-fifths of all rain and have almost no gauges, are observed at last.\n\n## The chain as it stands\n\nPut together, the making of rain is a chain of five links, and every one of them has to hold.\n\n| Link | What happens | What it needs |\n| Supply | Water evaporates, mostly from the sea | 2.5 MJ for every kilogram |\n| Lift | Air rises and cools by 9.8 °C per km until it is saturated | a front, a mountain or heated ground |\n| Seed | Vapour condenses on nuclei into droplets about 20 µm across | a supersaturation of a few tenths of a per cent |\n| Growth | Droplets collide and merge, or ice crystals grow and collect them | about half an hour, and a cloud a few kilometres deep |\n| Fall | Drops of 1 to 5 mm reach the ground | air below the cloud moist enough not to evaporate them |\n\nMost clouds fail at the fourth link. They form, drift and evaporate again without releasing a drop, and even from a storm cloud much of the rain evaporates on the way down. The surprising thing about rain is that a process so wasteful at every step returns half a million cubic kilometres of water to the surface each year, about [[residence-time|nine days]] after it left.\n\n## What warming does to rain\n\nA warmer atmosphere changes the chain at both ends. The first change is the supply. The [[saturation-vapour-pressure|saturation vapour pressure]] rises by about 7 % for each degree, and measurements confirm that the vapour over the oceans has increased at about that rate.[^dai-trenberth-2025] If rain simply followed, the world would become 7 % wetter with every degree.\n\nIt does not, because rain is also a transfer of heat. Every kilogram that condenses leaves 2.5 MJ in the atmosphere, and in the long run the atmosphere must radiate that heat away to space. Its capacity to do so grows by only 1 to 3 % for each degree of warming, and the global [[precipitation|precipitation]] cannot grow faster.[^allen-ingram-2002][^held-soden-2006]\n\nThe two numbers together have a consequence that is easy to state and hard to live with. If the air carries 7 % more water and the total rain rises by 2 %, each storm delivers more, and it must rain less often. A single downpour draws on the vapour at hand, and the heaviest daily falls do grow by about 7 % per degree; extremes that last an hour grow faster still in some regions.[^ipcc-ar6-wg1] Between the storms the warmer air draws water out of the soil more quickly. More floods and more droughts follow from the same physics.\n\nWhere the rain will fall is harder to say. Winds carry vapour from the regions where [[evaporation|evaporation]] exceeds rain to those where rain exceeds evaporation, and with more vapour they carry more of it: wet regions should get wetter and dry ones drier. Over the oceans the rule holds. Over land it largely fails, because land warms faster than the sea and cannot evaporate water it does not have.[^byrne-ogorman-2015] There the outcome depends on small shifts in the tracks of storms and the reach of the monsoons, on which the models do not yet agree.\n\n## What educated adults often get wrong\n\n- **\"Clouds are made of water vapour.\"** Vapour is invisible. A cloud consists of liquid droplets or ice crystals, and it is heavy: a fair-weather cumulus one kilometre across holds about 500 tonnes of water.\n- **\"Clouds float.\"** Every droplet falls, at about a centimetre per second. The cloud stays up because the air in it rises faster, in an [[updraft|updraft]], and because droplets that sink out of its base evaporate while new ones form.\n- **\"Warm air holds more water.\"** The air has nothing to do with it. The limit is a property of water and would be the same in an empty vessel. Warm vapour can simply be denser before it condenses.\n- **\"A cloud rains when it is full.\"** No cloud fills up. It rains when some droplets have grown large enough to fall faster than the air rises, and many clouds with plenty of water never get that far.\n- **\"Raindrops are tear-shaped.\"** Small ones are spheres, large ones are flattened underneath, and none has a tail.\n- **\"It can be too cold to snow.\"** It cannot. But air at −20 °C can carry only a sixth of the vapour it carries at 0 °C, so the heaviest snowfalls come when it is only just cold enough.\n\n## Things to try\n\n1. **Find the cloud base.** On a day with heap clouds, take the temperature and the [[dew-point|dew point]] from a weather report. Multiply their difference by 125 m. The result is the [[lifting-condensation-level|lifting condensation level]]; compare it with the cloud base that the nearest airport reports.\n2. **Make a cloud in a bottle.** Rinse a clear plastic bottle with warm water, close it, squeeze it hard and let go. Nothing happens. Now let the smoke of a blown-out match into the bottle and repeat. With each release a fog appears: the expanding air cools, and the smoke provides the nuclei. This is Aitken's experiment.\n3. **Catch the drops.** Hold a tray of flour in the rain for a few seconds. Every drop makes a pellet of dough. Let the pellets dry, sift them out and compare a drizzle with a thunder shower.\n4. **Build a gauge.** Any vessel with straight sides will do. The depth in millimetres is the rain in litres per square metre. Compare a week of readings with the nearest official station.\n5. **Read the radar.** Open a weather-radar map while it rains. By the Marshall–Palmer relation 30 dBZ means about 3 mm/h, 40 dBZ about 12 mm/h and 50 dBZ about 50 mm/h. Check the first figure against your gauge.\n\n## Still open\n\nMore than three centuries after Halley balanced the books of the Mediterranean, the large quantities are secure and the small ones are not. Nobody can yet calculate from first principles how droplets grow from a radius of 15 µm to one of 40 µm in half an hour, how many ice crystals a cold cloud will contain, or how much the particles that people put into the air have changed the clouds.[^grabowski-wang-2013] The models used for climate projections cannot resolve a single shower, and those that can are only beginning to cover the globe. The last link of the chain is the weakest: whether a particular cloud will rain is still easier to observe than to predict."
+      },
+      "quiz": {
+        "residence": {
+          "q": "Estimate: how many days does a water molecule spend in the atmosphere, on average, between evaporating and falling as rain or snow?",
+          "unit": "days",
+          "explain": "The atmosphere holds about 12,900 km³ of water, and about 505,000 km³ pass through it every year. Stock divided by flow gives about nine days. In the ocean the same calculation gives about three thousand years."
+        },
+        "clausius": {
+          "q": "By about how much does the saturation vapour pressure of water rise when the air warms by 1 °C?",
+          "options": [
+            "About 1 %",
+            "About 7 %",
+            "About 25 %"
+          ],
+          "explain": "This is the Clausius–Clapeyron relation near everyday temperatures: about 7 % per degree, which doubles the limit roughly every 10 °C. It is why tropical downpours carry so much more water than polar snowfalls."
+        },
+        "shape": {
+          "q": "What shape does a raindrop 4 mm across have as it falls?",
+          "options": [
+            "A teardrop with a pointed tail",
+            "A perfect sphere",
+            "A flattened bun with a nearly flat underside"
+          ],
+          "explain": "Surface tension keeps small drops round. In a large drop the pressure of the air it falls through flattens the underside. No falling drop has a pointed tail: the teardrop is an artist's convention."
+        },
+        "no-nuclei": {
+          "q": "What would happen if the air contained no particles at all for vapour to condense on?",
+          "options": [
+            "Clouds would form at the same humidity, only more slowly",
+            "No cloud would form until the relative humidity reached several hundred per cent",
+            "It would rain all the time, because nothing would hold the water up"
+          ],
+          "explain": "A droplet of pure water that starts from a few molecules has such a strongly curved surface that it evaporates again at once. Without condensation nuclei, droplets appear only at a humidity of several hundred per cent, which the atmosphere never reaches."
+        },
+        "bergeron": {
+          "q": "In a cloud at −15 °C, ice crystals and supercooled droplets exist side by side. What happens?",
+          "options": [
+            "The crystals grow while the droplets evaporate",
+            "The droplets grow while the crystals shrink",
+            "Both grow at the same rate"
+          ],
+          "explain": "The saturation vapour pressure over ice is lower than over liquid water at the same temperature. Air that is just saturated for the droplets is supersaturated for the ice, so vapour flows from the droplets to the crystals. This is the Bergeron process."
+        }
+      }
+    }
+  },
+  "figures": {
+    "kitchen-rain": {
+      "caption": "Rain in the kitchen. The warm water plays the sea, the cold lid plays the cold sky, and the drops that gather under the lid and fall are the rain.",
+      "alt": "A pot of warm water. Wisps of vapour rise from it to a cold lid that a hand in an oven glove holds above the pot. Drops of water hang under the lid and fall back into the pot.",
+      "water": "Warm water: the sea",
+      "vapour": "The water rises into the air",
+      "lid": "A cold lid: the cold sky",
+      "drops": "Drops gather and fall: rain",
+      "adult": "A grown-up holds the lid"
+    },
+    "drop-journey": {
+      "caption": "The journey of a drop of water. It never ends: from the sea the drop sets off again.",
+      "alt": "Five round pictures in a ring, joined by arrows that run clockwise: the sea, a drop rising into the sky, a white cloud, a grey cloud with rain, and a river that flows back to the sea. A smiling Sun shines in the middle.",
+      "sun": "The Sun warms the sea",
+      "sea": "The sea",
+      "up": "Up into the sky",
+      "cloud": "A cloud",
+      "rain": "Rain",
+      "river": "The river"
+    },
+    "water-cycle": {
+      "caption": "The water cycle. Orange arrows: water rising through the air as invisible vapour. Blue arrows: liquid water. The dotted arrow is the wind that carries the clouds over the land. Heights are greatly exaggerated.",
+      "alt": "A landscape cut open at the front: the sea on the left, a plain with trees and a river, mountains on the right. Arrows show evaporation from the sea, transpiration from the trees, condensation into clouds, precipitation over the mountains, runoff in the river, infiltration into the ground and the slow flow of groundwater back to the sea.",
+      "evaporation": "Evaporation",
+      "transpiration": "Transpiration",
+      "condensation": "Condensation",
+      "precipitation": "Precipitation",
+      "runoff": "Runoff",
+      "infiltration": "Infiltration",
+      "groundwater": "Groundwater flow"
+    },
+    "rain-shadow": {
+      "caption": "A rain shadow. The numbers are an example: rising air cools by about 10 °C per kilometre until cloud forms and by about 6 °C per kilometre inside the cloud; sinking air warms by about 10 °C per kilometre all the way down.",
+      "alt": "A mountain range in cross-section with the sea on the left. Wind from the sea pushes moist air up the slope, where it cools from 20 degrees to 4 degrees at the 2,000 metre summit and forms cloud and rain. On the far side the air sinks, warms to 24 degrees and is dry: the land there lies in the rain shadow.",
+      "wind": "Wind from the sea",
+      "rising": "Moist air rises and cools",
+      "sinking": "Dry air sinks and warms",
+      "wet": "Wet side",
+      "dry": "Rain shadow",
+      "wetRain": "{mm} mm of rain a year",
+      "dryRain": "{mm} mm of rain a year",
+      "temp": "{t} °C",
+      "height": "{h} m"
+    },
+    "rain-snow-hail": {
+      "caption": "What reaches the ground depends on the air on the way down. The dashed line marks the height at which the temperature is 0 °C; above it, where the blue is darker, the air is colder. The cut hailstone shows layers of cloudy and clear ice, which froze onto it one after another while the rising air held it up.",
+      "alt": "Four columns of air, each with a cloud above the ground and a dashed line at the height where it is 0 degrees. In the first the whole cloud is warmer than that and drops fall as rain. In the second snow falls from a cold cloud and melts into rain below the line. In the third it is freezing all the way down and snow reaches the ground. In the fourth a tall thundercloud has a strong rising wind; hailstones ride up in it, grow, and fall out beside it when they are too heavy. Next to it a hailstone cut in half shows its layers.",
+      "zero": "0 °C",
+      "rainTitle": "Rain",
+      "rainNote": "A warm cloud: droplets merge into drops.",
+      "meltTitle": "Rain from snow",
+      "meltNote": "Snowflakes melt on the way down.",
+      "snowTitle": "Snow",
+      "snowNote": "Freezing all the way to the ground.",
+      "hailTitle": "Hail",
+      "hailNote": "Rising air holds the ice up while water freezes onto it, layer after layer.",
+      "updraft": "Rising air"
+    },
+    "saturation-curve": {
+      "caption": "Above: air at 25 °C that holds half the vapour it could. Cooled without losing any vapour, it moves to the left until it meets the curve at its dew point. Below: under 0 °C there are two curves, and ice is satisfied with less vapour than supercooled water is. Both curves follow the Magnus formula.",
+      "alt": "Two charts of vapour pressure against temperature. In the upper one the saturation curve over water rises ever more steeply from about 1 hectopascal at minus 20 degrees to 56 at 35 degrees; a point at 25 degrees and 15.8 hectopascals, half of the saturation value of 31.6, is joined by an arrow to the curve at the dew point of 13.9 degrees. The lower chart enlarges the range from minus 25 to 0 degrees, where the curve over ice lies below the curve over supercooled water; the gap is widest, 0.28 hectopascal, near minus 12 degrees.",
+      "axisE": "Vapour pressure (hPa)",
+      "axisT": "Temperature (°C)",
+      "curve": "Saturation over liquid water",
+      "regions": "Above the curve, vapour condenses. Below it, water evaporates.",
+      "saturated": "Saturation at {t} °C: {e} hPa",
+      "dew": "Dew point: {t} °C",
+      "parcel": "Air at {t} °C with {rh} % relative humidity",
+      "zoom": "Below 0 °C, enlarged",
+      "gap": "Between the curves the air is saturated for ice but not for water: crystals grow, droplets evaporate.",
+      "water": "over supercooled water",
+      "ice": "over ice",
+      "widest": "Widest gap, {e} hPa, near {t} °C",
+      "cooling": "cooling"
+    },
+    "kohler-curve": {
+      "caption": "Calculated for a grain of table salt with a dry radius of 0.05 µm at 10 °C. To the left of the peak a droplet that grows a little needs more humidity than before, so it shrinks back. To the right it needs less, so it keeps growing. A cloud forms where the humidity passes the peak, here at 100.11 %.",
+      "alt": "A chart of the relative humidity at which a droplet neither grows nor shrinks, against its radius from 0.2 to 10 micrometres on a logarithmic scale. A dashed curve for curvature alone falls from above 100 per cent towards 100; a dashed curve for dissolved salt alone rises from below 100 per cent towards 100. Their product, the Köhler curve, climbs to a peak of 100.11 per cent at a radius of 0.66 micrometres and then sinks slowly towards 100. Left of the peak the droplet is stable haze, right of it the droplet is activated.",
+      "axisY": "Relative humidity in balance with the droplet",
+      "axisX": "Radius of the droplet (µm)",
+      "percent": "{v} %",
+      "kelvin": "Curvature alone: a droplet of pure water needs more than 100 %",
+      "raoult": "Dissolved salt alone: the droplet needs less than 100 %",
+      "kohler": "Both together: the Köhler curve",
+      "haze": "Haze droplet: stable",
+      "activated": "Past the peak the droplet is activated: it grows without any further rise in humidity"
+    },
+    "drop-sizes": {
+      "caption": "Five sizes, from the nucleus to a large raindrop, with the speed at which each falls through still air near the ground. The upper pictures are not to scale; the strip at the bottom is. The shapes of the two raindrops are those calculated by Beard and Chuang (1987): flattened underneath, never a teardrop.",
+      "alt": "A logarithmic scale of diameters from 0.1 micrometre to 5 millimetres with five marks: a condensation nucleus of 0.1 micrometre that sinks about 10 centimetres a day, a cloud droplet of 20 micrometres falling at 1.2 centimetres a second, a drizzle drop of 0.2 millimetres at 0.7 metres a second, a raindrop of 2 millimetres at 6.5 metres a second and a large raindrop of 5 millimetres at 9.1 metres a second, which is flattened underneath like a bun. A strip below shows the four drops at one scale: the cloud droplet is a barely visible dot beside the raindrops.",
+      "axis": "Diameter, on a scale where every step is ten times larger",
+      "um": "{v} µm",
+      "mm": "{v} mm",
+      "nucleus": "Condensation nucleus",
+      "droplet": "Cloud droplet",
+      "drizzle": "Drizzle drop",
+      "rain": "Raindrop",
+      "large": "Large raindrop",
+      "perDay": "sinks about {v} cm a day",
+      "cms": "{v} cm/s",
+      "ms": "{v} m/s",
+      "oneScale": "The four drops at one scale"
+    },
+    "water-budget": {
+      "caption": "The water of the Earth in one year. Each side balances: 434 + 71 evaporate and 398 + 107 fall. The land receives 36 more than it gives back, and its rivers return exactly that to the sea. Flows after Chahine (1992), stocks after Shiklomanov (1993).",
+      "alt": "A diagram of the ocean, the land and the atmosphere above them, joined by arrows whose width shows the flow in thousand cubic kilometres a year: 434 evaporate from the ocean and 398 fall back on it, 107 fall on the land and 71 return from it, 36 are carried from sea to land as vapour and 36 run back in rivers. The atmosphere holds 12.9, the ocean 1,338,000, ice and snow 24,100 and groundwater 23,400 thousand cubic kilometres.",
+      "air": "Atmosphere",
+      "residence": "{stock} ÷ {flow} a year ≈ {days} days in the air",
+      "transport": "carried over the land",
+      "evaporation": "Evaporation",
+      "precipitation": "Precipitation",
+      "evapotranspiration": "Evaporation and transpiration",
+      "runoff": "Runoff",
+      "ocean": "Ocean",
+      "land": "Land",
+      "ice": "Ice and snow",
+      "ground": "Groundwater",
+      "units": "Stocks in thousand km³, flows in thousand km³ a year. The width of an arrow shows the size of the flow.",
+      "number": "{v}"
+    }
+  }
+}

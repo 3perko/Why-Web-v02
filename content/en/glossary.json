@@ -124,6 +124,121 @@
       "term": "Circadian rhythm",
       "l2": "The inner clock of living things, which repeats about every 24 hours. It makes us sleepy at night and awake in the day, even without a watch.",
       "l3": "A biological cycle of about 24 hours that is generated inside the organism and continues under constant conditions. In humans the central pacemaker lies in the suprachiasmatic nucleus of the hypothalamus; its free-running period averages about 24.2 hours, and it is synchronised to the solar day mainly by light. It governs sleep, body temperature and the release of hormones such as melatonin."
+    },
+    "water-cycle": {
+      "term": "Water cycle",
+      "l2": "The endless journey of water between the sea, the air and the land. Water evaporates, forms clouds, falls as rain or snow and flows back to the sea.",
+      "l3": "The continuous circulation of water between ocean, atmosphere and land, driven by solar heating and gravity. About 505,000 km³ of water evaporate and fall again each year, about 86 % of it from the oceans. Precipitation on land exceeds evaporation there by about 36,000 km³ a year, and that surplus returns to the sea as runoff."
+    },
+    "evaporation": {
+      "term": "Evaporation",
+      "l2": "The change of liquid water into water vapour, an invisible gas. It is how a puddle disappears and how wet washing dries on the line.",
+      "l3": "The transition from liquid to vapour at a surface below the boiling point, as molecules with enough energy escape. It takes about 2.45 MJ per kilogram at 20 °C, heat drawn from the surface, and its rate grows with the difference between the saturation vapour pressure at the surface and the vapour pressure of the air above. The oceans lose a layer of about 1.2 m a year this way."
+    },
+    "transpiration": {
+      "term": "Transpiration",
+      "l2": "The way plants give off water vapour through tiny openings in their leaves. A large tree can send several hundred litres of water into the air on a summer day.",
+      "l3": "The loss of water vapour from plants through the stomata of their leaves, the price of taking in carbon dioxide. With evaporation from soil and wet surfaces it forms evapotranspiration, which returns about two-thirds of the precipitation on land to the air. Transpiration is the larger part of it, by most estimates around 60 %."
+    },
+    "water-vapour": {
+      "term": "Water vapour",
+      "l2": "Water in the form of an invisible gas mixed into the air. The white mist above a kettle is not vapour: it is tiny droplets that have already turned back into liquid.",
+      "l3": "Water in the gas phase. It makes up from almost nothing to about 4 % of the air by volume and about 0.25 % of the mass of the atmosphere, equivalent to a layer of liquid water 25 mm deep. Its molar mass of 18 g/mol is below the 29 g/mol of dry air, so moist air is lighter than dry air at the same temperature and pressure. It is the most important greenhouse gas."
+    },
+    "condensation": {
+      "term": "Condensation",
+      "l2": "The change of water vapour back into liquid water when the air cools. It makes the drops on a cold glass, the dew on the grass and the droplets of a cloud.",
+      "l3": "The transition from vapour to liquid, which occurs when the vapour pressure exceeds the saturation vapour pressure over an available surface. It releases the latent heat taken up in evaporation, about 2.5 MJ/kg. In the atmosphere it begins on condensation nuclei at a relative humidity a fraction of a per cent above 100 %."
+    },
+    "precipitation": {
+      "term": "Precipitation",
+      "l2": "All the water that falls from clouds to the ground: rain, drizzle, snow, sleet and hail. It is measured in millimetres: one millimetre is one litre on every square metre.",
+      "l3": "Liquid or solid water that falls from the atmosphere and reaches the surface: rain (drops of 0.5 mm and more), drizzle (smaller drops), snow, ice pellets, graupel and hail. It is measured as a depth, 1 mm being 1 kg/m². The global mean is about 990 mm a year, or 2.7 mm a day."
+    },
+    "relative-humidity": {
+      "term": "Relative humidity",
+      "l2": "How much water vapour the air contains compared with the most it could contain at that temperature, in per cent. At 100 % the air is saturated, and fog or dew can form.",
+      "l3": "The ratio of the vapour pressure e to the saturation vapour pressure E at the same temperature, RH = e / E, as a percentage. Because E rises by about 7 % per degree, air at 20 °C and 50 % reaches 100 % when it is cooled to 9.3 °C, with no change in its water content. Inside clouds it exceeds 100 % by at most about 1 %."
+    },
+    "dew-point": {
+      "term": "Dew point",
+      "l2": "The temperature to which air must cool before its water vapour starts to turn into droplets. On a clear night the grass cools below it, and dew forms.",
+      "l3": "The temperature to which air must be cooled, at constant pressure and constant water content, to become saturated with respect to liquid water. Inverting the Magnus formula gives a dew point of 243.12 × ln(e / 6.112) / (17.62 − ln(e / 6.112)) in °C, with the vapour pressure e in hPa. Near saturation the dew point lies about 1 °C below the air temperature for every 5 % of relative humidity below 100 %."
+    },
+    "saturation-vapour-pressure": {
+      "term": "Saturation vapour pressure",
+      "l2": "The highest pressure that water vapour can reach at a given temperature before it starts to condense. The warmer it is, the higher this limit: warm air can contain much more vapour than cold air.",
+      "l3": "The pressure of water vapour in equilibrium with a flat surface of pure water or ice. It depends on temperature alone, by the Clausius–Clapeyron equation d(ln E)/dT = L / (R T²), with L the latent heat of vaporisation and R the gas constant of water vapour. The Magnus formula E = 6.112 hPa × exp(17.62 T / (243.12 + T)), with T in °C, gives 6.1 hPa at 0 °C, 23.3 hPa at 20 °C and 42.3 hPa at 30 °C. Over ice it is lower than over supercooled water at the same temperature."
+    },
+    "condensation-nucleus": {
+      "term": "Condensation nucleus",
+      "l2": "A speck of dust, salt or smoke floating in the air, on which water vapour condenses into a droplet. Every cloud droplet began on one.",
+      "l3": "An aerosol particle on which water vapour condenses. Cloud condensation nuclei, those activated at the supersaturations of real clouds (below about 1 %), are typically 0.05 to 1 µm across and consist of sea salt, sulphates, organic matter, dust or soot. Their number ranges from about 100 per cm³ in clean ocean air to several thousand over land. Köhler theory gives the critical supersaturation of a particle from its size and solubility."
+    },
+    "adiabatic-cooling": {
+      "term": "Adiabatic cooling",
+      "l2": "The cooling of air that rises and expands without receiving heat from outside. The opposite happens in a bicycle pump: air that is squeezed warms up.",
+      "l3": "The fall in temperature of a gas that expands without exchanging heat with its surroundings: the work of expansion is taken from its internal energy. Rising unsaturated air cools at the dry adiabatic lapse rate of 9.8 °C per km, the acceleration of gravity divided by the specific heat of air. In saturated air the latent heat of condensation reduces the rate to about 4 °C per km in warm, moist air near the ground and about 6 °C per km in the middle troposphere."
+    },
+    "lifting-condensation-level": {
+      "term": "Lifting condensation level",
+      "l2": "The height at which rising air has cooled enough for its vapour to start condensing. You can see it as the flat base of the heap clouds on a summer day.",
+      "l3": "The height at which a parcel of air lifted adiabatically from the surface becomes saturated; it marks the base of cumulus clouds. The temperature of the parcel falls by 9.8 °C per km and its dew point by about 1.8 °C per km, so the two meet at roughly 125 m for every degree between the temperature and the dew point at the surface, a rule due to James Espy. A difference of 8 °C puts the cloud base near 1,000 m."
+    },
+    "coalescence": {
+      "term": "Coalescence",
+      "l2": "The merging of two water drops into one bigger drop when they touch. Inside a cloud, falling drops grow by sweeping up smaller ones in their path.",
+      "l3": "The merging of drops that collide. A drop that falls faster than its neighbours sweeps out a volume of cloud and collects a fraction of the droplets in it, the collection efficiency, which is negligible for collectors smaller than about 20 µm in radius and rises steeply above that size. Growth by collision and coalescence accelerates as the drop grows, and it is the only way rain forms in clouds warmer than 0 °C."
+    },
+    "bergeron-process": {
+      "term": "Bergeron process",
+      "l2": "The growth of ice crystals in a cloud at the expense of the water droplets around them. The crystals become snowflakes, and if they melt on the way down, they reach the ground as rain.",
+      "l3": "The growth of ice crystals by deposition of vapour in a mixed cloud while the supercooled droplets around them evaporate (Wegener 1911, Bergeron 1935, Findeisen 1938). It works because the saturation vapour pressure over ice is lower than over liquid water: by 9 % at −10 °C and 18 % at −20 °C, with the largest absolute difference near −12 °C. Most rain over the continents outside the tropics starts this way."
+    },
+    "supercooled-water": {
+      "term": "Supercooled water",
+      "l2": "Liquid water that is colder than 0 °C and has still not frozen. Cloud droplets often stay liquid far below freezing, and they freeze the moment they touch ice or the wing of an aircraft.",
+      "l3": "Liquid water below its melting point. Freezing must start from an ice embryo, and a small, pure droplet seldom contains one, so cloud droplets commonly stay liquid at −15 or −20 °C and freeze of their own accord only near −38 °C (homogeneous freezing). At higher temperatures freezing needs an ice-nucleating particle, and such particles are rare: about one per litre of air at −20 °C."
+    },
+    "terminal-velocity": {
+      "term": "Terminal velocity",
+      "l2": "The steady speed a falling object reaches when the drag of the air balances its weight. A cloud droplet sinks at about 1 cm per second, a large raindrop falls at about 9 m per second.",
+      "l3": "The constant speed at which the drag on a falling body equals its weight less its buoyancy. For droplets up to about 60 µm across, Stokes' law gives v = 2 r² g ρ / (9 η), about 1.2 cm/s at a radius of 10 µm. For raindrops the fit v = 9.65 − 10.3 × exp(−0.6 D), in m/s with D in mm, reproduces the measured values, which level off near 9 m/s at 5 mm because large drops flatten."
+    },
+    "latent-heat": {
+      "term": "Latent heat",
+      "l2": "The heat that water takes in when it evaporates or melts, and gives back when it condenses or freezes, without changing its temperature. It is why sweat cools your skin.",
+      "l3": "The heat absorbed or released in a change of phase at constant temperature. For water: 2.50 MJ/kg for vaporisation at 0 °C (2.26 MJ/kg at 100 °C), 0.334 MJ/kg for fusion and their sum, 2.83 MJ/kg, for sublimation. Evaporation at the surface followed by condensation in clouds carries about 80 W/m² from the Earth's surface into the atmosphere, on the global average."
+    },
+    "rain-shadow": {
+      "term": "Rain shadow",
+      "l2": "The dry region on the side of a mountain range that faces away from the wind. The air has dropped its rain while climbing the other side.",
+      "l3": "The region of reduced precipitation in the lee of a mountain barrier. Air forced up the windward slope cools, condenses and rains out; descending on the lee side it warms at the dry adiabatic rate of 9.8 °C per km, and its relative humidity falls. The steppe of Patagonia east of the Andes and the Great Basin east of the Sierra Nevada are examples."
+    },
+    "groundwater": {
+      "term": "Groundwater",
+      "l2": "Water that has soaked into the ground and fills the gaps in soil and rock. It feeds springs and wells, and it can stay underground for thousands of years.",
+      "l3": "Water in the saturated zone below the water table, where it fills the pores and fractures of the rock. At about 23 million km³, of which about 10.5 million km³ are fresh, it is by far the largest store of liquid fresh water. It moves at speeds between metres per day and metres per year, and most groundwater deeper than 250 m is more than 12,000 years old."
+    },
+    "runoff": {
+      "term": "Runoff",
+      "l2": "The part of rain and melted snow that flows over or through the ground into streams and rivers, and in the end into the sea.",
+      "l3": "The part of the precipitation on land that is not returned to the air by evapotranspiration and reaches the sea through rivers and groundwater: between 36,000 and 46,000 km³ a year by different estimates, about a third of the precipitation on land. The Amazon alone carries about a sixth of it."
+    },
+    "updraft": {
+      "term": "Updraft",
+      "l2": "A current of rising air. Weak ones keep cloud droplets floating; in a thundercloud they are strong enough to hold up hailstones.",
+      "l3": "A rising current of air. Vertical speeds are centimetres per second in layer clouds, 1 to 5 m/s in fair-weather cumulus and 10 to 50 m/s in the cores of severe thunderstorms. A particle stays aloft where the updraft exceeds its terminal velocity: a hailstone 5 cm across needs about 30 m/s."
+    },
+    "radar-reflectivity": {
+      "term": "Radar reflectivity",
+      "l2": "A measure of how strongly raindrops, snow or hail send a radar signal back. The colours of a weather-radar map show it: the stronger the echo, the heavier the rain.",
+      "l3": "The radar reflectivity factor Z is the sum of the sixth powers of the diameters of the drops in a unit volume, Z = Σ D⁶ in mm⁶/m³, valid while the drops are much smaller than the wavelength (Rayleigh scattering). It is quoted in decibels, dBZ = 10 log₁₀ Z. The Marshall–Palmer relation Z = 200 R^1.6 turns it into a rain rate R in mm/h: 23 dBZ for 1 mm/h, 39 dBZ for 10 mm/h and 55 dBZ for 100 mm/h."
+    },
+    "residence-time": {
+      "term": "Residence time",
+      "l2": "The average time that water stays in one part of the water cycle before it moves on: about nine days in the air, a few weeks in a river and thousands of years in the ocean.",
+      "l3": "The mean time a molecule spends in a reservoir that is in steady state: the stock divided by the flow through it, τ = M / F. For water in the atmosphere, 12,900 km³ divided by 505,000 km³ a year gives about 9 days; for the oceans, 1.34 × 10⁹ km³ divided by 434,000 km³ a year gives about 3,100 years. It is the mean of a broad, skewed distribution, not the lifetime of every molecule."
     }
   }
 }

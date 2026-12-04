@@ -1,0 +1,50 @@
+{
+  "note": "Third-party files used by level 3 of this topic (the photographic Earth of the steps \"budget\" and \"open\"). All are NASA works in the public domain (not subject to copyright in the United States; NASA asks for a credit line). Each file was resized and re-encoded as JPEG; nothing else was changed. The files are copies of those in topics/day-and-night/media/.",
+  "files": [
+    {
+      "file": "earth-day-4k.jpg",
+      "shows": "Earth by day, September, land surface with topography and ocean depth",
+      "origin": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/september/world.topo.bathy.200409.3x5400x2700.jpg",
+      "page": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/",
+      "author": "NASA Earth Observatory, Blue Marble Next Generation (Reto Stöckli, NASA Goddard Space Flight Center)",
+      "licence": "Public domain (NASA)",
+      "retrieved": "2026-12-03",
+      "changes": "Resized from 5400×2700 to 4096×2048, JPEG quality 89",
+      "source": "nasa-blue-marble"
+    },
+    {
+      "file": "earth-day-2k.jpg",
+      "shows": "The same image at half size, loaded first and used alone on weak devices",
+      "origin": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/september/world.topo.bathy.200409.3x5400x2700.jpg",
+      "page": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/",
+      "author": "NASA Earth Observatory, Blue Marble Next Generation (Reto Stöckli, NASA Goddard Space Flight Center)",
+      "licence": "Public domain (NASA)",
+      "retrieved": "2026-12-03",
+      "changes": "Resized from 5400×2700 to 2048×1024, JPEG quality 80",
+      "source": "nasa-blue-marble"
+    },
+    {
+      "file": "earth-night-2k.jpg",
+      "shows": "Earth at night, composite of city lights seen in 2016",
+      "origin": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_3km.jpg",
+      "page": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/",
+      "author": "NASA Earth Observatory, Black Marble 2016 (Joshua Stevens, using Suomi NPP VIIRS data from Miguel Román, NASA Goddard Space Flight Center)",
+      "licence": "Public domain (NASA)",
+      "retrieved": "2026-12-03",
+      "changes": "Resized from 13500×6750 to 2048×1024, JPEG quality 78",
+      "source": "nasa-black-marble"
+    },
+    {
+      "file": "earth-clouds-2k.jpg",
+      "shows": "Global cloud cover, composite from the Blue Marble 2002 collection",
+      "origin": "https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57747/cloud_combined_2048.jpg",
+      "page": "https://visibleearth.nasa.gov/images/57747/blue-marble-clouds",
+      "author": "NASA Goddard Space Flight Center, Blue Marble (image by Reto Stöckli; MODIS data)",
+      "licence": "Public domain (NASA)",
+      "retrieved": "2026-12-03",
+      "retrievedVia": "https://web.archive.org/web/20210217230404id_/https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57747/cloud_combined_2048.jpg (the NASA host did not answer on the retrieval date; this is the Internet Archive's unmodified copy of the same NASA file)",
+      "changes": "Re-encoded at 2048×1024, JPEG quality 72",
+      "source": "nasa-blue-marble"
+    }
+  ]
+}
