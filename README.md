@@ -8,7 +8,7 @@ An interactive 3D encyclopedia for children, teenagers and adults. Every topic a
 | 2 · Explorer | ages 7–15 | an illustrated textbook: clean models on a stand, Labels, things to try |
 | 3 · In depth | 16 and up | a cinematic exhibit that is physically right: real imagery, numbers, derivations, history, sources |
 
-This repository is version 2, written from scratch in English. It holds the foundation (core, tools, three languages), one Complete topic, `day-and-night`, and the catalogue of 25 categories whose other 100 topics are announced as "coming soon".
+This repository is version 2, written from scratch in English. It holds the foundation (core, tools, three languages), two Complete topics, `day-and-night` and `rain`, and the catalogue of 25 categories whose other 99 topics are announced as "coming soon".
 
 The product brief is `docs/proposal/why-v2-proposal.md`; the three decisions that are hard to reverse are in `docs/adr/`; the vocabulary of the project is `CONTEXT.md`; conventions for people and agents who write code here are in `CLAUDE.md`.
 
@@ -30,6 +30,8 @@ The language comes from the address, then from the reader's earlier choice, then
 For each of the three levels: Steps (title, text, scene, alt text), Labels in the scene, a Deep dive per step and an article (at level 1 the Parent guide), SVG figures, a Quiz, Narration; at levels 2 and 3 Simulations (controls that change the scene); Glossary terms, Sources with citations, Related topics. The full list is section 8 of the proposal, and `node tools/check.mjs` enforces what can be checked statically.
 
 `day-and-night` in numbers: 6 + 7 + 8 steps, 3 + 5 + 5 quiz questions, 8 figures, 25 Glossary terms, six Simulations (turn the Earth; the 24-hour dial; the world map of time zones; latitude and date; the sinking Sun and the three twilights; a Foucault pendulum at any latitude).
+
+`rain` ("Where does rain come from?") in numbers: 6 + 7 + 9 steps, 3 + 5 + 5 quiz questions, 9 figures, 23 Glossary terms, 50 Sources, eight Simulations (fill the cloud until it rains; evaporation by temperature; rain, snow or hail by the temperature at the ground and the kind of cloud; mountains, wind and the rain shadow; a sealed jar of air cooled to its dew point; lifted air and the height of the cloud base; the size, shape and fall speed of a drop; rain gauge and radar by rain rate).
 
 ## Layout
 
@@ -93,6 +95,8 @@ node tools/i18n.mjs record sk topics/day-and-night.json findings.json --apply
 
 How it was done for Slovak and German (2026-12-03): three translators per language worked from an agreed vocabulary (terms, names of the levels, form of address per level, number formats); six fresh instances that had never seen the English translated everything back and listed what struck them as native readers; six reviewers compared all 695 pairs per language and examined those remarks. Result: 14 corrections in Slovak, 15 in German, and three corrections of the English itself, all recorded in the safeguard files.
 
+The topic `rain` went the same way on 2026-12-04 (473 keys of the topic file, 69 new keys of the Glossary, the topic's line in the catalogue and the reworded `catalogue.growing`): three translators, three back-translators and three reviewers per language. Result: 20 corrections in the Slovak topic file and 3 in the Glossary, 24 and 2 in German, and twelve corrections of the English (eight found by the translators before the import, four by the reviewers). `record` replaces the whole record of a file, so the findings of 2026-12-03 for `ui.json`, `catalogue.json` and `glossary.json` were carried over into the new records, marked with their date.
+
 ### Adding a language
 
 1. An entry in `content/languages.json` and a directory `content/<code>/` with `lang.json` (copy another language's and adapt: locale, voices, fonts and subsets that cover the script, pronunciation, typography).
@@ -113,6 +117,7 @@ Everything that was not written for this project is listed with origin, author, 
 - `vendor/credits.json`: Three.js 0.187.0 (MIT), the module build and the add-ons in use, copied unchanged from the npm package.
 - `fonts/fonts.json`: Baloo 2, Nunito, Inter, Source Serif 4 and Fraunces (SIL Open Font License 1.1), variable fonts copied unchanged from the `@fontsource-variable` npm packages; subsets latin, latin-ext and, for Inter and Source Serif 4, greek.
 - `topics/day-and-night/media/credits.json`: NASA imagery in the public domain, used at level 3 only: Blue Marble Next Generation (day), Black Marble 2016 (night lights), Blue Marble clouds, and a Moon map; resized and re-encoded, 2.7 MB in all. The reader's Sources view shows the credit lines.
+- `topics/rain/media/credits.json`: the same NASA Earth maps (day in 2k and 4k, night lights in 2k, clouds), copied unchanged from `day-and-night` because a topic reads media only from its own directory; 2.1 MB.
 
 Levels 1 and 2 are entirely procedural.
 
@@ -124,4 +129,4 @@ Narration uses a Recording when one exists for exactly the text shown, and other
 
 ## Status
 
-Done: foundation, the pilot topic at three levels, English, Slovak and German with the safeguard, the catalogue page with search. Known gaps and rough edges are listed in the hand-over report of the build; the next phases of the proposal are Recordings, a Glossary page, and the remaining topics.
+Done: foundation, two Complete topics at three levels (`day-and-night`, the pilot, and `rain`), English, Slovak and German with the safeguard, the catalogue page with search. Known gaps and rough edges are listed in the hand-over report of the build; the next phases of the proposal are Recordings, a Glossary page, and the remaining topics.

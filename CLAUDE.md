@@ -57,14 +57,14 @@ The levels of a topic are three different stories with different scenes and Asse
 |---|---|---|---|
 | Character | living picture book | illustrated textbook | cinematic, physically right |
 | Style | `MeshToonMaterial`, three soft tones, violet shadows, coloured outlines of constant pixel width (added after the build), fov 38 | matte `MeshStandardMaterial`, soft light, no outlines, fov 36 | PBR with procedural grain, environment map, bloom, ACES, grade and vignette (skipped when `L.stage.lowFx`), fov 34 |
-| Environments (`L.env(name)`) | `day`, `dusk`, `night`, `space` | `lab` (light studio), `dim` (dark studio lit by the exhibit's lamp), `day` | `space`, `hall` (dark exhibition hall), `dusk` |
+| Environments (`L.env(name)`) | `day`, `dusk`, `night`, `space` | `lab` (light studio), `dim` (dark studio lit by the exhibit's lamp), `day` | `space`, `hall` (dark exhibition hall), `dusk`, `day` (clear afternoon with haze, for landscapes measured in kilometres), `overcast` (grey light under rain cloud) |
 | Scene | characters with faces (`assets/l1/face.js`), analogy and motion, almost no Labels | a clean model on a white stand, didactic colours, many Labels | real imagery and numbers, Labels with a second line |
 | Interface | Baloo 2, cream, big round buttons | Nunito, white, calm | Inter, dark glass |
 | Texts | two or three short sentences, spoken to a child | about four sentences for ages 8–11 | a dense paragraph with numbers and mechanism |
 | Deep dive | Parent guide | lower-secondary material | derivations, history, open questions, citations |
 | Quiz | 2–3 `tap` questions answered in the picture | 4–5 `choice` questions | 5 questions incl. one `estimate` and one "what if" |
 
-Level 1 and 2 graphics are procedural. Photographs and other third-party media are allowed only at level 3, only public domain or CC0, at most about 5 MB per topic, each file recorded in `topics/<id>/media/credits.json`.
+Level 1 and 2 graphics are procedural. Photographs and other third-party media are allowed only at level 3, only public domain or CC0, at most about 5 MB per topic, each file recorded in `topics/<id>/media/credits.json`. `L.media(file)` reads only from the topic's own `media/`, so a topic that shows the photographic Earth carries its own copies of the maps and its own `credits.json` (`earthMedia(L, { moon: false, sharpNight: false })` in `assets/l3/earth.js` leaves out the Moon map and the 4k night map; `rain` does that).
 
 ## Scene files
 
@@ -119,6 +119,14 @@ export default function build(L) {            // may be async
 - An Asset animates itself with `L.anim`; expose live parameters as properties (`.speed`, `.angle`).
 - Level 3 must be right (sizes, ratios, physics); level 1 may exaggerate a shape, never a fact.
 
+What exists (the header comment of each file gives units, origin and options):
+
+| | Files and what they export |
+|---|---|
+| `assets/l1/` | `face.js` (`face`), `home.js` (`island, flowers, bush, tree, house, child, cloud, stars`), `sky-friends.js` (`sun, moon, earth, dayNightBadge`), `water-friends.js` (`drop` with a face and a bow, `cloudFriend` that fills and darkens, `twinkles, droplets, rainfall`), `seaside.js` (`seaside`: sea, beach, hill, stream and river on one island; `posies, bendyArrow`) |
+| `assets/l2/` | `tellurion.js`, `tellurion-marks.js`, `worldmap.js`, `garden.js`, `garden-sun.js` (day and night); `weather.js` (`cloud, vapour, rain, flowArrow, airStream, magnifier, softShadow`), `water-cycle.js` (`landBlock`: a cut block of country from the sea to the land behind the mountains, with soil, rock and groundwater on the cut face; `cottage, lighthouse, sailboat, drawWell`, and `SIZE, coastX, ridgeX`), `sky-column.js` (`airColumn` with a height staff, `thermal, dropletView, cutCloud` with `RAIN_CLOUD` and `THUNDER_CLOUD`, `precipitation, hailRide, hailSection`) |
+| `assets/l3/` | `earth.js` (`earthMedia, earth, moon, tide`), `sky.js`, `solar.js`, `lines.js`, `ground.js`, `ground-sky.js`, `ground-pendulum.js`; `weather-clouds.js` (volumetric clouds: a signed distance field baked on the CPU into a `Data3DTexture` and ray-marched; `cumulusField, cumulonimbusField, layerField, cloud`), `weather-land.js` (`landscape` from `plainsHeight` / `ridgeHeight`, `heightScale, flowArrow, curve, meadow, textSprite`), `weather-radar.js` (`rainGauge, rainStreaks, radarScan` and the Marshall–Palmer functions `mpSlope, dbzOf, shareAbove, dbzColour`), `micro-physics.js` (functions only: `saturationPressure, saturationPressureIce, vapourDensity, vapourPressure, dewPoint, sealedAir, terminalVelocity, shapeCoefficients, shapeRadius` …; the formulas and their sources are in its header), `drop.js` (`water()` and `wet()` materials, `thinFilm, fallingDrop, airflow, droplets, breakup`), `micro-air.js` (`vapour, aerosol, iceCrystal, motes`), `micro-bench.js` (`scaleBar, vessel, benchFloor, bokeh`) |
+
 ### Things learned the hard way
 
 - Lathe profiles run bottom to top, or the normals point inwards.
@@ -131,6 +139,11 @@ export default function build(L) {            // may be async
 - `parent.add(child)` returns the parent. `-(x) ** 2` is a syntax error.
 - Text never goes into a texture or a canvas except through content keys and the language's font (`fontReady`, `fontFamily` in `core/content.js`).
 - Longitude and latitude on a sphere: `latLon(lat, lon, r)` in `assets/shared/util.js` (longitude 0 at +X, east towards −Z, matching an equirectangular texture on `THREE.SphereGeometry`).
+- Numerals and units drawn into a canvas (`textSprite`, `scaleBar`) need the level's font first: `await fontReady('l3', 600)` in the builder, or the first frame shows a fallback font.
+- `L.stage.portrait` is also true in a wide window whose free part (between panel and Simulation dock) is taller than wide, for example at 1280 × 800 with a docked Simulation; choose the framing from the free part, not from the window (`topics/rain/l2-view.js`).
+- Clear water at level 3 is `water()` / `wet()` of `assets/l3/drop.js` (transmission is expensive: keep such objects few; `wet(L, mesh, pair)` swaps in a cheap stand-in while `L.stage.lowFx` is true). Volumetric clouds are baked once per shape; bake in the builder, never in `enter()`.
+- A scene whose things differ in size by orders of magnitude (cloud droplet 20 µm, raindrop 2 mm) shows a scale bar (`scaleBar`) and says in the step text when sizes or times are not to scale.
+- `check` cannot follow a content key that is computed at run time (`f.text(x, y, 'row' + i)`): it warns, and the keys must be looked at by hand.
 
 ## The two pages
 
@@ -142,7 +155,7 @@ export default function build(L) {            // may be async
 
 Theme colours are CSS variables set per level on `body[data-level]`; besides the obvious ones: `--line` (edges of form controls, 3:1 against the panel), `--term` (glossary underline), `--star-edge`, `--focus` and `--focus-halo` (the two-tone focus ring). Things the page offers other modules: `page.keepFocus(was, heading)` (focus survives re-rendering, otherwise it goes to the heading), `page.announce(text)` (the polite live region), `page.atQuestion(i)` (the quiz question in the address, `q=N`). DOM order is reading order: skip link, bar, settings, panel, stage, dock, step bar.
 
-**Catalogue page** (`index.html`, `core/catalogue-page.js`, `core/catalogue.css`). The page opens with the 25 categories from `catalogue.js` and their topics (no topic is open or featured on load); the level cards follow below. With `hero=1` in the address a hero is put on top that shows the first step of the first Complete topic at the chosen level, drawn live by a `Stage` (built only when visible, resting while scrolled away, a static panel without WebGL): `tools/cards.mjs` takes the level-card pictures from it; search over `content/<lang>/search.json` (`core/search.js`: diacritics-insensitive, topics, step titles and Glossary terms). A topic that is not complete shows "coming soon" and is not a link.
+**Catalogue page** (`index.html`, `core/catalogue-page.js`, `core/catalogue.css`). The page opens with the 25 categories from `catalogue.js` and their topics (no topic is open or featured on load); the level cards follow below. With `hero=1` in the address a hero is put on top that shows the first step of the first Complete topic at the chosen level, drawn live by a `Stage` (built only when visible, resting while scrolled away, a static panel without WebGL): `tools/cards.mjs` takes the level-card pictures from it; search over `content/<lang>/search.json` (`core/search.js`: diacritics-insensitive, topics, step titles and Glossary terms). A topic that is not complete shows "coming soon" and is not a link. The line under "Categories" (`catalogue.growing` in `ui.json`) takes `{n}`, the number of Complete topics counted from `catalogue.js`, as a plural; nothing in the texts needs editing when a topic is completed.
 
 ## Content
 
@@ -173,5 +186,5 @@ Theme colours are CSS variables set per level on `body[data-level]`; besides the
 ## Adding things
 
 - **A language:** an entry in `content/languages.json`, a directory `content/<code>/` with `lang.json` and translated files (`node tools/i18n.mjs`), then the translation safeguard, `node tools/search.mjs` and screenshots in that language (steps, figures, catalogue; desktop and phone). Agree a vocabulary first (terms of the Glossary, names of the levels, form of address per level, number format) and give it to every translator. No code changes.
-- **A topic:** `topics/<id>/` (topic.js, three scene files, figures, sources), `content/en/topics/<id>.json`, an entry in `catalogue.js` and `content/en/catalogue.json`; when it is a Complete topic (proposal, section 8) set `complete: true`.
-- After a change in `core/`, `styles/` or `assets/shared/`, take screenshots of all levels again; after a change of any text, run `node tools/search.mjs` and `node tools/check.mjs`.
+- **A topic:** `topics/<id>/` (topic.js, three scene files, figures, sources), `content/en/topics/<id>.json`, an entry in `catalogue.js` and `content/en/catalogue.json`; when it is a Complete topic (proposal, section 8) set `complete: true` and give it an `accent`. The two Complete topics, `day-and-night` and `rain`, are the models: read one of them at the level you are building before you start.
+- After a change in `core/`, `styles/` or `assets/shared/`, or in an Asset that another topic uses, take screenshots of all levels of every Complete topic again; after a change of any text, run `node tools/search.mjs` and `node tools/check.mjs`.
