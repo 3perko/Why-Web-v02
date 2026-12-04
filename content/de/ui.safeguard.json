@@ -1,18 +1,18 @@
 {
   "file": "ui.json",
   "language": "de",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "method": "back-translation by an independent LLM instance that did not see the English source, compared for meaning",
   "entries": 90,
   "findings": [
     {
       "key": "quiz.estimate.close",
-      "problem": "The English \"It is about {answer} {unit}\" works for any number, but the German hard-codes the plural verb \"Es sind etwa\": with an answer of 1 or a singular unit it reads \"Es sind etwa 1 Stunde\", which is ungrammatical. A number-neutral wording avoids this.",
+      "problem": "[2026-12-03] The English \"It is about {answer} {unit}\" works for any number, but the German hard-codes the plural verb \"Es sind etwa\": with an answer of 1 or a singular unit it reads \"Es sind etwa 1 Stunde\", which is ungrammatical. A number-neutral wording avoids this.",
       "fix": "Nah dran! Die Antwort: etwa {answer} {unit}."
     },
     {
       "key": "quiz.estimate.far",
-      "problem": "Same as quiz.estimate.close: the fixed plural verb \"Es sind etwa\" becomes ungrammatical when {answer} is 1 or {unit} is singular (\"Es sind etwa 1 Stunde\"), whereas the English \"It is about\" fits every number.",
+      "problem": "[2026-12-03] Same as quiz.estimate.close: the fixed plural verb \"Es sind etwa\" becomes ungrammatical when {answer} is 1 or {unit} is singular (\"Es sind etwa 1 Stunde\"), whereas the English \"It is about\" fits every number.",
       "fix": "Die Antwort: etwa {answer} {unit}."
     }
   ],
@@ -95,7 +95,7 @@
     "catalogue.chooseLevel": "0a1b296e177330",
     "catalogue.levelNote": "053d9cf859efbf",
     "catalogue.categories": "136cfb76151e46",
-    "catalogue.growing": "119489545a51d9",
+    "catalogue.growing": "07c63b51dafa0c",
     "catalogue.topicCount": "1a588b715c3294",
     "catalogue.open": "128bed1290b0fd",
     "catalogue.search.label": "07da089a34b16b",

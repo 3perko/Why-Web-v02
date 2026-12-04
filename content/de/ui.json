@@ -113,7 +113,7 @@
     "chooseLevel": "Wer liest?",
     "levelNote": "Die Stufe kannst du jederzeit wechseln, auf jeder Seite.",
     "categories": "Alle Themenbereiche",
-    "growing": "Die Enzyklopädie wächst. Ein Thema ist fertig, die anderen folgen.",
+    "growing": "Die Enzyklopädie wächst. {n, plural, one {Ein Thema ist fertig} =2 {Zwei Themen sind fertig} other {# Themen sind fertig}}, die anderen folgen.",
     "topicCount": "{n, plural, one {# Frage} other {# Fragen}}",
     "open": "Öffnen: {title}",
     "search": {

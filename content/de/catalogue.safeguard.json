@@ -1,9 +1,9 @@
 {
   "file": "catalogue.json",
   "language": "de",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "method": "back-translation by an independent LLM instance that did not see the English source, compared for meaning",
-  "entries": 152,
+  "entries": 153,
   "findings": [],
   "status": "passed",
   "fingerprints": {
@@ -69,6 +69,7 @@
     "topics.round-earth.title": "06a513072becfb",
     "topics.tides.title": "0b674e4d0e5e2a",
     "topics.rain.title": "19c73b974da4a5",
+    "topics.rain.short": "0f7c7e888ec74d",
     "topics.salty-sea.title": "18c17667627772",
     "topics.deep-sea.title": "193e15b96121f0",
     "topics.blue-sky.title": "149c1b7ca2ded3",

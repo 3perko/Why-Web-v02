@@ -1,0 +1,625 @@
+{
+  "title": "Woher kommt der Regen?",
+  "short": "Die Sonne hebt Wasser aus den Meeren als unsichtbaren Dampf in die Luft. Hoch oben in der Kälte sammelt es sich zu Wolken, und wenn die Tropfen schwer werden, fallen sie als Regen. Flüsse tragen das Wasser zurück ins Meer, und die Reise beginnt von vorn.",
+  "levels": {
+    "1": {
+      "steps": {
+        "sea": {
+          "title": "Ein kleines Tröpfchen im großen Meer",
+          "text": "Das ist ein kleines Tröpfchen Wasser. Es wohnt mit all seinen Freunden im großen blauen Meer. Schau mal, die Sonne winkt!",
+          "alt": "Eine kleine schwebende Insel, halb grünes Land und halb blaues Meer. Ein kleines Wassertröpfchen mit fröhlichem Gesicht und rosa Schleife schaukelt in den Wellen zwischen seinen kleineren Freunden, und die lächelnde Sonne winkt vom Himmel.",
+          "deep": "Die Szene zeigt eine kleine Insel, halb Land und halb Meer, ein Wassertröpfchen mit Gesicht und die Sonne, die vom Himmel winkt. Das sind die Figuren der ganzen Geschichte: das Meer, in dem das Wasser wartet, die Sonne, die es in Bewegung setzen wird, und ein Tröpfchen, dem Ihr Kind folgen kann.\n\nFragen Sie, bevor Sie weitergehen: „Wo hast du schon einmal ganz viel Wasser gesehen?“ Badewanne, Teich, Pfütze und Meer, alles zählt. Ein Kind zwischen drei und sechs Jahren kann sich nicht vorstellen, wie groß das Meer ist, und muss es auch nicht. „Mehr Wasser als in allen Badewannen der Welt“ genügt.\n\nViele Kinder glauben, dass der Regen am Himmel gemacht wird, jedes Mal neu. Dieser Schritt pflanzt ganz nebenbei den umgekehrten Gedanken: Der Regen beginnt hier unten, im Meer.\n\nZum Ausprobieren: Füllen Sie am Wasserhahn ein Glas und sagen Sie: „Dieses Wasser war einmal im Meer, und eines Tages wird es wieder dort sein.“"
+        },
+        "up": {
+          "title": "Hinauf in den Himmel",
+          "text": "Die Sonne macht das Meer schön warm. Das kleine Tröpfchen wird leicht wie eine Feder. Es schwebt hinauf, hoch in den Himmel! Jetzt ist es so winzig, dass niemand es sehen kann.",
+          "alt": "Ein Sonnenstrahl fällt auf das Meer. Das kleine Tröpfchen schwebt in die Luft hinauf und wird kleiner; weiter oben steigen winzige Glitzerpünktchen auf, wo andere Tröpfchen so klein geworden sind, dass man sie nicht mehr sieht.",
+          "deep": "Die Szene zeigt Sonnenschein auf dem Meer und das kleine Tröpfchen, das hinaufschwebt und schrumpft, bis nur noch Glitzerpünktchen übrig sind. Mit den Glitzerpünktchen zeichnen wir, was niemand sehen kann: Wasser, das in die Luft gegangen ist.\n\nDas ist der schwierigste der sechs Schritte. Kleine Kinder glauben, dass es das Wasser einer getrockneten Pfütze nicht mehr gibt. Dass es noch da ist, nur unsichtbar, ist ein großer Gedanke, und er muss nicht heute ankommen. Sagen Sie „Das Wasser ist in die Luft gestiegen“, nie „Das Wasser ist verschwunden“.\n\nEine Vereinfachung: Ein Tropfen fliegt nicht als Ganzes nach oben. Das Wasser verlässt das Meer in Teilchen, die viel zu klein sind, um sie zu sehen. Für ein kleines Kind kommt das schwebende Tröpfchen der Sache nahe genug.\n\nZum Ausprobieren: Malen Sie an einem warmen Tag mit klarem Wasser auf einen sonnigen Gehweg. Schauen Sie zu, wie das Bild verblasst, und fragen Sie: „Wo ist es hin?“"
+        },
+        "cloud": {
+          "title": "Aus Freunden wird eine Wolke",
+          "text": "Hoch oben ist es kalt. Brr! Die kleinen Tröpfchen kuscheln sich ganz eng aneinander. Und schau: Zusammen sind sie eine flauschige weiße Wolke.",
+          "alt": "Hoch am blauen Himmel fliegen winzige Tröpfchen von allen Seiten zusammen und schlüpfen in eine flauschige weiße Wolke mit fröhlichem Gesicht. Daneben lächelt die Sonne.",
+          "deep": "Die Szene zeigt winzige Tröpfchen, die hoch am Himmel zusammenfliegen und zu einer weißen Wolke mit Gesicht werden. Die Botschaft: Eine Wolke besteht aus Wasser. Sie ist eine riesige Schar von Tröpfchen, jedes für sich zu klein, um es zu sehen.\n\nFragen Sie zuerst: „Was glaubst du, woraus ist eine Wolke gemacht?“ Watte, Rauch und Zuckerwatte sind häufige Antworten, und vom Boden aus gesehen sind das vernünftige Vermutungen. Korrigieren Sie nicht zu schnell. Sagen Sie: „Ja, so sieht sie aus. In Wirklichkeit sind es ganz, ganz viele winzige Wassertröpfchen.“\n\nDass es hoch oben kalt ist, kann ein Kind gut annehmen, vor allem, wenn es schon einmal Schnee auf einem Berg gesehen hat. Warum sich die Tröpfchen in der Kälte sammeln, kann warten: „Sie kuscheln sich aneinander“ reicht.\n\nZum Ausprobieren: Hauchen Sie eine kalte Fensterscheibe an. Der Beschlag besteht aus winzigen Tröpfchen, wie eine Wolke, und er kam aus Luft, die leer aussah."
+        },
+        "rain": {
+          "title": "Die Wolke wird schwer",
+          "text": "Immer mehr Tröpfchen kommen zur Wolke. Sie wird groß, grau und schwer. Die Tropfen werden zu schwer zum Schweben. Plitsch, platsch, die Tropfen fallen herunter. Es regnet!",
+          "alt": "Eine große graue Wolke hängt über dem grünen Hügel, und dicke Regentropfen fallen aus ihr herab; die Blumen tanzen. Auf Knopfdruck fliegen weitere Tropfen vom Meer hinauf in die Wolke, bis es regnet.",
+          "deep": "Die Szene zeigt eine große graue Wolke über dem Hügel, fallende Regentropfen und tanzende Blumen. Der Knopf schickt weitere Tropfen vom Meer nach oben. Lassen Sie Ihr Kind drücken: Die Wolke wächst, wird grau, und dann regnet es, und Ihr Kind hat es regnen lassen.\n\nFragen Sie: „Warum fallen die Tropfen herunter?“ Die Antwort, auf die Sie warten, lautet: „Weil sie schwer geworden sind.“ Winzige Tropfen schweben, große fallen. Das ist das ganze Geheimnis des Regens, und ein kleines Kind kann es verstehen.\n\nZwei Bilder, von denen Sie Ihr Kind besser wegführen: Die Wolke platzt nicht, und sie hat keine Löcher. Nichts „hält“ die Tropfen fest wie ein Sack. Sie werden einfach zu schwer zum Schweben. Grau sieht die Wolke aus, weil sie dick ist und nur wenig Sonnenlicht hindurchkommt.[^metoffice-clouds]\n\nZum Ausprobieren: Fangen Sie beim nächsten Schauer Tropfen auf dunklem Papier auf und vergleichen Sie die Flecken."
+        },
+        "river": {
+          "title": "Den Fluss hinab, zurück ins Meer",
+          "text": "Der Regen gibt den Blumen und den Bäumen zu trinken. Die anderen Tröpfchen laufen in einen Bach. Der Bach fließt in einen Fluss, und der Fluss fließt den ganzen Weg nach Hause, bis ins Meer.",
+          "alt": "Auf den Hügel fällt Regen. Von einer Quelle läuft ein Bach hinab, wird auf der Wiese zum Fluss und fließt ins Meer; das kleine Tröpfchen und seine Freunde lassen sich vom Wasser mittragen.",
+          "deep": "Die Szene zeigt Regen auf dem Hügel und einen Bach, der an einer Quelle entspringt, zum Fluss wird und ins Meer fließt; das kleine Tröpfchen schwimmt mit. Der Regen hat zweierlei getan: Er hat den Pflanzen zu trinken gegeben, und er hat sich auf den Heimweg gemacht.\n\nFragen Sie: „Wohin läuft das Wasser, wenn der Regen aufhört?“ Kinder sagen oft, dass es versickert und dann weg ist. Verfolgen Sie es gemeinsam: vom Dach in die Regenrinne, am Bordstein entlang, in den Gully. Wasser fließt immer bergab, und das Meer ist der tiefste Ort von allen.\n\nEin Kind in diesem Alter folgt dem Wasser so weit, wie das Auge reicht. Dass jeder Fluss im Meer endet, muss es einfach glauben, und das ist in Ordnung. Das Wasser unter der Erde, das die Quelle speist, kann warten.\n\nZum Ausprobieren: Lassen Sie bei einem Spaziergang im Regen ein Blatt im Rinnstein oder in einem Bach schwimmen und gehen Sie ihm nach."
+        },
+        "remember": {
+          "title": "Das merken wir uns",
+          "text": "Regen ist Wasser auf einer Reise. Vom Meer hinauf, in eine Wolke, als Regen herunter und mit dem Fluss wieder zurück. So geht es rundherum, immer und immer wieder.",
+          "alt": "Die ganze Insel mit drei großen Pfeilen im Kreis: vom Meer hinauf zur Wolke, als Regen von der Wolke hinunter auf den Hügel und mit dem Fluss zurück ins Meer.",
+          "deep": "Die Szene zeigt die ganze Insel mit drei großen Pfeilen im Kreis: vom Meer hinauf zur Wolke, als Regen herunter und mit dem Fluss zurück. Das ist das Eine, was bleiben soll: Das Wasser läuft im Kreis. Es wird nie aufgebraucht, und es entsteht kein neues Wasser.\n\nLassen Sie Ihr Kind die Geschichte nacherzählen, mit dem Finger auf den Pfeilen. Durch das Erzählen bleibt sie haften. Wenn ein Teil fehlt, fragen Sie: „Und was ist dann passiert?“\n\nErwarten Sie nicht, dass der Kreis als Kreis verstanden wird. Die meisten kleinen Kinder merken sich eine Geschichte mit Anfang und Ende, und das „immer wieder“ kommt später. Das Quiz, das folgt, prüft nur drei Dinge: wer das Meer wärmt, woher der Regen fällt und wohin der Fluss fließt.\n\nZum Ausprobieren: Schauen Sie beim nächsten Regen aus dem Fenster und fragen Sie: „Wo waren diese Tropfen vorher?“ Jede Station der Reise ist eine richtige Antwort."
+        }
+      },
+      "strings": {
+        "moreDrops": "Mehr Tropfen!",
+        "rainHint": "Drück den Knopf und füll die Wolke."
+      },
+      "article": {
+        "title": "So erklären Sie einem kleinen Kind den Regen",
+        "lead": "Was Sie sagen können, wie Sie in der eigenen Küche Regen machen, und ehrliche Antworten auf die Fragen, die danach kommen.",
+        "body": "## Die Erklärung in drei Sätzen\n\nDie Sonne wärmt das Meer, und ein wenig Wasser steigt in die Luft auf, in Teilchen, die so winzig sind, dass niemand sie sehen kann. Hoch oben ist es kalt, und dort sammeln sich die winzigen Teilchen zu Tropfen und die Tropfen zu Wolken. Wenn die Tropfen groß und schwer werden, fallen sie als Regen, und die Flüsse tragen das Wasser zurück ins Meer.\n\n{{fig:drop-journey}}\n\n## Regen in der Küche\n\nSie brauchen einen Topf, ein wenig Wasser und einen Deckel oder einen großen Teller. Legen Sie den Deckel vorher zehn Minuten ins Gefrierfach.\n\n> **Diesen Versuch machen Sie selbst.** Heißes Wasser und Dampf können verbrühen. Sie erwärmen das Wasser, und Sie halten den Deckel, mit einem Topfhandschuh. Ihr Kind schaut aus einem Schritt Abstand zu und beugt sich nie über den Topf.\n\n1. Erwärmen Sie das Wasser, bis es leicht dampft, und schalten Sie dann den Herd aus: „Das ist das Meer, und die Sonne hat es gewärmt.“\n2. Halten Sie den kalten Deckel eine Handbreit über den Topf und neigen Sie ihn ein wenig: „Hoch oben am Himmel ist es kalt, so wie dieser Deckel.“\n3. Beobachten Sie die Unterseite. Sie beschlägt, der Beschlag sammelt sich zu Tropfen, und die Tropfen laufen zum tieferen Rand: „Da wächst eine Wolke.“\n4. Warten Sie. Wenn ein Tropfen schwer genug ist, lässt er los und fällt: „Es regnet!“\n\n{{fig:kitchen-rain}}\n\nFragen Sie dann: „Wir haben kein Wasser auf den Deckel getan. Woher kommen also diese Tropfen?“ Sie sind aus dem Topf durch die Luft aufgestiegen, und niemand hat sie unterwegs gesehen.\n\n## Zwei Versuche ganz ohne Hitze\n\n**Ein Handabdruck.** Tauchen Sie an einem sonnigen Tag eine Hand ins Wasser und drücken Sie sie auf eine warme Gehwegplatte oder eine Mauer. Schauen Sie zu, wie der Abdruck schrumpft und verschwindet, und fragen Sie, wohin das Wasser gegangen ist. Eine Pfütze zeigt dasselbe, nur langsamer: Zeichnen Sie ihren Rand mit Kreide nach und kommen Sie jede Stunde wieder.\n\n**Eine Untertasse auf der Fensterbank.** Füllen Sie eine Untertasse mit Wasser, stellen Sie sie in die Sonne und markieren Sie jeden Morgen den Wasserstand mit einem Stift. Niemand trinkt daraus, und trotzdem ist es jeden Tag weniger. Stellen Sie eine zweite Untertasse an einen kühlen, schattigen Platz. Sie verliert ihr Wasser langsamer, und das zeigt, wer das Wasser nach oben hebt: die Wärme der Sonne.\n\n## Die Fragen, die danach kommen\n\n### Wohin geht das Wasser, wenn eine Pfütze trocknet?\n\nIn die Luft. Das Wasser zerfällt in Teilchen, die viel zu klein sind, um sie zu sehen, und sie schweben davon. Ein Teil der Pfütze versickert außerdem im Boden. Nichts davon ist weg: Es ist nur woanders.\n\n### Woraus bestehen Wolken?\n\nAus Wasser und aus nichts anderem, was Ihnen auffallen würde. Eine Wolke ist eine riesige Schar von Tropfen, die so klein sind, dass sie in der Luft schweben. Sie ist keine Watte, und sie ist kein Rauch.\n\n### Ist Nebel eine Wolke?\n\nJa. Nebel ist eine Wolke, die auf dem Boden liegt.[^metoffice-fog] An einem nebligen Morgen können Sie Ihrem Kind ganz wahrheitsgemäß sagen: „Heute gehen wir mitten durch eine Wolke.“\n\n### Warum sind Regenwolken grau?\n\nEine Wolke ist weiß, weil ihre Tropfen das Sonnenlicht in alle Richtungen werfen. Eine Regenwolke ist dick, und ihre Tropfen sind größer. Deshalb kommt nur sehr wenig Licht bis zu ihrer Unterseite durch, und von unten blicken wir auf ihre Schattenseite.[^metoffice-clouds] Für ein Kind: „Die Wolke ist so dick, dass der Sonnenschein nicht durchkommt.“ Aus einem Flugzeug von oben gesehen ist dieselbe Wolke strahlend weiß.\n\n### Platzt eine Wolke? Hat sie Löcher?\n\nWeder noch. Eine Wolke ist kein Sack voll Wasser, und nichts muss kaputtgehen. In ihrem Inneren stoßen die winzigen Tropfen zusammen und verbinden sich, bis sie zu schwer zum Schweben sind.\n\n### Warum schmeckt Regen nicht salzig, wenn er doch aus dem Meer kommt?\n\nWeil nur das Wasser aufsteigt. Das Salz bleibt im Meer zurück. Das können Sie zeigen: Rühren Sie Salz in eine Untertasse mit Wasser und lassen Sie sie auf der Fensterbank trocknen. Das Wasser geht fort, und das Salz ist noch da, als weiße Kruste.\n\n### Regnet es überall?\n\nFast überall, aber nicht überall gleich viel. An manchen Orten regnet es fast jeden Tag. In manchen Wüsten vergehen Jahre ohne einen einzigen Tropfen. Wo die Luft kalt genug ist, kommt das Wasser als Schnee herunter.\n\n### Wohin geht der Regen?\n\nEinen Teil trinken die Pflanzen. Ein Teil versickert im Boden. Der Rest läuft in Bäche, die Bäche in Flüsse und die Flüsse ins Meer. Auch das Wasser aus Ihrem Wasserhahn war einmal Regen.\n\n### Geht der Regen irgendwann aus?\n\nNein. Das Wasser wird nie aufgebraucht. Es läuft immer im Kreis, und das tat es schon lange vor den Dinosauriern. Die Tropfen, die auf Ihren Regenschirm fallen, waren schon viele, viele Male Regen.\n\n## Was Ihr Kind noch nicht wissen muss\n\nDie Erwachsenenwörter sind [[evaporation|Verdunstung]] für Wasser, das in die Luft aufsteigt, [[water-vapour|Wasserdampf]] für das unsichtbare Wasser in der Luft und [[condensation|Kondensation]] für Dampf, der sich zu Tropfen sammelt. Keines davon wird jetzt gebraucht. „Steigt auf“, „schwebt“ und „sammelt sich“ tragen die ganze Geschichte.\n\nDer schwierigste Gedanke ist, dass etwas da sein und trotzdem unsichtbar sein kann. Die meisten kleinen Kinder glauben, dass es das Wasser einer getrockneten Pfütze einfach nicht mehr gibt. Drängen Sie nicht. Jede Pfütze, jeder nasse Handabdruck und jedes beschlagene Fenster ist ein weiteres kleines Beweisstück, und aus vielen davon wächst der Gedanke.\n\nWolken aus Watte oder Rauch, Regen aus Löchern im Himmel, Wolken, die platzen wie Luftballons: Das sind die ersten Theorien eines Kindes, keine Fehler, über die Sie sich Sorgen machen müssten. Fragen Sie „Was glaubst du?“, bevor Sie erklären.\n\n## Was Sie sagen können und was besser nicht\n\n- Sagen Sie: „Das Wasser steigt in die Luft.“ Vermeiden Sie „Das Wasser verschwindet“ und „Das Wasser ist weg“.\n- Sagen Sie: „Die Sonne wärmt das Meer.“ Vermeiden Sie „Die Sonne trinkt das Wasser“ und „Die Sonne saugt das Wasser auf“: Nichts zieht daran.\n- Sagen Sie: „Eine Wolke besteht aus winzigen Tropfen.“ Vermeiden Sie „Eine Wolke ist voll Wasser“ und „Die Wolke platzt“. Beides macht aus der Wolke einen Sack.\n- Der weiße „Dampf“ über einem Topf oder einem Wasserkocher ist schon eine kleine Wolke aus winzigen Tropfen. Der echte Dampf ist die klare Lücke direkt über dem Wasser, in der man gar nichts sieht."
+      },
+      "quiz": {
+        "who-warms": {
+          "q": "Wer wärmt das Meer, damit die Tröpfchen hinaufschweben können? Tipp drauf!",
+          "targets": {
+            "sun": "Die Sonne",
+            "cloud": "Die Wolke"
+          },
+          "right": "Ja! Die Sonne wärmt das Meer, und die Tröpfchen schweben hinauf.",
+          "wrong": "Das ist die Wolke. Sie bringt den Regen. Probier es noch einmal!"
+        },
+        "where-rain": {
+          "q": "Woher fällt der Regen? Tipp drauf!",
+          "targets": {
+            "cloud": "Die Wolke",
+            "sea": "Das Meer"
+          },
+          "right": "Ja! Der Regen fällt aus der Wolke.",
+          "wrong": "Das ist das Meer. Dort beginnen die Tröpfchen ihre Reise. Probier es noch einmal!"
+        },
+        "where-home": {
+          "q": "Wohin trägt der Fluss die Tröpfchen? Tipp drauf!",
+          "targets": {
+            "sea": "Das Meer",
+            "hill": "Der Hügel"
+          },
+          "right": "Ja! Der Fluss trägt die Tröpfchen zurück nach Hause ins Meer.",
+          "wrong": "Das ist der Hügel. Dort oben fängt der Fluss an. Probier es noch einmal!"
+        }
+      }
+    },
+    "2": {
+      "steps": {
+        "cycle": {
+          "title": "Das Wasser läuft im Kreis",
+          "text": "Der Regen, der heute auf dich fällt, ist schon viele Male gefallen. Wasser wird nie aufgebraucht: Es wandert in einem Kreis, der Wasserkreislauf heißt. Es steigt vom Meer in die Luft auf, bildet Wolken, fällt als Regen oder Schnee und fließt zurück ins Meer. Die Sonne treibt die ganze Reise an.",
+          "alt": "Ein Modell einer Landschaft auf einem weißen Sockel, an den Seiten aufgeschnitten: Meer, Küste mit einem Dorf, ein See, Flüsse und ein Gebirge mit trockenem Land dahinter. Oben scheint die Sonne, Wolken regnen sich über den Bergen ab. Vier Pfeile zeigen den Rundweg: vom Meer hinauf, hinüber zu den Wolken, als Regen herunter und einen Fluss entlang zurück ins Meer. Die Schnittfläche zeigt Boden, Gestein und blaues Grundwasser.",
+          "deep": "Ist es wirklich dasselbe Wasser? Ja. Die Erde hat ihr Wasser seit Milliarden von Jahren, und es kommt fast nichts hinzu und geht fast nichts verloren. Regen macht kein neues Wasser: Er bringt altes Wasser von einem Ort zum anderen, und der [[water-cycle|Wasserkreislauf]] ist der Weg, den es nimmt.\n\nDie Mengen sind bekannt. Jedes Jahr steigen etwa 500.000 km³ Wasser in die Luft auf, und genauso viel fällt als [[precipitation|Niederschlag]] wieder herunter.[^nasa-water-cycle] Gleichmäßig über die Erdkugel verteilt wäre das eine Schicht von etwa einem Meter Höhe. Die Luft enthält aber in jedem Augenblick nur genug für etwa 25 mm. Ihr Wasser wird also etwa 40-mal im Jahr ausgetauscht, und ein Wassermolekül bleibt nur etwa neun Tage in der Luft.\n\nAnderswo dauern die Aufenthalte viel länger: Tage oder Wochen in einem Fluss, Jahre in einem See, Jahrtausende in der Tiefsee oder in einem Eisschild. Der Kreislauf ist in der Luft schnell und fast überall sonst langsam.\n\nRechne selbst nach: Etwa 1.000 mm Regen im Jahr kommen aus einem Vorrat von 25 mm. Wie oft im Jahr muss der Vorrat aufgefüllt werden, und wie viele Tage reicht eine Füllung?\n\nEin häufiger Irrtum ist das Bild von einer einzigen sauberen Schleife vom Meer zum Land und zurück. In Wirklichkeit fällt der meiste Regen direkt wieder ins Meer. Ein Tropfen kann viele Runden drehen, bevor er auf einem Kontinent landet."
+        },
+        "evaporation": {
+          "title": "Die Sonne hebt Wasser in die Luft",
+          "text": "Wenn die Sonne Wasser erwärmt, entweichen winzige Teilchen davon in die Luft: als Wasserdampf, ein Gas, das du nicht sehen kannst. Das ist die Verdunstung. So verschwindet eine Pfütze, und so trocknet die Wäsche. Auch Pflanzen geben über ihre Blätter Dampf ab. Bewege den Regler: Je wärmer es ist, desto schneller verdunstet das Wasser.",
+          "alt": "Dieselbe Landschaft. Weiße Punkte steigen vom Meer, vom See und vom Wald auf; eine Beschriftung sagt, dass Wasserdampf unsichtbar ist und nur als Punkte dargestellt wird. Ein Regler stellt die Lufttemperatur von 0 bis 35 °C ein: Je wärmer es ist, desto größer ist die Sonne und desto mehr Punkte steigen auf. Anzeigen nennen als Beispiel, wie viele Millimeter Wasser an einem Tag aufsteigen und wie lange sich eine Pfütze hält.",
+          "deep": "Wasser besteht aus Molekülen, Teilchen, die viel zu klein sind, um sie zu sehen, und sie sind ständig in Bewegung. An der Oberfläche reißen sich die schnellsten los und fliegen in die Luft davon: Das ist [[evaporation|Verdunstung]]. Wärme macht sie schneller, also entkommen mehr. Wind hilft, weil er die feuchte Luft wegfegt, und trockene Luft hilft ebenfalls. Bei einer [[relative-humidity|relativen Luftfeuchtigkeit]] von 100 % kehren genauso viele Moleküle ins Wasser zurück, wie aus ihm entweichen, und die Wäsche trocknet nicht.\n\nDie Zahlen in der Szene sind ein Beispiel für schwachen Wind und ziemlich feuchte Luft: etwa 2 mm Wasser am Tag bei 10 °C, 4 mm bei 20 °C und 8 mm bei 30 °C. Über ein ganzes Jahr verliert das Meer eine Schicht von mehr als einem Meter Dicke.\n\nEtwa neun Zehntel des Dampfes in der Luft stammen aus Meeren, Seen und Flüssen. Der größte Teil des Rests kommt von Pflanzen, die Wasser mit ihren Wurzeln aufnehmen und über ihre Blätter wieder abgeben: [[transpiration|Transpiration]].[^nasa-water-cycle]\n\nZwei häufige Irrtümer. Wasser muss nicht kochen, um zu verdunsten: Eine Pfütze trocknet auch bei 5 °C, nur langsam. Und der weiße Nebel über einem Kochtopf ist kein [[water-vapour|Wasserdampf]]. Dampf ist unsichtbar, und der Nebel besteht aus Tröpfchen, die schon wieder flüssig geworden sind.\n\nProbier es aus: Binde in der Sonne einen durchsichtigen Plastikbeutel über einen Zweig mit Blättern und schau nach ein paar Stunden hinein."
+        },
+        "cloud": {
+          "title": "Wie eine Wolke entsteht",
+          "text": "Warme Luft steigt auf, und je höher sie kommt, desto kälter wird sie: etwa 6 °C kälter mit jedem Kilometer. Wenn Luft genug abkühlt, muss ein Teil ihres Dampfes wieder zu flüssigem Wasser werden. Das ist die Kondensation. Das Wasser sammelt sich an Staubkörnchen zu Tröpfchen, die so klein sind, dass sie schweben. Milliarden davon zusammen sehen wir als Wolke.",
+          "alt": "Ein kleines rundes Stück Land mit einer hohen Messlatte daneben. Markierungen an der Latte: 20 °C am Boden, 14 °C in 1 km Höhe, 8 °C in 2 km, 2 °C in 3 km. Neben einem orangefarbenen Pfeil steigt eine Blase warmer Luft auf. In 2 km Höhe beginnt eine Wolke mit flacher Unterseite. Eine Lupe zeigt das Innere der Wolke: Wassertröpfchen, jedes um ein Staubkörnchen herum.",
+          "deep": "Warum ist es weiter oben kälter? Die Luft in Bodennähe wird vom Gewicht der ganzen Luft über ihr zusammengedrückt. Wenn Luft aufsteigt, sinkt der Druck um sie herum, und sie dehnt sich aus. Das Ausdehnen kostet Energie, und die Luft bezahlt mit ihrer eigenen Wärme. Eine Fahrradpumpe zeigt das Gegenteil: Zusammengedrückte Luft wird warm. Die 6 °C pro Kilometer in der Szene sind ein runder Durchschnittswert. Aufsteigende Luft, in der keine Wolke ist, kühlt um fast 10 °C pro Kilometer ab.\n\nKühlere Luft hat Platz für weniger Dampf. Die Temperatur, bei der sie voll ist, ist ihr [[dew-point|Taupunkt]], und darunter muss Dampf flüssig werden: [[condensation|Kondensation]]. Deshalb haben Wolken oft eine flache Unterseite: Sie zeigt die Höhe an, in der die aufsteigende Luft ihren Taupunkt erreicht.\n\nDampf braucht etwas, woran er sich absetzen kann: Körnchen aus Staub, Pollen, Rauch und Meersalz, die [[condensation-nucleus|Kondensationskerne]].[^ucar-clouds] Ein Tröpfchen misst etwa 0,02 mm und sinkt etwa 1 cm pro Sekunde, deshalb hält schon die sanfteste aufsteigende Luft es in der Schwebe. Nebel ist dasselbe am Boden.[^metoffice-fog]\n\nRechne selbst nach: Die Wolkenuntergrenze liegt für jedes Grad Unterschied zwischen der Lufttemperatur und dem Taupunkt am Boden etwa 125 m höher.[^lawrence-2005] Es sind 20 °C, und der Taupunkt liegt bei 12 °C. In welcher Höhe beginnen die Wolken?"
+        },
+        "falling": {
+          "title": "Regen, Schnee oder Hagel?",
+          "text": "Wolkentröpfchen sind viel zu klein, um zu fallen: Für einen einzigen Regentropfen braucht es etwa eine Million von ihnen. In der Wolke stoßen sie zusammen und verschmelzen, oder sie gefrieren zu Eiskristallen, die zu Schneeflocken heranwachsen. Wenn sie schwer genug sind, fallen sie. Ob sie als Regen oder als Schnee ankommen, hängt davon ab, wie kalt es auf dem Weg nach unten ist. Hagel braucht eine Gewitterwolke: Ihre aufsteigende Luft, der Aufwind, hält das Eis oben, während es wächst. Probiere beides aus.",
+          "alt": "Eine aufgeschnittene Wolke über einem kleinen Stück Land, neben einer 12 km hohen Messlatte. Eine blaue Linie markiert die Höhe, in der es 0 °C sind: Darüber gibt es Eiskristalle und Schneeflocken, darunter Tröpfchen und Regentropfen. Ein Regler stellt die Temperatur am Boden von −10 bis 30 °C ein; die Linie verschiebt sich, und unten kommt Regen, Schneeregen oder Schnee an. Eine zweite Wolke lässt sich auswählen, eine 11 km hohe Gewitterwolke: Orangefarbene Pfeile zeigen ihre aufsteigende Luft, ein Hagelkorn wird in ihr herumgewirbelt und wächst, und ein rundes Nebenbild zeigt das halbierte Korn mit seinen Eisschichten.",
+          "deep": "Ein Wolkentröpfchen misst etwa 0,02 mm, ein Regentropfen etwa 2 mm. Hundertmal so breit bedeutet 100 × 100 × 100-mal so viel Wasser: eine Million Tröpfchen für einen Tropfen. In warmen Wolken fallen die größeren Tröpfchen etwas schneller, holen die kleineren ein und verschlucken sie: [[coalescence|Koaleszenz]]. In kalten Wolken wachsen Eiskristalle zu Schneeflocken heran. Außerhalb der Tropen beginnt ein großer Teil des Regens als Eis oder Schnee, sogar im Sommer, und schmilzt auf dem Weg nach unten.[^nasa-gpm-faq]\n\nDie Luft unter der Wolke entscheidet also, was ankommt: Regen, wenn sie wärmer als 0 °C ist, Schnee, wenn es bis ganz unten friert, und dazwischen Schneeregen, halb geschmolzener Schnee mit Regen vermischt. Regentropfen sind 0,5 bis 6 mm groß.[^metoffice-rain] Sie sind nicht tränenförmig: Kleine sind rund, und große sind unten abgeflacht.\n\nHagel braucht eine Gewitterwolke, in der der [[updraft|Aufwind]] mit mehr als 100 km/h blasen kann. Die Szene zeigt ein Hagelkorn, das in der Wolke sauber im Kreis fliegt. Echte Körner sind weniger geordnet unterwegs, und ihre Schichten entstehen, während sie durch feuchtere und trockenere, kältere und wärmere Teile der Wolke fliegen.[^nssl-hail]\n\nRechne selbst nach: Am Boden sind es 12 °C, und die Luft wird mit jedem Kilometer etwa 6 °C kälter. In welcher Höhe beginnen die Schneeflocken zu schmelzen?"
+        },
+        "mountains": {
+          "title": "Warum es in den Bergen mehr regnet",
+          "text": "Wind vom Meer trägt feuchte Luft zu den Bergen. Die Luft muss aufsteigen und kühlt dabei ab, und auf der Seite, die dem Wind zugewandt ist, wird ihr Dampf zu Wolken und Regen. Bis die Luft auf der anderen Seite herunterkommt, hat sie viel von ihrem Wasser verloren, und das Land dort bleibt trocken. Diese trockene Seite heißt Regenschatten. Ändere den Wind und schau, wo der Regen fällt.",
+          "alt": "Die Landschaft mit Windpfeilen, die über sie hinwegziehen. Bei Wind vom Meer türmen sich Wolken auf, und Regen fällt auf die dem Meer zugewandte Seite der Berge, die grün ist, während das Land hinter den Bergen trocken und gelb ist. Bei Wind vom Land ist es umgekehrt, und insgesamt regnet es weniger. Ein Regler stellt die Windstärke ein. Anzeigen nennen Beispielwerte für den Regen auf beiden Seiten.",
+          "deep": "Regen, der fällt, weil Luft über hohes Gelände aufsteigen muss, heißt orografischer Regen, nach dem griechischen Wort für Berg.[^metoffice-rain] Die Luft kühlt beim Aufsteigen ab, und auf der dem Wind zugewandten Seite bilden sich Wolken und Regen.\n\nDass die Luft Wasser verliert, ist nur der halbe Grund, warum der [[rain-shadow|Regenschatten]] trocken ist. Auf dem Weg nach unten wird die Luft zusammengedrückt und erwärmt sich. Warme Luft hat Platz für mehr Dampf, also verdunsten die letzten Wolkentröpfchen, und der Himmel klart auf. Oft kommt die Luft wärmer an, als sie aufgebrochen ist, denn in der Wolke hat sie sich langsam abgekühlt, und in klarer Luft erwärmt sie sich schnell. In den Alpen heißt dieser warme, trockene Wind Föhn.[^metoffice-foehn]\n\nEin echtes Beispiel: Das Hoh-Tal auf der Pazifikseite der Olympic Mountains in den USA bekommt etwa 3.600 mm Regen im Jahr. Die Stadt Sequim hinter den Bergen bekommt etwa 410 mm.[^nps-olympic] Die Zahlen in der Szene sind ein Beispiel, kein echter Ort.\n\nRechne selbst nach: Wievielmal so viel Regen wie in Sequim fällt im Hoh-Tal? Nimm dann eine Weltkarte und suche nach Wüsten, die hinter Gebirgen liegen.\n\nEin häufiger Irrtum: „Wolken kommen nicht über Berge.“ Die Luft kommt sehr wohl hinüber. Sie lässt auf dem Weg nach oben viel von ihrem Wasser zurück."
+        },
+        "ground": {
+          "title": "Wohin das Wasser fließt",
+          "text": "Ein Teil des Regens läuft an der Oberfläche in Bäche und Flüsse. Ein Teil sickert in den Boden, wo ihn die Wurzeln trinken. Und ein Teil sinkt noch tiefer und füllt die Lücken im Gestein: Das ist das Grundwasser, das Quellen und Brunnen speist. Früher oder später erreicht fast alles davon das Meer. Die Reise kann in einem Fluss Tage dauern oder tief unter der Erde Tausende von Jahren.",
+          "alt": "Eine Nahansicht der vorderen Schnittfläche der Landschaft, während es regnet. Wasser läuft an der Oberfläche in einen Bach. Unter dem Gras liegt ein dünnes Band Boden mit Baumwurzeln, darunter Gestein voller Lücken: weiter oben hell und trocken, blau dort, wo Grundwasser die Lücken füllt. Ein Brunnen reicht bis ins Grundwasser hinab, eine Quelle tritt aus, wo es die Oberfläche erreicht, und kleine Pfeile zeigen, wie es zum Meer kriecht. Darunter liegt festes graues Gestein.",
+          "deep": "Ein Regentropfen, der landet, hat drei Wege. Er kann wieder verdunsten, oft auf dem Umweg über eine Pflanze. Er kann an der Oberfläche abfließen. Oder er kann in den Boden einsickern: Das nennt man Versickerung. Über alle Landflächen zusammen gehen etwa zwei Drittel des Regens und Schnees zurück in die Luft. Nur etwa ein Drittel erreicht als [[runoff|Abfluss]] das Meer.\n\n[[groundwater|Grundwasser]] ist kein unterirdischer See. Es ist Wasser in den Lücken zwischen Sand- und Kieskörnern und in den Rissen im Gestein, wie Wasser in einem Schwamm. Die Obergrenze der durchnässten Zone heißt Grundwasserspiegel. Ein Brunnen, der bis unter diesen Spiegel gegraben wird, füllt sich mit Wasser. Wo der Grundwasserspiegel die Oberfläche erreicht, entspringt eine Quelle. Grundwasser kriecht viel langsamer als jeder Fluss, und deshalb fließen Flüsse noch Wochen nach dem letzten Regen weiter: Sie werden von unten gespeist.\n\nEs gibt mehr davon, als du vielleicht denkst. Vom gesamten Süßwasser sind fast 70 % Eis und etwa 30 % Grundwasser. Das ist etwa hundertmal mehr, als alle Süßwasserseen und Flüsse zusammen enthalten.[^shiklomanov-1993]\n\nProbier es aus: Fülle ein Glas mit trockenem Sand und gieße aus einem Messbecher Wasser hinein, bis es die Oberkante des Sandes erreicht. Das Wasser, das du dafür gebraucht hast, füllt die Lücken zwischen den Körnern, oft etwa ein Drittel des Glases. Finde dann heraus, woher dein Leitungswasser kommt: aus einem Fluss, einem Stausee oder einem Brunnen?"
+        },
+        "remember": {
+          "title": "Das solltest du dir merken",
+          "text": "Die Sonne verwandelt Wasser in unsichtbaren Dampf. Aufsteigende Luft kühlt ab, und aus dem Dampf werden die winzigen Tröpfchen einer Wolke. Wenn Tröpfchen oder Eiskristalle schwer genug werden, fallen sie als Regen, Schnee oder Hagel. Flüsse und Grundwasser tragen das Wasser zurück ins Meer. Kein Wasser geht verloren, und keines entsteht neu: Es bleibt nur immer in Bewegung.",
+          "alt": "Noch einmal die ganze Landschaft, mit der Sonne, den Wolken, dem Regen über den Bergen und den vier Pfeilen des Wasserkreislaufs: Verdunstung, Kondensation, Regen und Schnee sowie Flüsse, die das Wasser zurück ins Meer tragen.",
+          "deep": "Die Schritte haben Namen, die du kennen solltest: [[evaporation|Verdunstung]], [[condensation|Kondensation]], [[precipitation|Niederschlag]] und Abfluss. Jeder hat einen Verwandten bei dir zu Hause. Wäsche, die auf der Leine trocknet, ist Verdunstung. Tropfen an einer kalten Flasche aus dem Kühlschrank sind Kondensation. Tau ist Kondensation, die keine Wolke braucht: Das kalte Gras kühlt die Luft direkt daneben unter ihren Taupunkt ab.\n\nDrei Dinge, an denen du dich selbst prüfen kannst. Eine Wolke ist kein Dampf, und sie ist nicht leicht: Eine kleine trägt etwa 500 Tonnen Wasser.[^usgs-cloud-weight] Regen wird als Höhe gemessen: Ein Millimeter ist ein Liter auf jedem Quadratmeter. Und die Sonne hebt das Wasser nach oben, während der Wind die Wolken nur weiterschiebt.\n\nWoher wissen wir, dass der Regen ausreicht, um die Flüsse zu füllen? Jemand hat nachgemessen. Um 1670 verglich Pierre Perrault den Regen und Schnee, die rund um die obere Seine fielen, mit dem Wasser im Fluss. Der Fluss führte nur etwa ein Sechstel davon.[^perrault-dsb]\n\nRechne selbst nach: Ein Dach von 100 m² steht in einer Stadt mit 600 mm Regen im Jahr. Wie viele Liter fallen in einem Jahr darauf? Schlag dann die Zahl für deinen eigenen Wohnort nach. Der trockenste Ort, an dem gemessen wird, Arica in Chile, bekommt weniger als 1 mm im Jahr, und der nasseste, Mawsynram in Indien, fast 12.000 mm.[^wmo-extremes]"
+        }
+      },
+      "labels": {
+        "sun": "Die Sonne\ntreibt den Kreislauf an",
+        "evaporation": "Verdunstung\nWasser wird zu Dampf",
+        "condensation": "Kondensation\nDampf wird zu Wolken",
+        "precipitation": "Regen und Schnee",
+        "runoff": "Flüsse tragen es zurück",
+        "sea": "Meer",
+        "groundwater": "Grundwasser",
+        "vapour": "Wasserdampf\nunsichtbar: hier als Punkte",
+        "fromSea": "Aus dem Meer",
+        "fromLake": "Aus Seen und Flüssen",
+        "fromLeaves": "Aus Pflanzenblättern",
+        "sunHeat": "Sonnenwärme",
+        "moistAir": "Feuchte Luft vom Meer",
+        "dryAir": "Trockenere Luft vom Land",
+        "wetSide": "Feuchte Seite\netwa {mm} mm pro Jahr",
+        "rainShadow": "Regenschatten\netwa {mm} mm pro Jahr",
+        "overland": "Abfluss\nüber den Boden in die Bäche",
+        "soil": "Boden\nhier trinken Wurzeln",
+        "waterTable": "Grundwasser\nfüllt die Lücken im Gestein",
+        "spring": "Quelle",
+        "well": "Brunnen",
+        "solidRock": "Festes Gestein\nlässt kein Wasser durch",
+        "toSea": "Zurück ins Meer",
+        "rainfall": "Regen",
+        "groundTemp": "Boden · {temp} °C",
+        "heightTemp": "{km} km Höhe · {temp} °C",
+        "risingAir": "Warme Luft steigt auf\nund kühlt dabei ab",
+        "cloudBase": "Wolkenuntergrenze\nab hier kondensiert der Dampf",
+        "cloudIs": "Wolke\nMilliarden Tröpfchen",
+        "dust": "Staubkörnchen",
+        "droplet": "Wolkentröpfchen\netwa 0,02 mm groß",
+        "vapourDots": "Wasserdampf",
+        "groundIs": "Boden · {temp}",
+        "zeroLevel": "0 °C",
+        "crystals": "Eiskristalle wachsen\nzu Schneeflocken",
+        "droplets": "Tröpfchen verschmelzen\neine Million pro Regentropfen",
+        "asRain": "Regen",
+        "asSleet": "Schneeregen",
+        "asSnow": "Schnee",
+        "updraft": "Aufwind\nbis über 100 km/h",
+        "hailstone": "Hagelkorn",
+        "hailLayers": "Halbiert\nklare und trübe Eisschichten",
+        "cloudTop": "Wolkenobergrenze\nin etwa 11 km Höhe"
+      },
+      "strings": {
+        "airTemperature": "Lufttemperatur",
+        "degrees": "{t} °C",
+        "evaporationRate": "Verdunstung aus dem Meer",
+        "mmPerDay": "etwa {mm} mm pro Tag",
+        "puddleGone": "Eine 1 cm tiefe Pfütze hält sich",
+        "aboutDays": "etwa {n, plural, one {# Tag} other {# Tage}}",
+        "windFrom": "Der Wind weht",
+        "windFromSea": "vom Meer",
+        "windFromLand": "vom Land",
+        "windStrength": "Windstärke",
+        "kmPerHour": "{v} km/h",
+        "rainSeaSide": "Regen auf der Meerseite",
+        "rainFarSide": "Regen hinter den Bergen",
+        "mmPerYear": "etwa {mm} mm pro Jahr",
+        "exampleNote": "Diese Zahlen",
+        "exampleOnly": "ein Beispiel, kein echter Ort",
+        "degreesBelow": "−{t} °C",
+        "cloudKind": "Wolkenart",
+        "rainCloud": "Regenwolke",
+        "thunderCloud": "Gewitterwolke",
+        "groundTemperature": "Temperatur am Boden",
+        "reachesGround": "Was am Boden ankommt",
+        "fallsRain": "Regen",
+        "fallsSleet": "Schneeregen: Regen und nasser Schnee",
+        "fallsSnow": "Schnee",
+        "fallsHailRain": "Hagel und Regen",
+        "fallsHailSleet": "Hagel und Schneeregen",
+        "fallsHailSnow": "Hagel und Schnee",
+        "zeroLevelAt": "Es sind 0 °C",
+        "kmUp": "in {km} km Höhe",
+        "frostAllTheWay": "oder kälter, bis ganz unten",
+        "hailReadout": "Hagelkorn",
+        "noHail": "keines: Der Aufwind ist zu schwach",
+        "hailTrip": "wächst · etwa {mm} mm groß",
+        "hailFalls": "zu schwer: fällt · etwa {mm} mm"
+      },
+      "article": {
+        "title": "Der Wasserkreislauf: Woher wir das wissen und was daraus folgt",
+        "lead": "Regen wirkt einfach, und doch waren die meisten Gelehrten vor 350 Jahren überzeugt, dass er niemals die Flüsse füllen könnte. Hier erfährst du, wie die Reise des Wassers vermessen wurde, wie viel Wasser es gibt und wo, und warum die eine Seite eines Gebirges ein Regenwald sein kann und die andere fast eine Wüste.",
+        "body": "## Die kurze Antwort\n\nDie Wärme der Sonne verwandelt Wasser aus Meeren, Seen, Böden und Blättern in [[water-vapour|Wasserdampf]], ein unsichtbares Gas: Das ist die [[evaporation|Verdunstung]]. Wo Luft aufsteigt, kühlt sie ab, und der Dampf wird wieder zu winzigen Tröpfchen: Durch [[condensation|Kondensation]] entstehen Wolken. Wenn Tröpfchen oder Eiskristalle schwer genug werden, fallen sie als [[precipitation|Niederschlag]]: Regen, Schnee oder Hagel. Flüsse und [[groundwater|Grundwasser]] tragen das Wasser zurück ins Meer. Die ganze Runde ist der [[water-cycle|Wasserkreislauf]].\n\n{{fig:water-cycle}}\n\n## Wie die Menschen es herausfanden\n\nZweitausend Jahre lang schien die naheliegende Antwort falsch zu sein. Regen fällt nur ab und zu, Flüsse aber fließen die ganze Zeit, also konnte der Regen doch unmöglich ausreichen. Aristoteles lehrte, dass Flusswasser im Inneren der Erde entsteht, wo Dampf in kalten Höhlen abkühlt. Spätere Gelehrte glaubten, dass Meerwasser durch verborgene Kanäle zu den Bergen fließt und unterwegs sein Salz verliert.[^barontini-2020]\n\nDann hat jemand nachgemessen. Von 1668 bis 1671 zeichnete der Franzose Pierre Perrault auf, wie viel Regen und Schnee auf das Land fiel, dessen Wasser in die obere Seine abfließt, und schätzte, wie viel Wasser der Fluss davontrug. Der Fluss brauchte nur etwa ein Sechstel dessen, was vom Himmel fiel.[^perrault-dsb] Sein Landsmann Edme Mariotte wiederholte die Arbeit sorgfältiger für die Seine bei Paris und fand wieder um ein Mehrfaches mehr Regen als Flusswasser.\n\nEine Frage blieb: Kann das Meer so viel liefern? 1687 erwärmte der englische Astronom Edmond Halley eine Schale Salzwasser auf die Temperatur eines Sommertags und wog, wie viel sie verlor. Hochgerechnet auf das Mittelmeer war der Verlust größer als alles Wasser, das seine Flüsse hineinbringen.[^halley-1687] Der Kreis war geschlossen.\n\n## Wie viel Wasser es gibt und wo\n\nDie Erde hat etwa 1,4 Milliarden km³ Wasser.[^shiklomanov-1993] Fast alles davon ist salzig.[^nasa-water-cycle]\n\n| Wo | Anteil am gesamten Wasser |\n| Ozeane | etwa 96,5 % |\n| Eiskappen, Gletscher und dauerhafter Schnee | etwa 1,7 % |\n| Grundwasser, Seen, Flüsse und Boden | etwa 1,7 % |\n| Die Luft | etwa 0,001 % |\n\nNur etwa 2,5 % des gesamten Wassers sind Süßwasser, und mehr als zwei Drittel davon sind gefroren.[^shiklomanov-1993] Die Luft enthält fast nichts: Fiele ihr ganzer Dampf auf einmal herab, würde er die Erdkugel etwa 25 mm hoch bedecken. Trotzdem wandern jedes Jahr fast 500.000 km³ durch die Luft, ihr Wasser wird also etwa 40-mal im Jahr ausgetauscht. Ein Wassermolekül, das das Meer verlässt, bleibt im Durchschnitt neun Tage in der Luft.\n\n## Eine Wolke wiegt Hunderte Tonnen\n\nEine kleine Schönwetterwolke, 1 km lang, breit und hoch, enthält in jedem Kubikmeter etwa ein halbes Gramm Wasser. Das sind eine Milliarde Kubikmeter, also etwa 500 Tonnen Wasser.[^usgs-cloud-weight] Sie schwebt, weil das Wasser auf Tröpfchen von etwa 0,02 mm Durchmesser verteilt ist, die mit rund 1 cm pro Sekunde durch die Luft sinken. Jeder [[updraft|Aufwind]], selbst ein sanfter, trägt sie schneller nach oben, als sie fallen. Und die Luft in diesem Kubikkilometer wiegt etwa eine Million Tonnen: Das Wasser ist nur eine kleine Zusatzlast.\n\n## Regen, Schnee, Schneeregen und Hagel\n\nFür einen einzigen Regentropfen braucht es etwa eine Million Wolkentröpfchen. In warmen Wolken stoßen Tröpfchen zusammen und verschmelzen, was [[coalescence|Koaleszenz]] heißt. In kalten Wolken wachsen Eiskristalle zu Schneeflocken heran. Außerhalb der Tropen beginnt ein großer Teil des Regens als Eis oder Schnee und schmilzt auf dem Weg nach unten.[^nasa-gpm-faq]\n\n{{fig:rain-snow-hail}}\n\nRegentropfen sind 0,5 bis 6 mm groß, und Regen aus kleineren Tropfen heißt Nieselregen.[^metoffice-rain] Schneeregen ist Schnee, der teilweise geschmolzen ist. Hagel braucht eine Gewitterwolke. Dort steigt die Luft schnell genug auf, um Eisklumpen in der Höhe zu halten, während Wasser an ihnen festfriert. Wasser, das sofort gefriert, schließt Luft ein und bildet trübes Eis, und Wasser, das langsam gefriert, bildet klares Eis, weshalb ein aufgeschnittenes Hagelkorn Schichten zeigt.[^nssl-hail] Wenn ein Korn für die aufsteigende Luft zu schwer ist, fällt es. Körner von 5 bis 10 cm kommen mit etwa 70 bis 115 km/h unten an.\n\n## Gebirge und Regenschatten\n\nGebirge machen Regen. Luft, die einen Hang hinaufgedrückt wird, kühlt ab und lässt ihr Wasser auf der Seite fallen, die dem Wind zugewandt ist. Wenn sie auf der anderen Seite absinkt, wird sie wärmer und trockener, und das Land dort liegt im [[rain-shadow|Regenschatten]].\n\n{{fig:rain-shadow}}\n\nIm Nordwesten der USA bekommt das Hoh-Tal auf der Pazifikseite der Olympic Mountains etwa 3.600 mm Regen im Jahr, und dort wächst ein Regenwald. Die Stadt Sequim, hinter den Bergen und weniger als 100 km entfernt, bekommt etwa 410 mm.[^nps-olympic] In Indien fangen die Westghats den Sommermonsun auf die gleiche Weise ab, und die Hochebene hinter ihnen bleibt viel trockener. Die Atacama-Wüste in Chile liegt hinter den Anden: Vom Regen, der von Osten kommt, schaffen es nur ein paar Tropfen über die Berge. Eine kalte Meeresströmung und absinkende Luft halten den Regen auch von der Meerseite fern.[^noaa-atacama] In den Alpen hat der trockene, warme Wind, der auf der Seite hinter den Bergen herabweht, einen eigenen Namen: Föhn.[^metoffice-foehn]\n\n## Rekorde\n\n| Rekord | Wo | Wie viel |\n| Nassester Ort im Durchschnitt | Mawsynram, Indien | 11.872 mm im Jahr |\n| Der meiste Regen in 12 Monaten | Cherrapunji, Indien, 1860–1861 | 26.470 mm |\n| Der meiste Regen in 24 Stunden | Foc-Foc, La Réunion, 1966 | 1.825 mm |\n| Der meiste Regen in einer Minute | Unionville, USA, 1956 | 31,2 mm |\n| Trockenster Ort im Durchschnitt | Arica, Chile | 0,76 mm im Jahr |\n| Schwerstes Hagelkorn | Gopalganj, Bangladesch, 1986 | 1,02 kg |\n\nAll diese Werte stammen aus dem Archiv der Extremwerte, das die Weltorganisation für Meteorologie führt.[^wmo-extremes] In Arica fiel einmal mehr als 14 Jahre lang kein Regen. Das breiteste Hagelkorn, das in den USA gemessen wurde, 20 cm im Durchmesser, fiel 2010 bei Vivian in South Dakota.[^nssl-hail]\n\n## Warum das wichtig ist\n\nEin Millimeter Regen ist ein Liter Wasser auf jedem Quadratmeter. Regen und Schnee sind der einzige Nachschub an Süßwasser auf dem Land: Sie füllen Flüsse, Seen, Böden und Grundwasser wieder auf, und alles, was wir trinken oder anbauen, hängt von ihnen ab. Wenn Regen schneller fällt, als der Boden ihn aufnehmen kann, lässt der [[runoff|Abfluss]] die Flüsse anschwellen, und sie treten über die Ufer. Wenn er monatelang ausbleibt, herrscht Dürre. Warme Luft kann mehr Dampf aufnehmen, etwa 7 % mehr für jedes Grad, deshalb werden in einer Welt, die sich erwärmt, die heftigsten Platzregen noch heftiger.\n\n## Häufige Verwechslungen\n\n- **„Wolken sind Wasserdampf.“** Dampf ist unsichtbar. Eine Wolke besteht aus flüssigen Tröpfchen oder Eiskristallen.\n- **„Wasser verdunstet nur, wenn es kocht.“** Wasser verdunstet bei jeder Temperatur. Eine Pfütze trocknet auch an einem kalten Tag, nur langsamer.\n- **„Eine Wolke ist ein Schwamm, der regnet, wenn er voll ist.“** Es gibt keinen Behälter. Regen beginnt, wenn Tröpfchen groß genug werden, um zu fallen.\n- **„Regentropfen haben die Form von Tränen.“** Kleine Tropfen sind rund. Größere sind unten abgeflacht, wie ein Burgerbrötchen.\n\n## Zum Ausprobieren\n\n### Ein Wasserkreislauf im Beutel\n\nGieße ein wenig Wasser in einen durchsichtigen Beutel mit Zip-Verschluss, verschließe ihn und klebe ihn an ein sonniges Fenster. Innerhalb von Stunden beschlägt die Innenseite, der Beschlag sammelt sich zu Tropfen, und die Tropfen laufen wieder nach unten. Nichts kommt hinein oder heraus: Dasselbe Wasser läuft im Kreis. Klebe einen zweiten Beutel an ein schattiges Fenster und vergleiche.\n\n### Ein Regenmesser\n\nStelle ein Glas mit geraden Wänden ins Freie, abseits von Mauern und Bäumen. Miss nach dem Regen mit einem Lineal, wie hoch das Wasser steht. Das ist die Regenmenge in Millimetern, und du kannst sie mit dem Wert vergleichen, den dein Wetterdienst meldet.\n\n### Finde den Taupunkt\n\nFülle eine glänzende Blechdose zur Hälfte mit Wasser und stelle ein Thermometer hinein. Gib nach und nach Eis dazu und rühre um. Lies die Temperatur in dem Moment ab, in dem die Dose außen beschlägt. Das ist der [[dew-point|Taupunkt]] der Luft in deinem Zimmer: die Temperatur, bei der ihr Dampf zu kondensieren beginnt."
+      },
+      "quiz": {
+        "cloud-made": {
+          "q": "Woraus besteht eine Wolke?",
+          "options": [
+            "Aus Rauch und Staub",
+            "Aus winzigen Wassertröpfchen oder Eiskristallen",
+            "Aus Wasserdampf, einem Gas"
+          ],
+          "explain": "Wasserdampf ist unsichtbar. Eine Wolke erscheint erst, wenn aus dem Dampf Milliarden winziger Tröpfchen oder Eiskristalle geworden sind, die in der Luft schweben."
+        },
+        "engine": {
+          "q": "Was treibt den Wasserkreislauf an?",
+          "options": [
+            "Die Wärme der Sonne",
+            "Der Wind",
+            "Die Gezeiten"
+          ],
+          "explain": "Die Wärme der Sonne lässt Wasser verdunsten und warme Luft aufsteigen. Der Wind trägt die Wolken nur weiter, und die Gezeiten bewegen Meerwasser, keinen Regen."
+        },
+        "rain-shadow": {
+          "q": "Der Wind weht vom Meer über ein Gebirge. Wo fällt der meiste Regen?",
+          "options": [
+            "Auf der Seite, die vom Wind abgewandt ist",
+            "Auf beiden Seiten gleich viel",
+            "Auf der Seite, die dem Wind zugewandt ist"
+          ],
+          "explain": "Auf der Seite, die dem Wind zugewandt ist, wird die Luft nach oben gedrückt. Dort kühlt sie ab und verliert ihr Wasser als Regen. Die andere Seite liegt im Regenschatten und bleibt trocken."
+        },
+        "hail": {
+          "q": "Warum fällt Hagel meist aus Gewitterwolken?",
+          "options": [
+            "Weil Gewitterwolken die kältesten Wolken sind",
+            "Weil ihre starken Aufwinde das Eis oben halten, während es wächst",
+            "Weil Blitze den Regen gefrieren lassen"
+          ],
+          "explain": "In einer Gewitterwolke schießt die Luft so schnell nach oben, dass sie Eisstücke in der Höhe hält. Tröpfchen aus sehr kaltem Wasser frieren an ihnen fest, Schicht um Schicht, bis das Hagelkorn zu schwer ist und nicht mehr gehalten wird."
+        },
+        "old-water": {
+          "q": "Wie alt ist das Wasser in deinem Glas?",
+          "options": [
+            "Es ist in der Wolke entstanden, aus der es gefallen ist",
+            "Ein paar Tage: so alt wie der letzte Regen",
+            "Milliarden Jahre: Dasselbe Wasser läuft immer im Kreis"
+          ],
+          "explain": "Fast alles Wasser auf der Erde ist seit Milliarden von Jahren hier. Es wechselt nur Ort und Form. Vielleicht hat einmal ein Dinosaurier das Wasser in deinem Glas getrunken."
+        }
+      }
+    },
+    "3": {
+      "steps": {
+        "budget": {
+          "title": "Ein Planet, der seinen Ozean destilliert",
+          "text": "Jedes Jahr verdunsten rund 505.000 km³ Wasser von der Erdoberfläche und fallen als Niederschlag zurück: eine fast einen Meter dicke Schicht über dem ganzen Globus. Etwa 86 % davon steigen aus den Ozeanen auf, und 79 % fallen direkt wieder in sie zurück. Dabei enthält die Atmosphäre in jedem Augenblick nur rund 12.900 km³, genug, um den Planeten 25 mm hoch zu bedecken. Teilt man den Vorrat durch den Durchfluss, ergibt sich die Verweilzeit: Ein Wassermolekül verbringt etwa neun Tage in der Luft, bevor es wieder fällt. Regen ist das schnelle, dünne, sichtbare Ende einer gewaltigen Maschine, die vom Sonnenlicht angetrieben wird.",
+          "alt": "Die Erde aus dem All gesehen, mit Südamerika, dem Atlantik und Afrika im Tageslicht. Leuchtende Pfeile unterschiedlicher Breite zeigen den jährlichen Wasserkreislauf: ein breiter Pfeil, der aus dem Ozean aufsteigt, ein breiter, der in ihn zurückfällt, ein dünner, der Wasserdampf zum Land trägt, Regen über dem Amazonasgebiet, Verdunstung vom Land und ein Fluss, der ins Meer zurückfließt. Jeder Pfeil ist mit seinem Volumen beschriftet.",
+          "deep": "Die [[residence-time|Verweilzeit]] aus diesem Schritt ist die einfachste Rechnung der Hydrologie: ein Vorrat, geteilt durch seinen Durchfluss.\n\n= τ = M / F = 12.900 km³ ÷ 505.000 km³ pro Jahr ≈ 0,026 Jahre ≈ 9 Tage\n\nDieselbe Division ergibt rund 3.100 Jahre für die Ozeane (1,34 × 10⁹ km³ gegenüber 434.000 km³ pro Jahr) und zwei bis drei Wochen für die 2.120 km³ in den Flüssen der Welt.[^shiklomanov-1993] Das ist ein Mittelwert und nicht mehr: Ein Teil des [[water-vapour|Wasserdampfs]] fällt schon nach Stunden wieder, ein anderer ist wochenlang unterwegs.\n\n{{fig:water-budget}}\n\nDrei Dinge im Diagramm verdienen einen zweiten Blick. Erstens verlieren die Ozeane durch [[evaporation|Verdunstung]] 36.000 km³ mehr, als sie als Regen zurückerhalten, und genau diesen Überschuss trägt der Wind über die Kontinente. Er kehrt als [[runoff|Abfluss]] zurück, in Flüssen und als [[groundwater|Grundwasser]], und eben das hält den Meeresspiegel konstant. Zweitens ist der [[precipitation|Niederschlag]] über Land dreimal so groß wie dieser Import. Die Kontinente nutzen ihr Wasser mehr als einmal: Etwa zwei Drittel dessen, was auf sie fällt, kehren durch Verdunstung und die [[transpiration|Transpiration]] der Pflanzen in die Luft zurück, und der Nettoimport aus den Ozeanen macht nur etwa ein Drittel dessen aus, was über Land abregnet.[^dai-trenberth-2025] Drittens ist die Wasserbilanz eine Energiebilanz. 505.000 km³ im Jahr zu verdunsten erfordert 1,2 × 10²⁴ J, einen Energiefluss von etwa 80 W/m² im globalen Mittel und rund die Hälfte des gesamten Sonnenlichts, das die Oberfläche absorbiert. Der [[water-cycle|Wasserkreislauf]] ist der wichtigste Weg, auf dem die Erde Wärme von ihrer Oberfläche in ihre Atmosphäre befördert.\n\nKeine dieser Zahlen wird direkt gemessen. Über den Ozeanen, wo der größte Teil des Austauschs stattfindet, gibt es fast keine Regenmesser, und die Verdunstung wird aus Wind, Temperatur und Luftfeuchtigkeit berechnet. Die Wasserflüsse in diesem Schritt stammen aus einer klassischen Zusammenstellung.[^chahine-1992] Eine spätere Bilanz auf der Grundlage von Satellitendaten und Wetteranalysen kommt auf 486.000 km³ pro Jahr: 413.000 verdunsten aus den Ozeanen, 113.000 fallen auf Land, und 40.000 fließen ab.[^trenberth-2007] Die Schätzungen unterscheiden sich um mehrere Prozent, um mehr, als sich der Kreislauf durch die globale Erwärmung bislang verändert hat; ein Trend der globalen Summe lässt sich deshalb noch immer schwer nachweisen. Die Verweilzeit ist dennoch robust: Jede moderne Bilanz setzt sie zwischen acht und zehn Tagen an."
+        },
+        "saturation": {
+          "title": "Wie viel Wasserdampf die Luft aufnehmen kann",
+          "text": "Über jeder Wasseroberfläche entweichen Moleküle und kehren zurück. Beim Sättigungsdampfdruck halten sich beide Raten die Waage; er hängt allein von der Temperatur ab, und zwar stark: Nach der Clausius-Clapeyron-Gleichung steigt er um etwa 7 % pro Grad Celsius und verdoppelt sich ungefähr alle zehn Grad. Bei 30 °C kann ein Kubikmeter Luft 30 g Wasserdampf enthalten, bei 0 °C weniger als 5 g. Die relative Luftfeuchtigkeit ist das Verhältnis des vorhandenen Wasserdampfs zu dieser Grenze. Kühlt man ein Luftpaket ab, sinkt die Grenze auf das zu, was die Luft bereits enthält; die Temperatur, bei der beide zusammentreffen, ist der Taupunkt. Darunter muss der Überschuss kondensieren. Das verschlossene Glasgefäß enthält eine feste Menge Wasser: Kühlen Sie es ab und beobachten Sie, was geschieht.",
+          "alt": "Ein verschlossenes Glasgefäß auf einem dunklen Sockel in einer schwach beleuchteten Halle. Darin fliegen blassblaue Wassermoleküle umher, und ein Diagramm zeigt die Sättigungskurve mit dem Zustand der Luft im Gefäß als Punkt. Wird das Gefäß unter den Taupunkt abgekühlt, füllt es sich mit Nebel, an der Glaswand perlt Tau, und am Boden sammelt sich Wasser.",
+          "deep": "Der steile Anstieg des [[saturation-vapour-pressure|Sättigungsdampfdrucks]] E folgt aus der Thermodynamik. Für das Gleichgewicht zwischen einer Flüssigkeit und ihrem Dampf liefert die Clausius-Clapeyron-Gleichung\n\n= d(ln E) / dT = L / (R T²)\n\nDabei ist L = 2,5 × 10⁶ J/kg die [[latent-heat|latente Wärme]] der Verdampfung, R = 461,5 J/(kg·K) die Gaskonstante des Wasserdampfs und T die absolute Temperatur. Bei 15 °C (288 K) beträgt die rechte Seite 0,065 pro Kelvin: 6,5 % pro Grad. Bei 0 °C sind es 7,3 % und bei 30 °C 5,9 %; die runden 7 % gelten für die Temperaturen der unteren Atmosphäre, in der sich der größte Teil des Wasserdampfs befindet.[^held-soden-2006] Ein konstantes relatives Wachstum ist eine Exponentialfunktion, die Sättigungsgrenze verdoppelt sich also alle ln 2 ÷ 0,065 ≈ 11 Grad. Weil L selbst mit steigender Temperatur leicht abnimmt, rechnet die Praxis mit einer angepassten Kurve, der Magnus-Formel, mit T in °C:[^wmo-8]\n\n= E = 6,112 hPa × exp(17,62 T / (243,12 + T))\n\nSie ergibt 6,1 hPa bei 0 °C, 12,3 hPa bei 10 °C, 23,3 hPa bei 20 °C und 42,3 hPa bei 30 °C und weicht um weniger als ein halbes Prozent von den besten Laborwerten ab.\n\n{{fig:saturation-curve}}\n\nZwei Vorbehalte gegenüber der üblichen Ausdrucksweise. Die Luft „nimmt“ Wasser nicht „auf“ wie ein Schwamm. Der Sättigungsdampfdruck ist eine Eigenschaft des Wassers allein und wäre derselbe, wenn gar keine Luft vorhanden wäre; John Dalton zeigte 1802, dass sich Wasserdampf unabhängig von den anderen Gasen verhält.[^middleton-1965] Und die [[relative-humidity|relative Luftfeuchtigkeit]] sagt wenig über die Wassermenge aus. Wüstenluft mit 30 °C und 30 % enthält 9 g Wasserdampf pro Kubikmeter, fast doppelt so viel wie ein Nebel bei 0 °C, der mit 4,8 g gesättigt ist. Der [[dew-point|Taupunkt]] ist das ehrlichere Maß, weil er nur vom tatsächlich vorhandenen Wasserdampf abhängt. Die Umkehrung der Magnus-Formel liefert ihn direkt:\n\n= Taupunkt = 243,12 × ln(e / 6,112) / (17,62 − ln(e / 6,112))\n\nFür das Luftpaket in der Abbildung ist e = 15,8 hPa, und der Taupunkt liegt bei 13,9 °C.\n\nUnter 0 °C gibt es zwei Kurven. Im Eis sind die Moleküle fester gebunden als in flüssigem Wasser (die Sublimation erfordert 2,83 MJ/kg, die Verdampfung 2,50), deshalb ist der Sättigungsdampfdruck über Eis niedriger: um 9 % bei −10 °C und um 18 % bei −20 °C. Der Abstand ist nie größer als 0,28 hPa; diesen Höchstwert erreicht er nahe −12 °C. So klein er ist, der größte Teil des Regens der mittleren Breiten hängt von ihm ab, wie der Schritt über das Wachstum zeigt."
+        },
+        "lifting": {
+          "title": "Warum Luft beim Aufsteigen abkühlt",
+          "text": "Fast jede Wolke entsteht auf dieselbe Weise: Luft wird gehoben. Der Druck nimmt mit der Höhe ab, aufsteigende Luft dehnt sich deshalb aus, und die Arbeit des Ausdehnens bezahlt sie aus ihrer eigenen Wärme: Ungesättigte Luft kühlt sich um 9,8 °C pro Kilometer ab, ohne Wärme mit ihrer Umgebung auszutauschen. In einer bestimmten Höhe trifft ihre Temperatur auf ihren Taupunkt. Dieses Hebungskondensationsniveau ist die ebene Untergrenze einer Cumuluswolke; seine Höhe beträgt rund 125 m für jedes Grad Unterschied zwischen der Temperatur am Boden und dem Taupunkt. Drei Dinge heben die Luft: erwärmter Boden (Konvektion), Gebirge (orografische Hebung) und der Keil kälterer Luft an einer Front.",
+          "alt": "Eine Landschaft, von der Seite gesehen, mit einer Höhenskala in Kilometern. Ein markiertes Luftpaket steigt vom Boden auf; eine gestrichelte Linie zeigt das Niveau, auf dem es die Sättigung erreicht, und Cumuluswolken haben ihre ebene Untergrenze genau auf dieser Linie. Mit den Bedienelementen lassen sich die Temperatur am Boden, der Taupunkt und die Ursache der Hebung einstellen: erwärmter Boden, ein Gebirgskamm oder ein Keil kalter Luft.",
+          "deep": "Der Wert von 9,8 °C pro Kilometer lässt sich in zwei Zeilen herleiten. Ein Luftpaket, das aufsteigt, ohne Wärme auszutauschen, gehorcht dem ersten Hauptsatz der Thermodynamik in der Form c dT = dp / ρ, mit c als spezifischer Wärmekapazität der Luft bei konstantem Druck und ρ als ihrer Dichte: Seine Temperatur ändert sich nur, weil sich der Druck ändert, der auf ihm lastet. In einer ruhenden Atmosphäre nimmt der Druck mit der Höhe gemäß dp = −ρ g dz ab. Beides zusammen ergibt\n\n= c dT = −g dz,   also   −dT/dz = g / c = 9,81 m/s² ÷ 1004 J/(kg·K) = 9,8 K pro km\n\nDas ist die [[adiabatic-cooling|adiabatische Abkühlung]], und sie ist der einzige Vorgang in der Atmosphäre, der Luft schnell genug abkühlt, um Regen zu erzeugen: Ein [[updraft|Aufwind]] von 1 m/s kühlt seine Luft jede Minute um 0,6 °C ab.\n\nAuch der [[dew-point|Taupunkt]] des aufsteigenden Pakets sinkt, weil sich sein Wasserdampf mit ausdehnt, aber nur um etwa 1,8 °C pro km. Die beiden Temperaturen nähern sich einander deshalb mit 8 °C pro km, und sie treffen sich in der Höhe\n\n= z ≈ 125 m × (Temperatur − Taupunkt)\n\neine Regel, die auf James Espy in den 1830er-Jahren zurückgeht.[^lawrence-2005] Luft von 25 °C mit einem Taupunkt von 13,9 °C erreicht ihr [[lifting-condensation-level|Hebungskondensationsniveau]] in etwa 1.400 m Höhe. Cumuluswolken haben eine ebene Untergrenze, weil die Luft unter ihnen gut durchmischt ist: Jedes Paket startet mit nahezu derselben Temperatur und demselben Taupunkt.\n\nOberhalb dieses Niveaus setzt die [[condensation|Kondensation]] Wärme frei, und das Paket kühlt langsamer ab: um etwa 4 °C pro km in warmer, feuchter Luft in Bodennähe, um etwa 6 in der mittleren Troposphäre und fast mit dem trockenadiabatischen Wert in der kalten Luft weit oben, die kaum noch Wasserdampf enthält.[^wallace-hobbs] Die Luft ringsum wird im Mittel mit jedem Kilometer um 6,5 °C kälter. Dieser Wert liegt zwischen den beiden Gradienten, mit einer Folge, die das Wetter prägt: Ein wolkenfreies Paket, das nach oben gedrückt wird, ist bald kälter und dichter als seine Umgebung und sinkt zurück, während ein Paket Wolkenluft wärmer bleiben und von selbst weitersteigen kann.\n\nDie drei Arten der Hebung unterscheiden sich vor allem im Tempo. An einer Front steigt die Luft mit wenigen Zentimetern pro Sekunde auf, was Schichtwolken und stundenlangen Dauerregen bringt. Konvektion erreicht 1 bis 10 m/s und mehr. Ein Gebirge hebt alles, was der Wind heranträgt, und es hinterlässt auf der anderen Seite eine Spur. Luft, die sich beim Aufstieg abgeregnet hat, kühlt mit dem feuchtadiabatischen Gradienten ab, erwärmt sich beim Abstieg aber mit den vollen 9,8 °C pro km. Hinter einem 2.000 m hohen Kamm kommt sie um bis zu 8 °C wärmer an, als sie aufgebrochen ist, und trocken. Das ist der Föhn der Alpen und die Ursache jedes [[rain-shadow|Regenschattens]]."
+        },
+        "nuclei": {
+          "title": "Kein Tröpfchen ohne Keim",
+          "text": "Saubere Luft widersetzt sich der Kondensation. Ein Tröpfchen aus reinem Wasser, nur wenige Moleküle groß, hat eine so stark gekrümmte Oberfläche, dass es sofort wieder verdunstet; um ohne Hilfe zu entstehen, bräuchte es eine relative Luftfeuchtigkeit von mehreren Hundert Prozent. Echte Wolken bilden sich bei gerade einmal 100,1 bis 101 %, weil die Luft Keime mitführt: Kondensationskerne, Partikel aus Meersalz, Sulfat, Ruß und Staub von etwa 0,1 µm Durchmesser, hundert bis mehrere Tausend in jedem Kubikzentimeter. Ein lösliches Partikel senkt den Dampfdruck des Wassers, das es umgibt, und gleicht damit die Krümmung aus. Die Köhler-Theorie verbindet beide Effekte und liefert die Schwelle, jenseits derer ein Tröpfchen ungehindert wächst.",
+          "alt": "Eine Nahaufnahme der Luft im Maßstab eines zehntel Mikrometers: ein Würfel aus Meersalz, ein kleines Sulfattröpfchen, eine Kette aus Rußkügelchen und ein Staubkorn. Daneben schwebt ein größeres Tröpfchen, in dem sich ein letztes Salzkorn auflöst, und rechts der gekrümmte Rand eines weit größeren Tröpfchens, das weiterwächst. Ein winziges Tröpfchen aus reinem Wasser schrumpft, bis nichts mehr übrig ist.",
+          "deep": "In jedem Tröpfchen konkurrieren zwei Effekte. Der erste ist die Krümmung. Ein Molekül an der Oberfläche eines kleinen Tröpfchens hat weniger Nachbarn, die es festhalten, als eines an einer ebenen Oberfläche; es entweicht also leichter, und der Dampfdruck, der für das Gleichgewicht nötig ist, steigt. Lord Kelvin leitete den Effekt 1871 her:\n\n= e(r) / E = exp(A / r),   A = 2σ / (ρ R T) ≈ 1,2 nm\n\nHier ist E der Sättigungsdampfdruck über einer ebenen Oberfläche, σ die Oberflächenspannung des Wassers, ρ seine Dichte, R die Gaskonstante des Wasserdampfs und r der Radius des Tröpfchens. Ein Tröpfchen mit einem Radius von 1 µm braucht eine [[relative-humidity|relative Luftfeuchtigkeit]] von 100,12 %; eines von 1 nm, ein Cluster aus etwa 140 Molekülen, braucht 330 %. In Luft, die von allen Partikeln gereinigt wurde, erscheinen Tröpfchen erst, wenn der Wasserdampf ein Mehrfaches seines Sättigungsdampfdrucks erreicht: C. T. R. Wilson benötigte in den 1890er-Jahren mit seiner Expansionskammer mindestens das Vierfache.[^pruppacher-klett]\n\nDer zweite Effekt ist der gelöste Stoff. Gelöstes Salz senkt den Dampfdruck des Wassers (raoultsches Gesetz), und je kleiner das Tröpfchen, desto konzentrierter die Lösung. Hilding Köhler verband die beiden Effekte:[^kohler-1936]\n\n= e(r) / E ≈ 1 + A / r − B / r³\n\nDie Konstante B wächst mit der Masse des Salzes. Für ein Kochsalzkorn mit einem Trockenradius von 0,05 µm ist B = 1,7 × 10⁻²² m³, und die Kurve hat ihr Maximum beim kritischen Radius r* = √(3B / A) = 0,66 µm, wo die Übersättigung √(4A³ / 27B) = 0,11 % beträgt.\n\n{{fig:kohler-curve}}\n\nLinks vom Maximum befindet sich ein Tröpfchen im stabilen Gleichgewicht: Es quillt und schrumpft mit der Luftfeuchtigkeit. Solche Tröpfchen bilden Dunst, sogar unter 100 %. Ein Tröpfchen, das das Maximum überschritten hat, braucht umso weniger Feuchtigkeit, je größer es wird, und es wächst, solange [[water-vapour|Wasserdampf]] nachgeliefert wird. Es ist aktiviert.\n\nDie kritische Übersättigung fällt steil mit der Größe des Partikels: 1,3 % bei einem Trockenradius von 0,01 µm, 0,04 % bei 0,1 µm. In einem aufsteigenden Luftpaket werden deshalb die größten und löslichsten Partikel zuerst aktiviert. Ihr Wachstum verbraucht Wasserdampf, die Übersättigung erreicht ihr Maximum innerhalb der ersten hundert Meter über der Wolkenuntergrenze, meist unter 1 %, und die kleineren Partikel bleiben als Dunst zurück.[^rogers-yau] Dort entscheidet sich die Zahl der Tröpfchen für die ganze Lebensdauer der Wolke: etwa 100 pro cm³ in Meeresluft, mehrere Hundert bis einige Tausend über Land.[^wallace-hobbs] Dasselbe Flüssigwasser, auf mehr [[condensation-nucleus|Kerne]] verteilt, ergibt kleinere Tröpfchen. Bei 0,3 g Wasser pro Kubikmeter ergeben 100 Tröpfchen pro cm³ einen Radius von 9 µm und 1.000 einen von 4 µm. Eine Wolke aus kleineren Tröpfchen ist weißer, und sie regnet später."
+        },
+        "sizes": {
+          "title": "Warum Wolken schweben und Regen fällt",
+          "text": "Ein typisches Wolkentröpfchen misst etwa 20 µm im Durchmesser und sinkt in ruhender Luft mit rund einem Zentimeter pro Sekunde; schon der schwächste Aufwind hält es in der Schwebe. Ein Regentropfen von 2 mm Durchmesser enthält eine Million Mal so viel Wasser und fällt mit 6,5 m/s. Kleine Tropfen sind Kugeln, von der Oberflächenspannung rund gehalten. Oberhalb von etwa 1 mm drückt die Luft die Unterseite flach: Ein großer Regentropfen sieht aus wie ein Hamburgerbrötchen, niemals wie eine Träne. Jenseits von ungefähr 5 bis 6 mm zerplatzt er, und deshalb fällt kein Regen schneller als etwa 9 m/s. Ändern Sie die Größe und beobachten Sie Form und Geschwindigkeit.",
+          "alt": "Ein einzelner Tropfen klaren Wassers vor dunklem Hintergrund; dünne Streifen zeigen die Luft, die an ihm vorbei nach oben strömt. Bei 2 mm ist er von unten leicht abgeflacht; ein Maßstabsbalken und ein Pünktchen daneben, ein im selben Maßstab gezeichnetes Wolkentröpfchen, zeigen, wie groß er ist. Kleinere Tropfen sind perfekte Kugeln, größere unten abgeflachte Brötchen, und jenseits von 6 mm wird der Tropfen zu einer sackförmigen Blase aufgebläht und zerplatzt.",
+          "deep": "Ein zehnmal kleineres Tröpfchen fällt hundertmal langsamer, und zwei Kräfte erklären, warum. Das Gewicht einer Kugel wächst mit ihrem Volumen, (4/3)π r³ ρ g. Der Luftwiderstand einer sehr kleinen Kugel wächst nur mit ihrem Radius: 6π η r v, wie George Stokes 1851 zeigte. Setzt man beide gleich, erhält man die [[terminal-velocity|Endgeschwindigkeit]]\n\n= v = 2 r² g ρ / (9 η) ≈ 1,2 × 10⁸ m⁻¹s⁻¹ × r²\n\nmit ρ als Dichte des Wassers und η als Viskosität der Luft. Ein Tröpfchen mit 10 µm Radius sinkt mit 1,2 cm/s, eines mit 1 µm mit 0,1 mm/s. Das Gesetz gilt bis zu einem Radius von etwa 30 µm. Größere Tropfen ziehen einen turbulenten Nachlauf hinter sich her, der Widerstand wächst mit der Fläche und mit v², und die Geschwindigkeit steigt nur noch mit √r. Schließlich flacht der Tropfen ab, bietet der Luft mehr Fläche, und die Geschwindigkeit steigt nicht weiter.[^rogers-yau] Die Messungen, die Ross Gunn und Gilbert Kinzer 1949 machten, sind bis heute der Standard:[^gunn-kinzer-1949]\n\n| Durchmesser | Fallgeschwindigkeit | Höhe ÷ Breite |\n| 0,1 mm | 0,27 m/s | 1,00 |\n| 0,5 mm | 2,1 m/s | 1,00 |\n| 1 mm | 4,0 m/s | 0,98 |\n| 2 mm | 6,5 m/s | 0,93 |\n| 3 mm | 8,1 m/s | 0,85 |\n| 5 mm | 9,1 m/s | 0,71 |\n\nZwischen 0,6 und 5,8 mm gibt die Formel v = 9,65 − 10,3 × exp(−0,6 D), in m/s mit D in mm, die Messwerte auf 2 % genau wieder.[^atlas-1973]\n\n{{fig:drop-sizes}}\n\nDie Form ist ein Kräftemessen zweier Drücke. Die Oberflächenspannung presst einen Tropfen vom Radius r mit dem Druck 2σ / r zusammen: 146 Pa bei einem Tropfen von 2 mm Durchmesser. Die Luft, durch die er fällt, drückt auf seine Unterseite mit der Hälfte ihrer Dichte mal dem Quadrat der Geschwindigkeit, 25 Pa: zu wenig, um ihn nennenswert zu verformen. Bei einem Tropfen von 5 mm sind es 58 Pa und 50 Pa, und der Tropfen gibt nach: Die Unterseite flacht ab, und das Gewicht des Wassers drückt ihn in die Breite. Die Formen in der Abbildung und die Verhältnisse in der Tabelle sind die Gleichgewichtsformen, die Beard und Chuang 1987 berechnet haben.[^beard-chuang-1987]\n\nJenseits von etwa 6 mm vertieft sich die Mulde unter dem Tropfen, und er bläht sich zu einer dünnen, sackförmigen Blase an einem dicken Rand auf, die in einen Schauer kleiner Tropfen zerplatzt.[^villermaux-bossa-2009] In starkem Regen zerschlagen Zusammenstöße die meisten Tropfen lange vorher. Die größten je registrierten, mindestens 8,8 mm im Durchmesser, wurden von Forschungsflugzeugen unter einer rauchbeladenen Cumuluswolke in Brasilien und in sauberer Luft über den Marshallinseln angetroffen.[^hobbs-rangno-2004]\n\nDie Zahlen beantworten auch die Frage im Titel: Eine Wolke schwebt nicht. Ihre Tröpfchen fallen unablässig, mit einem Zentimeter pro Sekunde, durch Luft, die schneller aufsteigt."
+        },
+        "growth": {
+          "title": "Zwei Wege zum Regentropfen",
+          "text": "Kondensation allein ist zu langsam: Es würde Tage dauern, ein Tröpfchen auf die Größe eines Regentropfens wachsen zu lassen, doch Schauer entstehen in einer halben Stunde. In warmen Wolken fallen größere Tröpfchen schneller, stoßen mit kleineren zusammen und verschmelzen mit ihnen: Kollision und Koaleszenz. In kalten Wolken bleiben flüssige Tröpfchen bis weit unter 0 °C unterkühlt, und die wenigen Eiskristalle zwischen ihnen sind im Vorteil, weil der Sättigungsdampfdruck über Eis niedriger ist als über Wasser. Die Kristalle wachsen, während die Tröpfchen verdunsten: der Bergeron-Prozess. Außerhalb der Tropen beginnt der meiste Regen auf diese Weise, als Schnee, der auf dem Weg nach unten schmilzt.",
+          "alt": "Zwei Bilder nebeneinander, im selben Maßstab gezeichnet. Links ein großes Tröpfchen, an dem kleinere Tröpfchen vorbeiströmen: Einige treffen es und verschmelzen mit ihm, die kleinsten gleiten mit der Luft um es herum. Rechts ein sechsarmiger Eiskristall zwischen kleinen Tröpfchen; schwache Ströme von Wasserdampf ziehen von den Tröpfchen zum Kristall, der wächst, während sie schrumpfen.",
+          "deep": "Wie langsam die [[condensation|Kondensation]] ist, lässt sich exakt angeben. Der Wasserdampf muss zum Tröpfchen hin diffundieren und die Kondensationswärme von ihm weg, und beide Ströme wachsen mit dem Radius, während die Masse, die hinzukommen muss, mit seiner dritten Potenz wächst:\n\n= r × dr/dt = (S − 1) / F,   und   r² = r₀² + 2 (S − 1) t / F\n\nDabei ist S − 1 die Übersättigung, und F hängt vom Diffusionskoeffizienten des Wasserdampfs und von der Wärmeleitfähigkeit der Luft ab.[^rogers-yau] Der Radius wächst nur mit der Quadratwurzel der Zeit. Bei einer Übersättigung von 0,5 % erreicht ein Tröpfchen einen Radius von 20 µm in etwa zehn Minuten und 50 µm in etwa einer Stunde; ein Regentropfen mit einem Radius von 1 mm bräuchte mehr als zwei Wochen.\n\nDas Einsammeln verhält sich umgekehrt: Je größer der Tropfen, desto schneller wächst er. Ein Tropfen vom Radius R, der mit der Geschwindigkeit v durch eine Wolke fällt, die pro Kubikmeter die Masse w an flüssigem Wasser enthält, sammelt einen Anteil E der Tröpfchen auf seiner Bahn ein, und\n\n= dR/dt = E w v / (4 ρ)\n\nMit w = 1 g/m³ und E nahe 1 gewinnt ein Tropfen von 0,1 mm Radius 10 µm pro Minute und einer von 0,5 mm fast sechsmal so viel. Weil v mit R steigt, verläuft das Wachstum annähernd exponentiell, auf das Zehnfache in etwa 20 Minuten: die Zeit, die ein Schauer braucht. Die Schwierigkeit liegt am Anfang. Für Sammeltropfen mit weniger als etwa 20 µm Radius liegt E nahe null, weil kleine Tröpfchen der Luft um den Sammeltropfen herum folgen. Die [[coalescence|Koaleszenz]] setzt erst ein, wenn einige wenige Tröpfchen auf irgendeine Weise größer geworden sind als die übrigen.[^grabowski-wang-2013]\n\nEis bietet einen zweiten Weg zum Regen. Bei −15 °C ist Luft, die für [[supercooled-water|unterkühlte Tröpfchen]] gerade gesättigt ist, gegenüber Eis um 16 % übersättigt, rund das Dreißigfache der Übersättigung, die Tröpfchen jemals erfahren. Ein Kristall in einer solchen Wolke kann in etwa zwanzig Minuten auf einen Millimeter Durchmesser anwachsen, auf Kosten der Tröpfchen, und sammelt dann weitere Masse ein, indem er mit ihnen und mit anderen Kristallen zusammenstößt.[^rogers-yau] Der [[bergeron-process|Bergeron-Prozess]] beruht darauf, dass Eis selten ist. Von den Partikeln, an denen ein Kristall entstehen kann, gibt es bei −20 °C etwa eines pro Liter Luft, gegenüber Hunderttausenden Tröpfchen im selben Liter; jeder Kristall hat also einen gewaltigen Vorrat für sich allein.[^wallace-hobbs]\n\nAlfred Wegener schlug den Mechanismus 1911 vor, Tor Bergeron machte daraus 1935 eine Theorie des Regens, und Walter Findeisen arbeitete sie 1938 aus.[^bergeron-1935][^findeisen-1938] Satelliten haben seither gezeigt, wo welcher Weg zählt. Über den tropischen Ozeanen fällt viel Regen aus Wolken, die kein Eis enthalten. Über Land außerhalb der Tropen stammen nur etwa 1 % der Regenereignisse aus solchen Wolken: Fast der gesamte Regen dort war unterwegs einmal Eis.[^mulmenstadt-2015]"
+        },
+        "engine": {
+          "title": "Latente Wärme, der Motor der Unwetter",
+          "text": "Ein Kilogramm Wasser zu verdunsten erfordert rund 2,5 Millionen Joule, und die Kondensation gibt alles wieder zurück. Deshalb kühlt aufsteigende Wolkenluft nur um etwa 6 °C pro Kilometer ab statt um 9,8: Sie wird von innen geheizt, bleibt wärmer als ihre Umgebung und steigt weiter. Ein Gewitter ist eine Wärmekraftmaschine, die mit Wasserdampf gespeist wird. Ein Millimeter Regen auf einem Quadratkilometer setzt 2,5 × 10¹² J frei, die Energie von etwa 600 Tonnen TNT. Ein voll entwickelter Hurrikan setzt latente Wärme mit einer Leistung von rund 6 × 10¹⁴ W frei, weit mehr als das Hundertfache der Leistung, mit der die Welt Strom erzeugt.",
+          "alt": "Über einer Ebene eine hoch aufgetürmte Gewitterwolke, deren Oberseite sich in etwa zwölf Kilometern Höhe zu einem flachen Amboss ausbreitet. Orangefarbene Pfeile zeigen warme, feuchte Luft, die durch den Wolkenturm aufsteigt und sich unter der Tropopause ausbreitet; blaue Pfeile zeigen kalte Luft, die mit dem Regen absinkt und sich am Boden ausbreitet. Unter der Wolkenuntergrenze hängt ein grauer Regenvorhang.",
+          "deep": "Wasser speichert in seinen Phasenübergängen Wärme in einem Ausmaß, das die Alltagserfahrung verbirgt. Ein Kilogramm Wasser von 0 auf 100 °C zu erwärmen erfordert 0,42 MJ; es zu verdampfen erfordert 2,5 MJ, sechsmal so viel. Diese [[latent-heat|latente Wärme]] reist unbemerkt mit dem Wasserdampf und kommt überall dort wieder zum Vorschein, wo der Dampf kondensiert. Für ein Kilogramm Luft mit einer spezifischen Wärmekapazität c von etwa 1.000 J/(kg·K), in dem Δq Gramm Wasserdampf kondensieren, beträgt die Erwärmung\n\n= ΔT = L × Δq / c ≈ 2,5 °C je Gramm\n\nLuft, die von einem warmen Meer aufsteigt, führt 15 bis 20 g Wasserdampf pro Kilogramm mit, genug, um sie auf dem Weg nach oben um einige zehn Grad zu erwärmen. Deshalb kühlt Wolkenluft um etwa 6 °C pro km ab und nicht um 9,8, und deshalb kann sie wärmer bleiben als ihre Umgebung.\n\nWärmer heißt leichter, und der Auftrieb verrichtet Arbeit. Ein Luftpaket, das bei 273 K um 2 °C wärmer ist als die Luft ringsum, wird mit der Beschleunigung g × ΔT / T = 0,07 m/s² nach oben getrieben. Über 5 km aufrechterhalten, ergäbe das w = √(2 × 0,07 × 5.000) ≈ 27 m/s. Die Vermischung mit trockenerer Luft und das Gewicht des kondensierten Wassers halbieren den Wert ungefähr, doch [[updraft|Aufwinde]] von 10 bis 20 m/s sind in Gewittern üblich, und die der heftigsten Gewitter übersteigen 50 m/s.[^wallace-hobbs]\n\nDie Zahlen sind groß, weil Regen schwer ist. Ein Schauer, der 10 mm auf 50 km² hinterlässt, hat 5 × 10⁸ kg Wasser kondensiert und 1,25 × 10¹⁵ J freigesetzt, die Energie von 300.000 Tonnen TNT, harmlos verteilt über eine halbe Stunde und mehrere Kubikkilometer Luft. Ein durchschnittlicher Hurrikan lässt täglich etwa 1,5 cm Regen auf einen Kreis von 665 km Radius fallen. Das sind 5,2 × 10¹⁹ J pro Tag oder 6 × 10¹⁴ W, und nur etwa ein Viertelprozent davon wird zu Wind.[^noaa-hurricane-energy] Die Kraftwerke der Welt liefern im Mittel 3,5 × 10¹² W, rund 170-mal weniger.[^ember-2025]\n\nIm Maßstab des Planeten ist dieselbe Wärme der wichtigste Treibstoff des Wetters. Der jährliche [[precipitation|Niederschlag]] setzt in der Atmosphäre etwa 80 W/m² frei, so viel, wie die Luft direkt von der Sonne absorbiert, und den größten Teil davon in den Tropen, in den Wolkentürmen nahe dem Äquator. Die dort erwärmte Luft steigt auf, strömt in 10 bis 15 km Höhe polwärts und sinkt in den Subtropen ab, wo sie die großen Wüsten austrocknet. Die Wärme muss als Infrarotstrahlung wieder in den Weltraum entweichen. Wie schnell die Atmosphäre sie abstrahlen kann, begrenzt, wie viel Regen der Planet haben kann, und diese Grenze kehrt im letzten Schritt wieder.[^allen-ingram-2002]"
+        },
+        "measuring": {
+          "title": "Regen messen",
+          "text": "Ein Regenmesser ist ein Trichter und ein Lineal: Ein Millimeter Regen ist ein Liter auf jedem Quadratmeter. Doch jeder Regenmesser erfasst nur einige Hundert Quadratzentimeter, und so wird der Regen dazwischen mit Radar gemessen. Ein Wetterradar sendet Mikrowellenpulse aus und registriert das Echo der Tropfen, die Reflektivität Z, auf einer logarithmischen Skala in dBZ. Das Echo wächst mit der sechsten Potenz des Tropfendurchmessers: Ein Tropfen von 3 mm wirft so viel zurück wie 729 Tropfen von 1 mm. Leichter Regen erscheint bei etwa 20 dBZ, ein Platzregen bei etwa 50, Hagel oberhalb von 60. Um Z in eine Regenrate umzurechnen, muss man Annahmen über die Größe der Tropfen treffen, und das ist die wichtigste Fehlerquelle.",
+          "alt": "Ein Regenmesser auf einer Wiese im Regen: ein Trichter über einem schmalen Glasrohr, in dem der Wasserstand steigt. Am Horizont steht ein fernes Gewitter, durchschnitten von einem senkrechten Radarschnitt, dessen Farben von Blau und Grün an den Rändern zu Gelb und Rot im Kern reichen. Ein Schieberegler stellt die Regenrate ein; Anzeigen geben die Radarreflektivität und den Anteil großer Tropfen an.",
+          "deep": "Selbst der einfache Regenmesser irrt. Der Wind trägt Tropfen am Trichter vorbei, sodass Regenmesser 2 bis 10 % zu wenig Regen auffangen und vom Schnee noch weit weniger.[^wmo-8] Und es gibt nur wenige: Die Auffangflächen aller Regenmesser der Welt würden zusammengenommen weniger als ein halbes Fußballfeld bedecken.[^kidd-2017]\n\nEin Radar misst etwas anderes. Bei Tropfen, die viel kleiner sind als seine Wellenlänge von 3 bis 10 cm, streut jeder Tropfen eine Leistung zurück, die proportional zur sechsten Potenz seines Durchmessers ist (Rayleigh-Streuung); das Echo aus einem Luftvolumen misst also den [[radar-reflectivity|Reflektivitätsfaktor]]\n\n= Z = Σ D⁶ pro Volumeneinheit,   dBZ = 10 log₁₀ (Z ÷ 1 mm⁶/m³)\n\nDie Regenrate R ist eine andere Summe über dieselben Tropfen: ihre Volumina mal ihre Fallgeschwindigkeiten, was ungefähr mit D hoch 3,7 wächst. Z wird von den wenigen größten Tropfen bestimmt, R von den vielen mittelgroßen. Nur die Kenntnis der Mischung verbindet die beiden. 1948 fingen Stewart Marshall und Walter Palmer in Montreal Regentropfen auf gefärbtem Filterpapier auf und stellten fest, dass die Zahl der Tropfen exponentiell mit der Größe abnimmt, und zwar umso flacher, je stärker der Regen ist:[^marshall-palmer-1948]\n\n= N(D) = N₀ exp(−Λ D),   N₀ = 8.000 m⁻³ mm⁻¹,   Λ = 4,1 R^−0,21 mm⁻¹\n\nDie zugehörige Beziehung Z = 200 R^1,6 macht aus 23 dBZ 1 mm/h, aus 39 dBZ 10 mm/h und aus 55 dBZ 100 mm/h. Mit je 10 dBZ mehr verzehnfacht sich das Echo, und der Regen wird etwa viermal so stark.\n\nDie Mischung ist nicht immer dieselbe. Wetterdienste verwenden Z = 300 R^1,4 für Gewitter und Z = 250 R^1,2 für tropischen Regen, und ein Echo von 40 dBZ bedeutet dann im einen Fall 12 mm/h und im anderen 22 mm/h. Es gibt weitere Fallen. Schmelzende Schneeflocken, außen nass und noch so groß wie Flocken, werfen ein Band überhöhter Echos zurück. Und der Strahl entfernt sich von der gekrümmten Erde: 200 km vom Radar entfernt verläuft er etwa 4 km über dem Boden.\n\nModerne Radare nutzen die Abplattung großer Tropfen. Sie senden horizontal und vertikal polarisierte Wellen aus; ein flacher Tropfen wirft von der horizontalen mehr zurück, und der Unterschied verrät die Größe der Tropfen.[^wmo-8] Über den Ozeanen und überall dort, wo es kein Radar gibt, wird Regen aus der Umlaufbahn gemessen. Die Tropical Rainfall Measuring Mission trug von 1997 bis 2015 das erste Regenradar im All. Ihr Nachfolger, das im Februar 2014 gestartete Global Precipitation Measurement Core Observatory, führt ein Zweifrequenzradar über das Gebiet zwischen 65° Nord und 65° Süd und dient als Referenz für eine Flotte von Mikrowellensatelliten. Gemeinsam liefern sie jede halbe Stunde eine Karte des weltweiten Regens und Schnees.[^skofronick-jackson-2017]"
+        },
+        "open": {
+          "title": "Was wir noch nicht wissen",
+          "text": "Die Physik eines einzelnen Tropfens ist gut verstanden, das Verhalten einer ganzen Wolke nicht. Modelle können bis heute nur schwer erklären, wie Tröpfchen die Lücke zwischen etwa 15 und 40 µm Radius schnell genug überwinden: Dort wirken weder Kondensation noch Kollisionen gut, und als Hauptverdächtige gilt die Turbulenz. Wie Aerosolpartikel Wolken und Niederschlag verändern, bleibt die größte Unsicherheit in den Abschätzungen des menschlichen Einflusses auf das Klima. Und während wärmere Luft pro Grad etwa 7 % mehr Wasserdampf enthalten kann, nimmt der globale Niederschlag nur um 1–3 % zu: Die heftigsten Regengüsse werden stärker, die Trockenperioden länger. Wo das zusätzliche Wasser fallen wird, ist ein offenes Problem.",
+          "alt": "Die ganze Erde, die sich langsam im All dreht, zur Hälfte im Tageslicht, mit wirbelnden Wolkensystemen über den Ozeanen. Zwei Beschriftungen: Wärmere Luft enthält pro Grad etwa 7 % mehr Wasserdampf, während der globale Niederschlag nur um 1 bis 3 % zunimmt, und die Wirkung der Aerosole auf Wolken ist die größte Unsicherheit.",
+          "deep": "Jedes der drei Probleme aus diesem Schritt lässt sich genauer fassen, und ein viertes, das Eis, gehört dazu.\n\n**Die Lücke.** Kleine Cumuluswolken über warmen Meeren bringen binnen etwa einer halben Stunde nach ihrer Entstehung Regen hervor. Rechnungen, die nur Kondensation und Kollisionen unter dem Einfluss der Schwerkraft berücksichtigen, brauchen länger, weil zwischen etwa 15 und 40 µm Radius beide Prozesse langsam sind.[^grabowski-wang-2013] Drei Erklärungen konkurrieren. In turbulenter Luft drängen sich Tröpfchen zusammen und kollidieren häufiger, um einen Faktor, der noch umstritten ist. Einige wenige riesige [[condensation-nucleus|Kerne]] von mehr als 1 µm bilden womöglich von Anfang an Tropfen, die groß genug sind, um andere einzusammeln. Und trockene Luft, die an den Rändern eingemischt wird, lässt manche Tröpfchen auf Kosten ihrer Nachbarn wachsen. Die Schwierigkeit ist eine des Maßstabs: Die kleinsten Wirbel messen einen Millimeter, die Wolke einen Kilometer, und keine Simulation überbrückt die sechs Zehnerpotenzen dazwischen.\n\n**Eis.** Wolken, die nur wenige Grad kälter als 0 °C sind, können tausendmal mehr Eiskristalle enthalten als Partikel, an denen Kristalle entstehen können. Die Kristalle vermehren sich, indem sie splittern, wenn Tröpfchen an ihnen festfrieren, doch keine Theorie sagt vorher, wie viele es werden.[^wallace-hobbs]\n\n**Aerosole.** Mehr Partikel bedeuten mehr und kleinere Tröpfchen, eine weißere Wolke und wahrscheinlich einen späteren Regenbeginn. Die Abkühlung, die das seit 1750 verursacht hat, wird auf 0,84 W/m² geschätzt, kann aber irgendwo zwischen 0,25 und 1,45 liegen, gegenüber einer Erwärmung von 2,16 W/m² durch Kohlendioxid: der breiteste Fehlerbalken in der gesamten Bilanz des menschlichen Einflusses.[^ipcc-ar6-wg1] Ob Luftverschmutzung auch Gewitter verstärkt oder nur deren Regen verzögert, ist ungeklärt.\n\n**Regen in einer wärmeren Welt.** Die 7 % pro Grad gelten für den Wasserdampf. Der globale [[precipitation|Niederschlag]] ist an die Energiebilanz gebunden: Die Wärme der [[condensation|Kondensation]] muss abgestrahlt werden, und die Fähigkeit der Atmosphäre dazu wächst nur um 1 bis 3 % pro Grad.[^allen-ingram-2002][^held-soden-2006] Der Wasserdampf bleibt also länger in der Luft, und der Regen wird eher umverteilt als vermehrt. Die stärksten Tagesniederschläge nehmen um etwa 7 % pro Grad zu, wie der Wasserdampf, und stündliche Extreme in manchen Regionen um mehr; leichter Regen wird seltener.[^ipcc-ar6-wg1] Die einfache Regel, dass feuchte Regionen feuchter und trockene trockener werden, beschreibt die Ozeane gut und die Kontinente schlecht.[^byrne-ogorman-2015] Für viele Landregionen sind sich die Modelle nicht einmal über das Vorzeichen der Änderung einig, weil sie von Verlagerungen der Winde abhängt und von Unwettern, die kleiner sind als die Gitterzellen der Modelle, die etwa hundert Kilometer breit sind."
+        }
+      },
+      "labels": {
+        "evapOcean": "Verdunstung aus den Ozeanen\n434.000 km³ pro Jahr",
+        "rainOcean": "Niederschlag über den Ozeanen\n398.000 km³ pro Jahr",
+        "transport": "Wasserdampf zum Land\n36.000 km³ pro Jahr",
+        "rainLand": "Niederschlag über Land\n107.000 km³ pro Jahr",
+        "evapLand": "Verdunstung vom Land\n71.000 km³ pro Jahr",
+        "runoff": "Flüsse und Grundwasser\n36.000 km³ pro Jahr zurück ins Meer",
+        "inTheAir": "Jederzeit in der Luft\n12.900 km³ · eine Schicht von 25 mm · 9 Tage",
+        "moreVapour": "Wärmere Luft: +7 % Wasserdampf pro °C\nglobaler Niederschlag nur +1–3 %",
+        "aerosols": "Aerosole und Wolken\ngrößte Unsicherheit beim Einfluss des Menschen",
+        "cloudBase": "Wolkenuntergrenze {h} m\ndie Luft ist auf {t} abgekühlt",
+        "fogBase": "Am Boden gesättigt\nNebel",
+        "parcelDry": "Aufsteigende Luft {t}\nTaupunkt {td} · −9,8 °C pro km",
+        "parcelWet": "Wolkenluft {t}\ngesättigt · etwa −6 °C pro km",
+        "parcelNoCloud": "Aufsteigende Luft {t}\nTaupunkt {td} · nicht gesättigt",
+        "heatedGround": "Erwärmter Boden\nWarmluft löst sich als Thermikblase ab",
+        "windwardSlope": "Luvhang\nder Wind wird bergauf gezwungen",
+        "coldAir": "Kaltluft\nschiebt sich unter die Warmluft und hebt sie",
+        "tropopause": "Tropopause, etwa 12 km\ndarüber stabile Luft: Die Wolke breitet sich zum Amboss aus",
+        "updraft": "Aufwind\n10 bis 50 Meter pro Sekunde",
+        "latentHeat": "Kondensation\nsetzt 2,5 MJ pro kg Wasser frei",
+        "rainEnergy": "1 mm Regen auf 1 km²\n2,5 × 10¹² J latente Wärme",
+        "downdraft": "Abwind\nLuft, von verdunstendem Regen gekühlt",
+        "gaugeLevel": "{mm} mm\nnach {min} min bei diesem Regen",
+        "radar": "Wetterradar\nMikrowellenpulse, Wellenlänge 3 bis 10 cm",
+        "echo": "Regenecho: {dbz} dBZ\nsenkrechter Schnitt durchs Gewitter",
+        "levelOnly": "Kondensationsniveau {h} m\ndiese Hebung endet darunter: keine Wolke",
+        "jarVapour": "Wasserdampf · {rho}\nrelative Feuchte {rh} %",
+        "jarClear": "Das Glas bleibt klar\nTau entstünde bei {dew}",
+        "jarDew": "Nebel und Tau\n{n} mussten kondensieren",
+        "jarFrost": "Nebel und Reif\n{n} mussten die Luft verlassen",
+        "jarLiquid": "Flüssiges Wasser\nso viele Moleküle entweichen wie zurückkehren",
+        "jarFrozen": "Unter 0 °C gefriert es\nüber Eis liegt die Grenze noch tiefer",
+        "seaSalt": "Meersalz · ≈ 0,1 µm\nlöslich: ein guter Keim",
+        "sulphate": "Sulfattröpfchen\nlöslich",
+        "soot": "Ruß\nfrisch wasserabweisend",
+        "mineralDust": "Mineralstaub\nunlöslich",
+        "pureWater": "Reines Wasser braucht ≈ 400 % relative Feuchte\ndieses Tröpfchen verdunstet",
+        "hazeDroplet": "Krümmung erhöht, Salz senkt den Dampfdruck\nim Gleichgewicht: Dunsttröpfchen",
+        "activated": "Aktiviertes Tröpfchen · wächst frei\n{d} µm groß und wächst weiter",
+        "microScaleMicron": "{n} µm",
+        "microScaleMillimetre": "{n} mm",
+        "shapeSphere": "Eine Kugel\nOberflächenspannung hält sie rund",
+        "shapeFlattened": "Von unten abgeflacht\nHöhe : Breite = {ratio}",
+        "shapeBreaking": "Blasenzerfall\ndie Luft sprengt den Tropfen",
+        "fallSpeed": "Fällt mit {speed}\ndie Luft strömt an ihm vorbei",
+        "twinDroplet": "Wolkentröpfchen · 20 µm\nim selben Maßstab",
+        "twinRaindrop": "Regentropfen · 2 mm\nim selben Maßstab",
+        "growthWarm": "Warme Wolke\nKollision und Koaleszenz",
+        "growthCold": "Kalte Wolke · −15 °C\nder Bergeron-Prozess",
+        "collector": "Sammeltropfen · {d} µm\nhat {n} Tröpfchen eingesammelt",
+        "followTheAir": "Die kleinsten folgen der Luft um ihn herum",
+        "overWater": "Unterkühltes Tröpfchen\nüber Wasser: 1,91 hPa",
+        "overIce": "Eiskristall\nüber Eis: nur 1,65 hPa",
+        "growthScale": "100 µm\nbeide Bilder im selben Maßstab"
+      },
+      "strings": {
+        "celsius": "{t} °C",
+        "km": "{n} km",
+        "metres": "{n} m",
+        "percent": "{n} %",
+        "millimetres": "{n} mm",
+        "litres": "{n} l",
+        "dbz": "{n} dBZ",
+        "mmPerHour": "{n} mm/h",
+        "liftWay": "Was die Luft hebt",
+        "wayConvection": "Erwärmter Boden",
+        "wayMountain": "Gebirge",
+        "wayFront": "Kaltfront",
+        "surfaceTemperature": "Temperatur am Boden",
+        "surfaceDewPoint": "Taupunkt am Boden",
+        "baseHeight": "Kondensationsniveau (Wolkenuntergrenze)",
+        "baseTemperature": "Temperatur dort",
+        "groundHumidity": "Relative Feuchte am Boden",
+        "atGround": "am Boden",
+        "statusCloud": "Eine Wolke entsteht: Die Luft wird beim Aufstieg gesättigt.",
+        "statusNone": "Keine Wolke: Diese Hebung endet bei etwa {h} m, unter dem Kondensationsniveau.",
+        "statusFog": "Nebel: Die Luft ist schon am Boden gesättigt.",
+        "frontExaggerated": "Die Front ist viel zu steil gezeichnet: Eine echte Kaltfront steigt auf 50 bis 100 km um etwa 1 km an.",
+        "chartTitle": "Die aufsteigende Luft: Temperatur und Taupunkt",
+        "chartTemperature": "Temperatur",
+        "chartDewPoint": "Taupunkt",
+        "chartCloud": "Wolke",
+        "rainRate": "Regenrate",
+        "rateDrizzle": "Nieselregen",
+        "rateModerate": "Mäßiger Regen",
+        "rateDownpour": "Platzregen",
+        "rateCloudburst": "Wolkenbruch",
+        "reflectivity": "Radarreflektivität",
+        "waterPerHour": "Wasser auf 1 m² pro Stunde",
+        "typicalDrop": "Mediantropfen nach Volumen",
+        "bigDropsCount": "Tropfen über 2 mm: nach Anzahl",
+        "bigDropsWater": "Ihr Anteil am Wasser",
+        "bigDropsEcho": "Ihr Anteil am Echo",
+        "scaleTitle": "Farben einer Radarkarte, dBZ",
+        "marshallPalmer": "Annahme: Marshall-Palmer-Verteilung der Tropfengrößen, also Z = 200 R^1,6 mit R in mm/h. Echter Regen weicht davon ab: Dasselbe Echo kann halb oder doppelt so viel Regen bedeuten.",
+        "gaugeSpeed": "Der Regenmesser läuft {n}-mal schneller als in Wirklichkeit. Sein Rohr hat ein Zehntel der Trichterfläche: Jeder Millimeter Regen hebt den Wasserstand um einen Zentimeter.",
+        "microCelsius": "{t} °C",
+        "microGramsPerCubicMetre": "{n} g/m³",
+        "microHectopascal": "{n} hPa",
+        "microPercent": "{n} %",
+        "jarTemperature": "Temperatur",
+        "jarWater": "Wasser im Gefäß",
+        "jarCool": "Gefäß abkühlen",
+        "jarSaturationPressure": "Sättigungsdampfdruck",
+        "jarSaturationDensity": "Maximaler Wasserdampfgehalt",
+        "jarHumidity": "Relative Feuchte",
+        "jarDewPoint": "Taupunkt",
+        "jarChart": "Sättigungskurve und die Luft im Gefäß",
+        "jarChartCondenses": "kondensiert",
+        "jarChartDewPoint": "Taupunkt {t}",
+        "jarScale": "Jedes gezeichnete Molekül steht für etwa 3 × 10¹⁹ echte in einem Gefäß von 8 Litern. Stickstoff und Sauerstoff, in der Luft weit häufiger, sind nicht gezeichnet.",
+        "microMicrometres": "{n} µm",
+        "microMillimetres": "{n} mm",
+        "microCentimetresPerSecond": "{n} cm/s",
+        "microMetresPerSecond": "{n} m/s",
+        "microHoursMinutes": "{h} h {m} min",
+        "microMinutesSeconds": "{m} min {s} s",
+        "dropDiameter": "Tropfendurchmesser",
+        "dropPresetCloud": "Wolkentröpfchen",
+        "dropPresetDrizzle": "Nieselregen",
+        "dropPresetRain": "Regentropfen",
+        "dropPresetLarge": "Großer Tropfen",
+        "dropPresetTooLarge": "Zu groß",
+        "dropTerminalVelocity": "Endgeschwindigkeit",
+        "dropFallTime": "Fallzeit für 1 km",
+        "dropVolume": "Wolkentröpfchen darin",
+        "dropRegime": "Verhalten",
+        "dropRegimeCloud": "Schwebt in jedem Aufwind",
+        "dropRegimeDrizzle": "Nieselregen",
+        "dropRegimeRain": "Regen",
+        "dropRegimeBreaking": "Zerplatzt",
+        "dropRescaled": "Das Bild wird mit der Größe neu skaliert: Balken und Nachbarn zeigen den wahren Maßstab. Die Streifen zeichnen die Luftströmung nach; ihr Tempo deutet das wirkliche nur an."
+      },
+      "article": {
+        "title": "Wie aus dem Nichts: Eine kurze Geschichte des Regens",
+        "lead": "Dass Regen aus Wolken fällt, hat nie jemand bezweifelt. Woher die Wolken ihr Wasser nehmen, ob der Regen ausreicht, um die Flüsse zu speisen, und wie eine Wolke einen Tropfen zustande bringt – das zu klären dauerte mehr als zweitausend Jahre, und die letzte dieser Fragen ist bis heute offen.",
+        "body": "## Die Arithmetik eines Flusses\n\nEin Fluss ist ein fortwährender Einwand gegen den Regen. Die Seine fließt Tag und Nacht durch Paris, durch Wochen der Dürre und Monate des Frosts, während es nur etwa an jedem dritten Tag regnet und der Regen im Boden zu verschwinden scheint. Die längste Zeit der Geschichte lag der Schluss nahe, dass die Flüsse eine andere Quelle haben.\n\nAristoteles sah die halbe Wahrheit. In den *Meteorologica*, verfasst um 340 v. Chr., zieht die Sonne Feuchtigkeit von Land und Meer empor, der Dampf kühlt beim Aufsteigen ab, wird zur Wolke und fällt als Regen. Den Regen hielt Aristoteles jedoch für zu spärlich, um die Flüsse zu versorgen, und er nahm an, dass sich auch im Inneren der kalten Berge Luft in Wasser verwandelt und die Berge wie große Schwämme tropfen.[^biswas-1970] Spätere Autoren gaben dem Meer den Vorzug: Sein Wasser, so glaubte man, dringe durch verborgene Kanäle unter das Land, verliere unterwegs sein Salz und steige in die Berge auf. Noch 1665 zeichnete Athanasius Kircher diese Kanäle in seinem *Mundus Subterraneus*, gespeist von Strudeln im Ozean.\n\nDer französische Töpfer Bernard Palissy behauptete 1580, Quellen würden allein vom Regen gespeist, und fand kein Gehör. Entschieden wurde die Frage durch eine Messung. Pierre Perrault schätzte in einem 1674 anonym erschienenen Buch, wie viel Regen und Schnee in einem Jahr auf das Einzugsgebiet der oberen Seine fallen, und verglich die Menge mit dem Wasser, das der Fluss fortträgt. Der Fluss führte nur ein Sechstel davon ab.[^biswas-1970] Der Regen reichte nicht bloß aus: Es blieb zu erklären, wo fünf Sechstel davon geblieben waren. Edme Mariotte bestätigte das Ergebnis mit besseren Messungen des Abflusses bei Paris. 1687 lieferte Edmond Halley die andere Hälfte der Bilanz. Er erwärmte eine Pfanne mit Salzwasser auf die Temperatur eines Sommertages, wog, was sie verlor, und rechnete den Verlust auf das Mittelmeer hoch: 5.280 Millionen Tonnen Wasser am Tag, fast dreimal so viel, wie nach seiner Schätzung die neun großen Zuflüsse des Mittelmeers heranführen.[^halley-1687] Das Meer konnte allen Regen liefern und der Regen alle Flüsse. Auf dem Papier war der [[water-cycle|Wasserkreislauf]] vor 1700 geschlossen.\n\n## Was das Wasser hebt und was eine Wolke ist\n\nWie der [[water-vapour|Wasserdampf]] nach oben gelangt und woraus eine Wolke besteht, blieb länger offen. Bis weit ins 19. Jahrhundert hinein hielten viele Physiker die Wolkenteilchen für hohle Bläschen, leichter als Luft: Wie sonst sollte Wasser schweben?[^middleton-1965] Die Grundlagen kamen von anderer Seite. 1802 zeigte John Dalton, dass Wasserdampf ein Gas ist wie jedes andere, mit einem eigenen Druck, der bei Sättigung allein von der Temperatur abhängt. In den 1830er-Jahren erkannte der Amerikaner James Espy den Antrieb. Aufsteigende Luft dehnt sich aus und kühlt ab. Kondensiert ihr Dampf, wird die Wärme frei, die Joseph Black [[latent-heat|latent]] genannt hatte; die Luft bleibt wärmer als ihre Umgebung und steigt weiter. Espy veröffentlichte die Theorie 1841 in *The Philosophy of Storms*.[^middleton-1965] Sie verdrängte James Huttons Vorstellung, Regen entstehe dort, wo sich warme und kalte Luft mischen. Mischung kann Nebel erzeugen, setzt aber nie genug Wasser für Regen frei; das leistet nur die [[adiabatic-cooling|adiabatische Abkühlung]].\n\nEines fehlte noch, und es wurde zweimal gefunden. Paul-Jean Coulier 1875 in Frankreich und John Aitken 1880 in Schottland ließen feuchte Luft in einem Glasgefäß expandieren und sahen Nebel. Filterten sie die Luft zuvor, blieb der Nebel aus. Jedes Tröpfchen braucht ein Teilchen, an dem es sich bilden kann.[^middleton-1965] Aitken baute ein Gerät, um die Teilchen zu zählen, und fand sie überall: einige Hundert in einem Kubikzentimeter der saubersten Landluft und Hunderttausende in einer Stadt. C. T. R. Wilson, der 1894 auf dem Ben Nevis die farbigen Ringe um seinen eigenen Schatten auf den Wolken bewundert hatte, versuchte, solche Wolken im Labor zu erzeugen. Er stellte fest, dass der Dampf auch in vollkommen reiner Luft schließlich doch kondensiert, beim Vierfachen des Sättigungsdrucks und darüber, und zwar an elektrisch geladenen Molekülen. Seine Nebelkammer machte später die Bahnen von Strahlung sichtbar und trug ihm 1927 einen Nobelpreis ein. Begonnen hatte sie als Experiment zum Nebel. 1936 gab der schwedische Meteorologe Hilding Köhler der Theorie des [[condensation-nucleus|Kondensationskerns]] ihre endgültige Form.[^kohler-1936]\n\n## Eis im Sommerregen\n\nUm 1930 hatte sich das Rätsel ins Innere der Wolke verlagert. Tröpfchen von einem hundertstel Millimeter Durchmesser fallen nicht, und niemand konnte sagen, wie binnen einer Stunde Regen aus ihnen wird. Dem schwedischen Meteorologen Tor Bergeron war 1922 auf Spaziergängen durch einen Bergwald bei Oslo etwas aufgefallen. An Tagen über dem Gefrierpunkt reichte die Wolke, die die Anhöhe einhüllte, bis zwischen die Bäume hinab. An Tagen unter dem Gefrierpunkt endete sie an den Wipfeln. Er schloss daraus, dass das Eis an den Zweigen den Dampf aufnahm, sodass die Tröpfchen verdunsteten. Auf einer Idee Alfred Wegeners aufbauend, stellte Bergeron 1933 in Lissabon die These auf, dass praktisch aller Regen als Eiskristalle beginnt, die zwischen [[supercooled-water|unterkühlten Tröpfchen]] wachsen, und dass Sommerregen geschmolzener Schnee ist.[^bergeron-1935] Walter Findeisen arbeitete die Theorie 1938 aus.[^findeisen-1938]\n\nSie behauptete zu viel. In den Tropen fällt Regen aus Wolken, die die Nullgradgrenze nie erreichen, und die Aufmerksamkeit wandte sich dem zweiten Mechanismus zu, der [[coalescence|Koaleszenz]] zusammenstoßender Tröpfchen.[^rogers-yau] Doch die Eistheorie hatte eine spektakuläre Konsequenz. Wenn eine Wolke aus unterkühlten Tröpfchen nur auf Eis wartet, könnte man es ihr liefern. Im Juli 1946 legte Vincent Schaefer, der bei General Electric in Schenectady mit Irving Langmuir zusammenarbeitete, ein Stück Trockeneis in eine mit unterkühltem Nebel gefüllte Gefriertruhe und sah, wie sich der Nebel augenblicklich in Eiskristalle verwandelte.[^schaefer-1946] Am 13. November streute er aus einem Flugzeug zerstoßenes Trockeneis in eine Wolkenschicht über dem Westen von Massachusetts, und Schneeschleier fielen aus ihr herab. Wenige Wochen später entdeckte sein Kollege Bernard Vonnegut, dass ein Rauch aus Silberiodid, dessen Kristalle denen des Eises ähneln, dasselbe bewirkt. Die Beherrschung des Wetters schien nahe. Achtzig Jahre später sind die Ergebnisse bescheiden. Erst 2017 verfolgte ein Radar über den Bergen von Idaho Linien geimpfter Wolken, bis Schnee aus ihnen fiel, und die Mengen waren gering.[^french-2018]\n\n## Tropfen zählen mit Radiowellen\n\nDer Krieg gab der Meteorologie ein neues Instrument. Die Radarbeobachter der frühen 1940er-Jahre fanden ihre Schirme von Schauern gestört, und nach dem Krieg wurde aus der Störung das Signal. In Montreal zeigten Stewart Marshall und Walter Palmer 1948, wie die Größen der Regentropfen das [[radar-reflectivity|Radarecho]] mit der Regenrate verknüpfen.[^marshall-palmer-1948] Ein Jahr später stoppten Ross Gunn und Gilbert Kinzer die Zeit, in der elektrisch geladene Tropfen durch eine Reihe von Ringen fielen, und bestimmten die [[terminal-velocity|Fallgeschwindigkeiten]], die bis heute jedes Lehrbuch zitiert.[^gunn-kinzer-1949] Seit 1997 blicken Regenradare auch aus der Umlaufbahn herab, und seit 2014 kartiert eine Flotte von Satelliten jede halbe Stunde Regen und Schnee auf nahezu dem gesamten Globus.[^skofronick-jackson-2017] Die Ozeane, auf die vier Fünftel allen Regens fallen und auf denen es fast keine Regenmesser gibt, werden endlich beobachtet.\n\n## Die Kette nach heutigem Stand\n\nZusammengenommen ist die Entstehung von Regen eine Kette aus fünf Gliedern, und jedes einzelne muss halten.\n\n| Glied | Was geschieht | Was es braucht |\n| Nachschub | Wasser verdunstet, überwiegend aus dem Meer | 2,5 MJ je Kilogramm |\n| Hebung | Luft steigt auf und kühlt um 9,8 °C pro km ab, bis sie gesättigt ist | eine Front, ein Gebirge oder erwärmten Boden |\n| Keim | Dampf kondensiert an Kernen zu Tröpfchen von etwa 20 µm Durchmesser | eine Übersättigung von einigen Zehntelprozent |\n| Wachstum | Tröpfchen stoßen zusammen und verschmelzen, oder Eiskristalle wachsen und sammeln sie ein | etwa eine halbe Stunde und eine einige Kilometer mächtige Wolke |\n| Fall | Tropfen von 1 bis 5 mm erreichen den Boden | Luft unter der Wolke, die so feucht ist, dass die Tropfen nicht verdunsten |\n\nDie meisten Wolken scheitern am vierten Glied. Sie entstehen, ziehen dahin und verdunsten wieder, ohne einen Tropfen abzugeben, und selbst aus einer Gewitterwolke verdunstet ein großer Teil des Regens auf dem Weg nach unten. Das Erstaunliche am Regen ist, dass ein Prozess, der bei jedem Schritt so verschwenderisch ist, Jahr für Jahr eine halbe Million Kubikkilometer Wasser zur Oberfläche zurückbringt, etwa [[residence-time|neun Tage]], nachdem es sie verlassen hat.\n\n## Was die Erwärmung mit dem Regen macht\n\nEine wärmere Atmosphäre verändert die Kette an beiden Enden. Die erste Veränderung betrifft den Nachschub. Der [[saturation-vapour-pressure|Sättigungsdampfdruck]] steigt mit jedem Grad um etwa 7 %, und Messungen bestätigen, dass der Wasserdampf über den Ozeanen ungefähr in diesem Maß zugenommen hat.[^dai-trenberth-2025] Folgte der Regen einfach nach, würde die Welt mit jedem Grad um 7 % nasser.\n\nDas tut er nicht, denn Regen ist auch ein Transport von Wärme. Jedes Kilogramm, das kondensiert, hinterlässt 2,5 MJ in der Atmosphäre, und auf Dauer muss die Atmosphäre diese Wärme in den Weltraum abstrahlen. Ihre Fähigkeit dazu wächst nur um 1 bis 3 % pro Grad Erwärmung, und schneller kann der globale [[precipitation|Niederschlag]] nicht zunehmen.[^allen-ingram-2002][^held-soden-2006]\n\nZusammen haben die beiden Zahlen eine Konsequenz, die sich leicht aussprechen und schwer aushalten lässt. Wenn die Luft 7 % mehr Wasser trägt und die gesamte Regenmenge um 2 % steigt, bringt jeder einzelne Regenfall mehr, und es muss seltener regnen. Ein einzelner Platzregen schöpft aus dem Dampf, der gerade vorhanden ist, und die stärksten Tagesniederschläge nehmen tatsächlich um etwa 7 % pro Grad zu; Extreme von einer Stunde Dauer wachsen in manchen Regionen noch schneller.[^ipcc-ar6-wg1] Zwischen den Regenfällen entzieht die wärmere Luft dem Boden das Wasser rascher. Mehr Überschwemmungen und mehr Dürren folgen aus derselben Physik.\n\nWo der Regen fallen wird, ist schwerer zu sagen. Winde tragen Wasserdampf aus den Regionen, in denen die [[evaporation|Verdunstung]] den Regen übersteigt, in jene, in denen der Regen die Verdunstung übersteigt, und mit mehr Dampf tragen sie mehr davon: Feuchte Regionen sollten feuchter werden und trockene trockener. Über den Ozeanen gilt die Regel. Über Land versagt sie weitgehend, weil sich das Land schneller erwärmt als das Meer und weil es kein Wasser verdunsten kann, das es nicht hat.[^byrne-ogorman-2015] Dort hängt das Ergebnis von kleinen Verschiebungen der Zugbahnen der Tiefdruckgebiete und der Reichweite der Monsune ab, und darüber sind sich die Modelle noch nicht einig.\n\n## Worin sich gebildete Erwachsene oft irren\n\n- **„Wolken bestehen aus Wasserdampf.“** Dampf ist unsichtbar. Eine Wolke besteht aus flüssigen Tröpfchen oder Eiskristallen, und sie ist schwer: Ein Schönwetter-Cumulus von einem Kilometer Durchmesser enthält etwa 500 Tonnen Wasser.\n- **„Wolken schweben.“** Jedes Tröpfchen fällt, mit etwa einem Zentimeter pro Sekunde. Die Wolke bleibt oben, weil die Luft in ihr schneller aufsteigt, in einem [[updraft|Aufwind]], und weil Tröpfchen, die unten aus ihr heraussinken, verdunsten, während sich neue bilden.\n- **„Warme Luft kann mehr Wasser halten.“** Die Luft hat damit nichts zu tun. Die Grenze ist eine Eigenschaft des Wassers und wäre in einem leeren Gefäß dieselbe. Warmer Dampf kann schlicht dichter werden, bevor er kondensiert.\n- **„Eine Wolke regnet, wenn sie voll ist.“** Keine Wolke läuft voll. Es regnet, wenn einige Tröpfchen so groß geworden sind, dass sie schneller fallen, als die Luft aufsteigt, und viele Wolken mit reichlich Wasser kommen nie so weit.\n- **„Regentropfen haben Tränenform.“** Kleine sind Kugeln, große sind unten abgeflacht, und keiner hat einen Zipfel.\n- **„Es kann zu kalt zum Schneien sein.“** Das kann es nicht. Aber Luft von −20 °C kann nur ein Sechstel des Dampfes tragen, den sie bei 0 °C trägt; die stärksten Schneefälle kommen deshalb, wenn es gerade eben kalt genug ist.\n\n## Zum Ausprobieren\n\n1. **Die Wolkenuntergrenze bestimmen.** Entnehmen Sie an einem Tag mit Haufenwolken einem Wetterbericht die Temperatur und den [[dew-point|Taupunkt]]. Multiplizieren Sie die Differenz mit 125 m. Das Ergebnis ist das [[lifting-condensation-level|Hebungskondensationsniveau]]; vergleichen Sie es mit der Wolkenuntergrenze, die der nächstgelegene Flughafen meldet.\n2. **Eine Wolke in der Flasche erzeugen.** Spülen Sie eine durchsichtige Plastikflasche mit warmem Wasser aus, verschließen Sie sie, drücken Sie sie kräftig zusammen und lassen Sie los. Nichts geschieht. Lassen Sie nun den Rauch eines ausgeblasenen Streichholzes in die Flasche und wiederholen Sie den Versuch. Bei jedem Loslassen erscheint Nebel: Die sich ausdehnende Luft kühlt ab, und der Rauch liefert die Kerne. Das ist Aitkens Experiment.\n3. **Die Tropfen einfangen.** Halten Sie ein Tablett mit Mehl einige Sekunden lang in den Regen. Jeder Tropfen bildet ein Teigkügelchen. Lassen Sie die Kügelchen trocknen, sieben Sie sie heraus und vergleichen Sie einen Nieselregen mit einem Gewitterschauer.\n4. **Einen Regenmesser bauen.** Jedes Gefäß mit geraden Wänden eignet sich. Die Wasserhöhe in Millimetern ist der Regen in Litern pro Quadratmeter. Vergleichen Sie die Messwerte einer Woche mit denen der nächstgelegenen amtlichen Station.\n5. **Das Radar lesen.** Öffnen Sie eine Wetterradarkarte, während es regnet. Nach der Marshall-Palmer-Beziehung bedeuten 30 dBZ etwa 3 mm/h, 40 dBZ etwa 12 mm/h und 50 dBZ etwa 50 mm/h. Prüfen Sie den ersten Wert an Ihrem Regenmesser.\n\n## Noch offen\n\nMehr als drei Jahrhunderte nachdem Halley die Bilanz des Mittelmeers aufgestellt hat, stehen die Zahlen im Großen fest, im Kleinen nicht. Noch kann niemand aus ersten Prinzipien berechnen, wie Tröpfchen in einer halben Stunde von einem Radius von 15 µm auf einen von 40 µm anwachsen, wie viele Eiskristalle eine kalte Wolke enthalten wird oder wie sehr die Partikel, die der Mensch in die Luft bringt, die Wolken verändert haben.[^grabowski-wang-2013] Die Modelle, mit denen Klimaprojektionen gerechnet werden, können keinen einzelnen Schauer auflösen, und jene, die es können, beginnen gerade erst, den ganzen Globus abzudecken. Das letzte Glied der Kette ist das schwächste: Ob eine bestimmte Wolke regnen wird, lässt sich noch immer leichter beobachten als vorhersagen."
+      },
+      "quiz": {
+        "residence": {
+          "q": "Schätzen Sie: Wie viele Tage verbringt ein Wassermolekül im Mittel in der Atmosphäre, zwischen dem Verdunsten und dem Fallen als Regen oder Schnee?",
+          "unit": "Tage",
+          "explain": "Die Atmosphäre enthält etwa 12.900 km³ Wasser, und rund 505.000 km³ durchlaufen sie jedes Jahr. Vorrat geteilt durch Durchfluss ergibt etwa neun Tage. Für den Ozean ergibt dieselbe Rechnung rund dreitausend Jahre."
+        },
+        "clausius": {
+          "q": "Um wie viel steigt der Sättigungsdampfdruck des Wassers ungefähr, wenn sich die Luft um 1 °C erwärmt?",
+          "options": [
+            "Um etwa 1 %",
+            "Um etwa 7 %",
+            "Um etwa 25 %"
+          ],
+          "explain": "Das ist die Clausius-Clapeyron-Gleichung im Bereich alltäglicher Temperaturen: etwa 7 % pro Grad, was die Sättigungsgrenze ungefähr alle 10 °C verdoppelt. Deshalb führen tropische Regengüsse so viel mehr Wasser als polare Schneefälle."
+        },
+        "shape": {
+          "q": "Welche Form hat ein Regentropfen von 4 mm Durchmesser im Fallen?",
+          "options": [
+            "Eine Träne mit spitzem Ende",
+            "Eine perfekte Kugel",
+            "Ein abgeflachtes Brötchen mit fast ebener Unterseite"
+          ],
+          "explain": "Die Oberflächenspannung hält kleine Tropfen rund. Bei einem großen Tropfen drückt die Luft, durch die er fällt, die Unterseite flach. Kein fallender Tropfen hat ein spitzes Ende: Die Tränenform ist eine Konvention der Zeichner."
+        },
+        "no-nuclei": {
+          "q": "Was würde geschehen, wenn die Luft überhaupt keine Partikel enthielte, an denen Wasserdampf kondensieren kann?",
+          "options": [
+            "Wolken würden bei derselben Luftfeuchtigkeit entstehen, nur langsamer",
+            "Es würde keine Wolke entstehen, bis die relative Luftfeuchtigkeit mehrere Hundert Prozent erreicht",
+            "Es würde ständig regnen, weil nichts das Wasser oben hielte"
+          ],
+          "explain": "Ein Tröpfchen aus reinem Wasser, das mit wenigen Molekülen beginnt, hat eine so stark gekrümmte Oberfläche, dass es sofort wieder verdunstet. Ohne Kondensationskerne erscheinen Tröpfchen erst bei einer Luftfeuchtigkeit von mehreren Hundert Prozent, die die Atmosphäre nie erreicht."
+        },
+        "bergeron": {
+          "q": "In einer Wolke bei −15 °C existieren Eiskristalle und unterkühlte Tröpfchen nebeneinander. Was geschieht?",
+          "options": [
+            "Die Kristalle wachsen, während die Tröpfchen verdunsten",
+            "Die Tröpfchen wachsen, während die Kristalle schrumpfen",
+            "Beide wachsen gleich schnell"
+          ],
+          "explain": "Der Sättigungsdampfdruck über Eis ist bei gleicher Temperatur niedriger als über flüssigem Wasser. Luft, die für die Tröpfchen gerade gesättigt ist, ist gegenüber dem Eis übersättigt, also strömt Wasserdampf von den Tröpfchen zu den Kristallen. Das ist der Bergeron-Prozess."
+        }
+      }
+    }
+  },
+  "figures": {
+    "kitchen-rain": {
+      "caption": "Regen in der Küche. Das warme Wasser spielt das Meer, der kalte Deckel spielt den kalten Himmel, und die Tropfen, die sich unter dem Deckel sammeln und herunterfallen, sind der Regen.",
+      "alt": "Ein Topf mit warmem Wasser. Dampfschwaden steigen daraus zu einem kalten Deckel auf, den eine Hand im Topfhandschuh über den Topf hält. Unter dem Deckel hängen Wassertropfen und fallen zurück in den Topf.",
+      "water": "Warmes Wasser: das Meer",
+      "vapour": "Das Wasser steigt in die Luft",
+      "lid": "Kalter Deckel: kalter Himmel",
+      "drops": "Tropfen wachsen und fallen: Regen",
+      "adult": "Ein Erwachsener hält den Deckel"
+    },
+    "drop-journey": {
+      "caption": "Die Reise eines Wassertropfens. Sie endet nie: Vom Meer aus macht sich der Tropfen wieder auf den Weg.",
+      "alt": "Fünf runde Bilder im Kreis, verbunden durch Pfeile im Uhrzeigersinn: das Meer, ein Tropfen, der in den Himmel aufsteigt, eine weiße Wolke, eine graue Wolke mit Regen und ein Fluss, der zurück ins Meer fließt. In der Mitte scheint eine lächelnde Sonne.",
+      "sun": "Die Sonne wärmt das Meer",
+      "sea": "Das Meer",
+      "up": "Hinauf in den Himmel",
+      "cloud": "Eine Wolke",
+      "rain": "Regen",
+      "river": "Der Fluss"
+    },
+    "water-cycle": {
+      "caption": "Der Wasserkreislauf. Orangefarbene Pfeile: Wasser, das als unsichtbarer Dampf durch die Luft aufsteigt. Blaue Pfeile: flüssiges Wasser. Der gepunktete Pfeil ist der Wind, der die Wolken über das Land trägt. Die Höhen sind stark übertrieben.",
+      "alt": "Eine vorn aufgeschnittene Landschaft: links das Meer, eine Ebene mit Bäumen und einem Fluss, rechts Berge. Pfeile zeigen die Verdunstung aus dem Meer, die Transpiration der Bäume, die Kondensation zu Wolken, den Niederschlag über den Bergen, den Abfluss im Fluss, die Versickerung in den Boden und das langsame Fließen des Grundwassers zurück zum Meer.",
+      "evaporation": "Verdunstung",
+      "transpiration": "Transpiration",
+      "condensation": "Kondensation",
+      "precipitation": "Niederschlag",
+      "runoff": "Abfluss",
+      "infiltration": "Versickerung",
+      "groundwater": "Grundwasserstrom"
+    },
+    "rain-shadow": {
+      "caption": "Ein Regenschatten. Die Zahlen sind ein Beispiel: Aufsteigende Luft kühlt um etwa 10 °C pro Kilometer ab, bis sich Wolken bilden, und in der Wolke um etwa 6 °C pro Kilometer; absinkende Luft erwärmt sich auf dem ganzen Weg nach unten um etwa 10 °C pro Kilometer.",
+      "alt": "Ein Gebirge im Querschnitt, links das Meer. Wind vom Meer drückt feuchte Luft den Hang hinauf, wo sie sich von 20 Grad auf 4 Grad am 2.000 Meter hohen Gipfel abkühlt und Wolken und Regen bildet. Auf der anderen Seite sinkt die Luft ab, erwärmt sich auf 24 Grad und ist trocken: Das Land dort liegt im Regenschatten.",
+      "wind": "Wind vom Meer",
+      "rising": "Feuchte Luft steigt, kühlt ab",
+      "sinking": "Trockene Luft sinkt, wird wärmer",
+      "wet": "Feuchte Seite",
+      "dry": "Regenschatten",
+      "wetRain": "{mm} mm Regen pro Jahr",
+      "dryRain": "{mm} mm Regen pro Jahr",
+      "temp": "{t} °C",
+      "height": "{h} m"
+    },
+    "rain-snow-hail": {
+      "caption": "Was am Boden ankommt, hängt von der Luft auf dem Weg nach unten ab. Die gestrichelte Linie markiert die Höhe, in der die Temperatur 0 °C beträgt; darüber, wo das Blau dunkler ist, ist die Luft kälter. Das aufgeschnittene Hagelkorn zeigt Schichten aus trübem und klarem Eis, die eine nach der anderen an ihm festgefroren sind, während die aufsteigende Luft es oben hielt.",
+      "alt": "Vier Luftsäulen, jede mit einer Wolke über dem Boden und einer gestrichelten Linie in der Höhe, in der es 0 Grad sind. In der ersten ist die ganze Wolke wärmer als 0 Grad, und Tropfen fallen als Regen. In der zweiten fällt Schnee aus einer kalten Wolke und schmilzt unterhalb der Linie zu Regen. In der dritten friert es bis ganz unten, und Schnee erreicht den Boden. In der vierten hat eine hohe Gewitterwolke einen starken Aufwind; Hagelkörner werden darin nach oben getragen, wachsen und fallen daneben heraus, wenn sie zu schwer sind. Neben der Wolke zeigt ein halbiertes Hagelkorn seine Schichten.",
+      "zero": "0 °C",
+      "rainTitle": "Regen",
+      "rainNote": "Warme Wolke: Tröpfchen verschmelzen zu Tropfen.",
+      "meltTitle": "Regen aus Schnee",
+      "meltNote": "Schneeflocken schmelzen unterwegs.",
+      "snowTitle": "Schnee",
+      "snowNote": "Frost bis hinunter zum Boden.",
+      "hailTitle": "Hagel",
+      "hailNote": "Aufwind hält das Eis oben, während Wasser daran festfriert, Schicht um Schicht.",
+      "updraft": "Aufwind"
+    },
+    "saturation-curve": {
+      "caption": "Oben: Luft von 25 °C, die halb so viel Dampf enthält, wie sie enthalten könnte. Wird sie abgekühlt, ohne Dampf zu verlieren, wandert sie nach links, bis sie an ihrem Taupunkt auf die Kurve trifft. Unten: Unter 0 °C gibt es zwei Kurven, und Eis begnügt sich mit weniger Dampf als unterkühltes Wasser. Beide Kurven folgen der Magnus-Formel.",
+      "alt": "Zwei Diagramme des Dampfdrucks über der Temperatur. Im oberen steigt die Sättigungskurve über Wasser immer steiler an, von etwa 1 Hektopascal bei minus 20 Grad auf 56 bei 35 Grad; ein Punkt bei 25 Grad und 15,8 Hektopascal, der Hälfte des Sättigungswerts von 31,6, ist durch einen Pfeil mit der Kurve am Taupunkt von 13,9 Grad verbunden. Das untere Diagramm vergrößert den Bereich von minus 25 bis 0 Grad, in dem die Kurve über Eis unter der Kurve über unterkühltem Wasser liegt; am größten ist der Abstand, 0,28 Hektopascal, bei etwa minus 12 Grad.",
+      "axisE": "Dampfdruck (hPa)",
+      "axisT": "Temperatur (°C)",
+      "curve": "Sättigung über flüssigem Wasser",
+      "regions": "Über der Kurve kondensiert Dampf. Darunter verdunstet Wasser.",
+      "saturated": "Sättigung bei {t} °C: {e} hPa",
+      "dew": "Taupunkt: {t} °C",
+      "parcel": "Luft von {t} °C mit {rh} % relativer Feuchte",
+      "zoom": "Unter 0 °C, vergrößert",
+      "gap": "Zwischen den Kurven ist die Luft für Eis gesättigt, für Wasser nicht: Kristalle wachsen, Tröpfchen verdunsten.",
+      "water": "über unterkühltem Wasser",
+      "ice": "über Eis",
+      "widest": "Größter Abstand, {e} hPa, nahe {t} °C",
+      "cooling": "Abkühlung"
+    },
+    "kohler-curve": {
+      "caption": "Berechnet für ein Kochsalzkorn mit einem Trockenradius von 0,05 µm bei 10 °C. Links vom Maximum braucht ein Tröpfchen, das ein wenig wächst, mehr Feuchte als zuvor und schrumpft deshalb wieder. Rechts davon braucht es weniger und wächst deshalb weiter. Eine Wolke entsteht, wo die Feuchte das Maximum überschreitet, hier bei 100,11 %.",
+      "alt": "Ein Diagramm der relativen Luftfeuchtigkeit, bei der ein Tröpfchen weder wächst noch schrumpft, aufgetragen über seinem Radius von 0,2 bis 10 Mikrometern auf einer logarithmischen Skala. Eine gestrichelte Kurve für die Krümmung allein fällt von über 100 Prozent gegen 100 ab; eine gestrichelte Kurve für das gelöste Salz allein steigt von unter 100 Prozent gegen 100 an. Ihr Produkt, die Köhler-Kurve, steigt bis zu einem Maximum von 100,11 Prozent bei einem Radius von 0,66 Mikrometern und sinkt dann langsam gegen 100. Links vom Maximum ist das Tröpfchen ein stabiles Dunsttröpfchen, rechts davon ist es aktiviert.",
+      "axisY": "Relative Feuchte im Gleichgewicht mit dem Tröpfchen",
+      "axisX": "Radius des Tröpfchens (µm)",
+      "percent": "{v} %",
+      "kelvin": "Krümmung allein: Ein Tröpfchen aus reinem Wasser braucht über 100 %",
+      "raoult": "Gelöstes Salz allein: Das Tröpfchen braucht unter 100 %",
+      "kohler": "Beides zusammen: die Köhler-Kurve",
+      "haze": "Dunsttröpfchen: stabil",
+      "activated": "Nach dem Maximum ist das Tröpfchen aktiviert: Es wächst ohne weiteren Anstieg der Feuchte"
+    },
+    "drop-sizes": {
+      "caption": "Fünf Größen, vom Kern bis zum großen Regentropfen, mit der Geschwindigkeit, mit der jede in Bodennähe durch ruhende Luft fällt. Die oberen Bilder sind nicht maßstabsgetreu, der Streifen unten ist es. Die Formen der beiden Regentropfen sind die von Beard und Chuang (1987) berechneten: unten abgeflacht, nie eine Träne.",
+      "alt": "Eine logarithmische Skala der Durchmesser von 0,1 Mikrometer bis 5 Millimeter mit fünf Marken: ein Kondensationskern von 0,1 Mikrometer, der etwa 10 Zentimeter am Tag sinkt, ein Wolkentröpfchen von 20 Mikrometern, das mit 1,2 Zentimetern pro Sekunde fällt, ein Nieseltropfen von 0,2 Millimetern mit 0,7 Metern pro Sekunde, ein Regentropfen von 2 Millimetern mit 6,5 Metern pro Sekunde und ein großer Regentropfen von 5 Millimetern mit 9,1 Metern pro Sekunde, der unten abgeflacht ist wie ein Brötchen. Ein Streifen darunter zeigt die vier Tropfen im selben Maßstab: Das Wolkentröpfchen ist neben den Regentropfen ein kaum sichtbarer Punkt.",
+      "axis": "Durchmesser; jeder Schritt der Skala bedeutet das Zehnfache",
+      "um": "{v} µm",
+      "mm": "{v} mm",
+      "nucleus": "Kondensationskern",
+      "droplet": "Wolkentröpfchen",
+      "drizzle": "Nieseltropfen",
+      "rain": "Regentropfen",
+      "large": "Großer Regentropfen",
+      "perDay": "sinkt etwa {v} cm am Tag",
+      "cms": "{v} cm/s",
+      "ms": "{v} m/s",
+      "oneScale": "Die vier Tropfen im selben Maßstab"
+    },
+    "water-budget": {
+      "caption": "Das Wasser der Erde in einem Jahr. Beide Seiten gleichen sich aus: 434 + 71 verdunsten und 398 + 107 fallen. Das Land erhält 36 mehr, als es zurückgibt, und seine Flüsse führen genau diese Menge ins Meer zurück. Ströme nach Chahine (1992), Vorräte nach Shiklomanov (1993).",
+      "alt": "Ein Schema des Ozeans, des Landes und der Atmosphäre darüber, verbunden durch Pfeile, deren Breite den Strom in Tausend Kubikkilometern pro Jahr zeigt: 434 verdunsten aus dem Ozean und 398 fallen auf ihn zurück, 107 fallen auf das Land und 71 kehren von dort zurück, 36 werden als Dampf vom Meer zum Land getragen und 36 fließen in Flüssen zurück. Die Atmosphäre enthält 12,9, der Ozean 1.338.000, Eis und Schnee 24.100 und das Grundwasser 23.400 Tausend Kubikkilometer.",
+      "air": "Atmosphäre",
+      "residence": "{stock} ÷ {flow} pro Jahr ≈ {days} Tage in der Luft",
+      "transport": "landeinwärts getragen",
+      "evaporation": "Verdunstung",
+      "precipitation": "Niederschlag",
+      "evapotranspiration": "Verdunstung und Transpiration",
+      "runoff": "Abfluss",
+      "ocean": "Ozean",
+      "land": "Land",
+      "ice": "Eis und Schnee",
+      "ground": "Grundwasser",
+      "units": "Vorräte in Tausend km³, Ströme in Tausend km³ pro Jahr. Die Breite eines Pfeils zeigt die Größe des Stroms.",
+      "number": "{v}"
+    }
+  }
+}

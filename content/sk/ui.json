@@ -113,7 +113,7 @@
     "chooseLevel": "Kto číta?",
     "levelNote": "Stupeň môžeš kedykoľvek zmeniť, na každej stránke.",
     "categories": "Všetky okruhy",
-    "growing": "Encyklopédia rastie. Jedna téma je hotová, ostatné sú na ceste.",
+    "growing": "Encyklopédia rastie. {n, plural, one {Jedna téma je hotová} =2 {Dve témy sú hotové} few {# témy sú hotové} other {# tém je hotových}}, ostatné sú na ceste.",
     "topicCount": "{n, plural, one {# otázka} few {# otázky} other {# otázok}}",
     "open": "Otvoriť: {title}",
     "search": {

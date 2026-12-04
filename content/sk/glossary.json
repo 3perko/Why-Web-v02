@@ -124,6 +124,121 @@
       "term": "Cirkadiánny rytmus",
       "l2": "Vnútorné hodiny živých tvorov, ktorých chod sa opakuje približne každých 24 hodín. Vďaka nim sme v noci ospalí a cez deň bdelí, aj keď nemáme hodinky.",
       "l3": "Biologický cyklus dlhý približne 24 hodín, ktorý vzniká vnútri organizmu a pretrváva aj v stálych podmienkach. U človeka sídli centrálny oscilátor v suprachiazmatickom jadre hypotalamu; jeho voľne bežiaca perióda je v priemere asi 24,2 hodiny a so slnečným dňom ho synchronizuje najmä svetlo. Riadi spánok, telesnú teplotu a vylučovanie hormónov, napríklad melatonínu."
+    },
+    "water-cycle": {
+      "term": "Kolobeh vody",
+      "l2": "Nekonečná cesta vody medzi morom, vzduchom a pevninou. Voda sa vyparuje, tvorí oblaky, padá ako dážď alebo sneh a tečie späť do mora.",
+      "l3": "Nepretržitý obeh vody medzi oceánom, atmosférou a pevninou, poháňaný slnečným ohrevom a gravitáciou. Každý rok sa vyparí a znova spadne asi 505 000 km³ vody; približne 86 % tohto množstva sa vyparí z oceánov. Zrážky na pevnine tam prevyšujú výpar asi o 36 000 km³ za rok a tento prebytok sa vracia do mora ako odtok."
+    },
+    "evaporation": {
+      "term": "Vyparovanie",
+      "l2": "Premena kvapalnej vody na vodnú paru, neviditeľný plyn. Takto zmizne mláka a takto uschne mokrá bielizeň na šnúre.",
+      "l3": "Prechod z kvapalného skupenstva do plynného na povrchu kvapaliny pri teplote pod bodom varu, keď z nej unikajú molekuly s dostatočnou energiou. Pri 20 °C spotrebuje asi 2,45 MJ na kilogram, pričom toto teplo odoberá povrchu, a jeho rýchlosť rastie s rozdielom medzi tlakom nasýtenej vodnej pary pri povrchu a tlakom vodnej pary vo vzduchu nad ním. Oceány takto strácajú vrstvu hrubú asi 1,2 m za rok."
+    },
+    "transpiration": {
+      "term": "Transpirácia",
+      "l2": "Vydávanie vodnej pary rastlinami cez drobné otvory v listoch. Veľký strom môže za letný deň poslať do vzduchu niekoľko stoviek litrov vody.",
+      "l3": "Výdaj vodnej pary rastlinami cez prieduchy listov, cena za príjem oxidu uhličitého. Spolu s vyparovaním z pôdy a z mokrých povrchov tvorí evapotranspiráciu, ktorá vracia do vzduchu asi dve tretiny zrážok spadnutých na pevninu. Transpirácia je jej väčšou časťou, podľa väčšiny odhadov tvorí okolo 60 %."
+    },
+    "water-vapour": {
+      "term": "Vodná para",
+      "l2": "Voda v podobe neviditeľného plynu, ktorý je primiešaný do vzduchu. Biely obláčik nad kanvicou nie je para: sú to drobné kvapôčky, ktoré sa už zmenili späť na kvapalinu.",
+      "l3": "Voda v plynnom skupenstve. Tvorí od takmer nuly do približne 4 % objemu vzduchu a asi 0,25 % hmotnosti atmosféry, čo zodpovedá vrstve kvapalnej vody hrubej 25 mm. Jej molárna hmotnosť 18 g/mol je nižšia než 29 g/mol suchého vzduchu, takže vlhký vzduch je pri rovnakej teplote a tlaku ľahší než suchý. Je to najdôležitejší skleníkový plyn."
+    },
+    "condensation": {
+      "term": "Kondenzácia",
+      "l2": "Premena vodnej pary späť na kvapalnú vodu, keď sa vzduch ochladí. Tak vznikajú kvapky na studenom pohári, rosa na tráve aj kvapôčky v oblaku.",
+      "l3": "Prechod z plynného skupenstva do kvapalného, ku ktorému dochádza, keď tlak vodnej pary prekročí tlak nasýtenej vodnej pary nad povrchom, ktorý je k dispozícii. Uvoľňuje sa pri nej latentné teplo spotrebované pri vyparovaní, asi 2,5 MJ/kg. V atmosfére sa začína na kondenzačných jadrách pri relatívnej vlhkosti o zlomok percenta vyššej než 100 %."
+    },
+    "precipitation": {
+      "term": "Zrážky",
+      "l2": "Všetka voda, ktorá padá z oblakov na zem: dážď, mrholenie, sneh, dážď so snehom a krúpy. Merajú sa v milimetroch: jeden milimeter je jeden liter na každý meter štvorcový.",
+      "l3": "Kvapalná alebo tuhá voda, ktorá padá z atmosféry a dopadne na zemský povrch: dážď (kvapky s priemerom 0,5 mm a viac), mrholenie (menšie kvapky), sneh, zmrznutý dážď, krúpky a krúpy. Merajú sa ako výška vodnej vrstvy, pričom 1 mm zodpovedá 1 kg/m². Globálny priemer je asi 990 mm za rok, čiže 2,7 mm za deň."
+    },
+    "relative-humidity": {
+      "term": "Relatívna vlhkosť",
+      "l2": "Údaj o tom, koľko vodnej pary vzduch obsahuje v porovnaní s najväčším množstvom, aké by pri danej teplote mohol obsahovať; udáva sa v percentách. Pri 100 % je vzduch nasýtený a môže vzniknúť hmla alebo rosa.",
+      "l3": "Pomer tlaku vodnej pary e k tlaku nasýtenej vodnej pary E pri tej istej teplote, RH = e / E, vyjadrený v percentách. Keďže E rastie približne o 7 % na stupeň, vzduch s teplotou 20 °C a vlhkosťou 50 % dosiahne 100 %, keď sa ochladí na 9,3 °C, bez akejkoľvek zmeny obsahu vody. V oblakoch prekračuje 100 % najviac asi o 1 %."
+    },
+    "dew-point": {
+      "term": "Rosný bod",
+      "l2": "Teplota, na ktorú sa musí vzduch ochladiť, aby sa jeho vodná para začala meniť na kvapôčky. Za jasnej noci sa tráva ochladí pod túto teplotu a vznikne rosa.",
+      "l3": "Teplota, na ktorú treba vzduch ochladiť pri stálom tlaku a stálom obsahu vody, aby sa stal nasýteným vzhľadom na kvapalnú vodu. Obrátením Magnusovho vzorca vychádza rosný bod 243,12 × ln(e / 6,112) / (17,62 − ln(e / 6,112)) v °C, kde e je tlak vodnej pary v hPa. V blízkosti nasýtenia leží rosný bod asi o 1 °C pod teplotou vzduchu na každých 5 % relatívnej vlhkosti pod 100 %."
+    },
+    "saturation-vapour-pressure": {
+      "term": "Tlak nasýtenej vodnej pary",
+      "l2": "Najvyšší tlak, aký môže vodná para pri danej teplote dosiahnuť, kým nezačne kondenzovať. Čím je teplejšie, tým je táto hranica vyššia: teplý vzduch môže obsahovať oveľa viac pary než studený.",
+      "l3": "Tlak vodnej pary, ktorá je v rovnováhe s rovným povrchom čistej vody alebo ľadu. Závisí iba od teploty, a to podľa Clausiovej–Clapeyronovej rovnice d(ln E)/dT = L / (R T²), kde L je latentné teplo vyparovania a R plynová konštanta vodnej pary. Magnusov vzorec E = 6,112 hPa × exp(17,62 T / (243,12 + T)), s T v °C, dáva 6,1 hPa pri 0 °C, 23,3 hPa pri 20 °C a 42,3 hPa pri 30 °C. Nad ľadom je nižší než nad prechladenou vodou s rovnakou teplotou."
+    },
+    "condensation-nucleus": {
+      "term": "Kondenzačné jadro",
+      "l2": "Zrnko prachu, soli alebo dymu, ktoré sa vznáša vo vzduchu a na ktorom vodná para kondenzuje na kvapôčku. Na takom zrnku sa začala každá oblačná kvapôčka.",
+      "l3": "Aerosólová častica, na ktorej kondenzuje vodná para. Oblačné kondenzačné jadrá, teda tie, ktoré sa aktivujú pri presýteniach skutočných oblakov (pod približne 1 %), majú zvyčajne priemer 0,05 až 1 µm a tvorí ich morská soľ, sírany, organické látky, prach alebo sadze. Ich počet siaha od približne 100 na cm³ v čistom oceánskom vzduchu po niekoľko tisíc nad pevninou. Köhlerova teória určuje kritické presýtenie častice z jej veľkosti a rozpustnosti."
+    },
+    "adiabatic-cooling": {
+      "term": "Adiabatické ochladzovanie",
+      "l2": "Ochladzovanie vzduchu, ktorý stúpa a rozpína sa bez toho, aby dostával teplo zvonka. Opak sa deje v pumpe na bicykel: vzduch, ktorý sa stláča, sa zohrieva.",
+      "l3": "Pokles teploty plynu, ktorý sa rozpína bez výmeny tepla s okolím: práca vykonaná pri rozpínaní sa berie z jeho vnútornej energie. Stúpajúci nenasýtený vzduch sa ochladzuje podľa suchoadiabatického gradientu 9,8 °C na km, čo je tiažové zrýchlenie delené mernou tepelnou kapacitou vzduchu. V nasýtenom vzduchu znižuje latentné teplo kondenzácie tento gradient na približne 4 °C na km v teplom vlhkom vzduchu pri zemi a asi 6 °C na km v strednej troposfére."
+    },
+    "lifting-condensation-level": {
+      "term": "Výstupná kondenzačná hladina",
+      "l2": "Výška, v ktorej sa stúpajúci vzduch ochladil natoľko, že jeho para začína kondenzovať. Vidíš ju ako plochú základňu kopovitých oblakov v letný deň.",
+      "l3": "Výška, v ktorej sa vzduchová častica adiabaticky vyzdvihnutá od zemského povrchu stane nasýtenou; určuje základňu kumulov. Teplota častice klesá o 9,8 °C na km a jej rosný bod asi o 1,8 °C na km, takže sa stretnú vo výške zhruba 125 m na každý stupeň rozdielu medzi teplotou a rosným bodom pri zemi; toto pravidlo pochádza od Jamesa Espyho. Pri rozdiele 8 °C leží základňa oblakov približne vo výške 1 000 m."
+    },
+    "coalescence": {
+      "term": "Koalescencia (splývanie kvapiek)",
+      "l2": "Splynutie dvoch kvapiek vody do jednej väčšej, keď sa dotknú. V oblaku padajúce kvapky rastú tak, že cestou zbierajú menšie kvapôčky.",
+      "l3": "Splývanie kvapiek, ktoré sa zrazia. Kvapka, ktorá padá rýchlejšie než susedné kvapky, prečeše určitý objem oblaku a zachytí časť kvapôčok, ktoré v ňom sú; tento podiel, účinnosť zachytávania, je zanedbateľný pre zberné kvapky s polomerom menším než asi 20 µm a nad touto veľkosťou prudko rastie. Rast zrážaním a splývaním kvapiek sa zrýchľuje, ako kvapka rastie, a je to jediný spôsob, akým vzniká dážď v oblakoch teplejších než 0 °C."
+    },
+    "bergeron-process": {
+      "term": "Bergeronov proces",
+      "l2": "Rast ľadových kryštálikov v oblaku na úkor kvapôčok vody okolo nich. Z kryštálikov sa stanú snehové vločky, a ak sa cestou nadol roztopia, dopadnú na zem ako dážď.",
+      "l3": "Rast ľadových kryštálikov depozíciou vodnej pary v zmiešanom oblaku, pri ktorom sa prechladené kvapôčky okolo nich vyparujú (Wegener 1911, Bergeron 1935, Findeisen 1938). Funguje preto, lebo tlak nasýtenej vodnej pary nad ľadom je nižší než nad kvapalnou vodou: o 9 % pri −10 °C a o 18 % pri −20 °C, pričom absolútny rozdiel je najväčší v blízkosti −12 °C. Takto sa začína väčšina dažďa nad kontinentmi mimo trópov."
+    },
+    "supercooled-water": {
+      "term": "Prechladená voda",
+      "l2": "Kvapalná voda, ktorá je chladnejšia než 0 °C, a predsa ešte nezamrzla. Oblačné kvapôčky často zostávajú kvapalné hlboko pod bodom mrazu a zamrznú vo chvíli, keď sa dotknú ľadu alebo krídla lietadla.",
+      "l3": "Kvapalná voda s teplotou pod bodom topenia. Mrznutie sa musí začať od ľadového zárodku a malá čistá kvapôčka ho obsahuje len zriedka, takže oblačné kvapôčky bežne zostávajú kvapalné pri −15 či −20 °C a samy od seba mrznú až v blízkosti −38 °C (homogénne mrznutie). Pri vyšších teplotách je na mrznutie potrebná ľadotvorná častica a také častice sú zriedkavé: asi jedna na liter vzduchu pri −20 °C."
+    },
+    "terminal-velocity": {
+      "term": "Ustálená pádová rýchlosť",
+      "l2": "Stála rýchlosť, ktorú padajúce teleso dosiahne, keď odpor vzduchu vyrovná jeho tiaž. Oblačná kvapôčka klesá rýchlosťou asi 1 cm za sekundu, veľká dažďová kvapka padá rýchlosťou asi 9 m za sekundu.",
+      "l3": "Stála rýchlosť, pri ktorej sa odporová sila pôsobiaca na padajúce teleso rovná jeho tiaži zmenšenej o vztlak. Pre kvapôčky s priemerom do približne 60 µm dáva Stokesov zákon v = 2 r² g ρ / (9 η), čo je asi 1,2 cm/s pri polomere 10 µm. Pre dažďové kvapky vystihuje namerané hodnoty empirický vzťah v = 9,65 − 10,3 × exp(−0,6 D), v m/s s D v mm; hodnoty sa pri 5 mm ustaľujú v blízkosti 9 m/s, pretože veľké kvapky sa splošťujú."
+    },
+    "latent-heat": {
+      "term": "Latentné teplo",
+      "l2": "Teplo, ktoré voda prijme, keď sa vyparuje alebo topí, a ktoré vráti, keď kondenzuje alebo mrzne, pričom sa jej teplota nemení. Preto ti pot ochladzuje pokožku.",
+      "l3": "Teplo pohltené alebo uvoľnené pri zmene skupenstva za stálej teploty (skupenské teplo). Pre vodu: 2,50 MJ/kg na vyparovanie pri 0 °C (2,26 MJ/kg pri 100 °C), 0,334 MJ/kg na topenie a ich súčet, 2,83 MJ/kg, na sublimáciu. Vyparovanie na povrchu a následná kondenzácia v oblakoch prenášajú zo zemského povrchu do atmosféry v globálnom priemere asi 80 W/m²."
+    },
+    "rain-shadow": {
+      "term": "Zrážkový tieň",
+      "l2": "Suchá oblasť na tej strane pohoria, ktorá je odvrátená od vetra. Vzduch sa svojho dažďa zbavil, keď stúpal po druhej strane.",
+      "l3": "Oblasť so zníženými zrážkami v záveterí horskej prekážky. Vzduch nútený stúpať po náveternom svahu sa ochladzuje, jeho para kondenzuje a spadne ako dážď; pri zostupe na záveternej strane sa otepľuje podľa suchoadiabatického gradientu 9,8 °C na km a jeho relatívna vlhkosť klesá. Príkladmi sú patagónska step východne od Ánd a Veľká panva východne od pohoria Sierra Nevada."
+    },
+    "groundwater": {
+      "term": "Podzemná voda",
+      "l2": "Voda, ktorá vsiakla do zeme a vypĺňa medzery v pôde a v horninách. Napája pramene a studne a pod zemou môže zostať tisíce rokov.",
+      "l3": "Voda v nasýtenej zóne pod hladinou podzemnej vody, kde vypĺňa póry a pukliny hornín. S objemom asi 23 miliónov km³, z čoho je približne 10,5 milióna km³ sladkej vody, je zďaleka najväčšou zásobou kvapalnej sladkej vody. Pohybuje sa rýchlosťou od metrov za deň po metre za rok a väčšina podzemnej vody v hĺbke viac než 250 m je staršia než 12 000 rokov."
+    },
+    "runoff": {
+      "term": "Odtok",
+      "l2": "Časť dažďa a roztopeného snehu, ktorá tečie po povrchu alebo pod zemou do potokov a riek a nakoniec do mora.",
+      "l3": "Časť zrážok spadnutých na pevninu, ktorú evapotranspirácia nevráti do vzduchu a ktorá sa riekami a podzemnou vodou dostane do mora: podľa rôznych odhadov 36 000 až 46 000 km³ za rok, asi tretina zrážok na pevnine. Samotná Amazonka odvádza približne šestinu tohto množstva."
+    },
+    "updraft": {
+      "term": "Výstupný prúd",
+      "l2": "Prúd stúpajúceho vzduchu. Slabé výstupné prúdy udržiavajú oblačné kvapôčky vo vzduchu; v búrkovom oblaku sú také silné, že udržia aj krúpy.",
+      "l3": "Stúpajúci prúd vzduchu. Vertikálne rýchlosti dosahujú centimetre za sekundu vo vrstevnatých oblakoch, 1 až 5 m/s v kumuloch pekného počasia a 10 až 50 m/s v jadrách silných búrok. Častica sa udrží vo vzduchu tam, kde rýchlosť výstupného prúdu prevyšuje jej ustálenú pádovú rýchlosť: krúpa s priemerom 5 cm potrebuje asi 30 m/s."
+    },
+    "radar-reflectivity": {
+      "term": "Radarová odrazivosť",
+      "l2": "Miera toho, ako silno dažďové kvapky, sneh alebo krúpy odrážajú radarový signál späť. Ukazujú ju farby na mape meteorologického radaru: čím silnejší odraz, tým silnejší dážď.",
+      "l3": "Faktor radarovej odrazivosti Z je súčet šiestych mocnín priemerov kvapiek v jednotkovom objeme, Z = Σ D⁶ v mm⁶/m³; platí, kým sú kvapky oveľa menšie než vlnová dĺžka (Rayleighov rozptyl). Udáva sa v decibeloch, dBZ = 10 log₁₀ Z. Marshallov–Palmerov vzťah Z = 200 R^1,6 ho prevádza na intenzitu dažďa R v mm/h: 23 dBZ pri 1 mm/h, 39 dBZ pri 10 mm/h a 55 dBZ pri 100 mm/h."
+    },
+    "residence-time": {
+      "term": "Doba zdržania",
+      "l2": "Priemerný čas, počas ktorého voda zostáva v jednej časti kolobehu vody, kým sa presunie ďalej: asi deväť dní vo vzduchu, niekoľko týždňov v rieke a tisíce rokov v oceáne.",
+      "l3": "Stredný čas, ktorý molekula strávi v zásobníku v ustálenom stave: zásoba delená tokom, ktorý ním prechádza, τ = M / F. Pre vodu v atmosfére dáva 12 900 km³ delených 505 000 km³ za rok približne 9 dní; pre oceány dáva 1,34 × 10⁹ km³ delených 434 000 km³ za rok približne 3 100 rokov. Je to stredná hodnota širokého, zošikmeného rozdelenia, nie doba, ktorú tam strávi každá jednotlivá molekula."
     }
   }
 }

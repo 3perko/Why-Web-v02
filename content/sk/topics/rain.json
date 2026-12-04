@@ -1,0 +1,625 @@
+{
+  "title": "Odkiaľ sa berie dážď?",
+  "short": "Slnko dvíha vodu z morí do vzduchu ako neviditeľnú paru. Vysoko v chlade sa para zhlukuje do oblakov, a keď kvapky oťažejú, padajú ako dážď. Rieky odnesú vodu naspäť do mora a cesta sa začína odznova.",
+  "levels": {
+    "1": {
+      "steps": {
+        "sea": {
+          "title": "Kvapôčka vo veľkom mori",
+          "text": "Toto je kvapôčka vody. Býva vo veľkom modrom mori so všetkými svojimi kamarátkami. Pozri, Slniečko nám máva!",
+          "alt": "Malý vznášajúci sa ostrovček, napoly zelená zem a napoly modré more. Vo vlnách sa medzi menšími kamarátkami pohupuje kvapôčka vody s veselou tvárou a ružovou mašľou a z oblohy máva usmiate Slniečko.",
+          "deep": "Scéna ukazuje malý ostrovček, napoly pevninu a napoly more, kvapôčku vody s tvárou a Slnko, ktoré máva z oblohy. To sú postavy celého príbehu: more, v ktorom voda čaká, Slnko, ktoré ju uvedie do pohybu, a jedna kvapôčka, ktorú bude vaše dieťa sledovať.\n\nSkôr než pôjdete ďalej, opýtajte sa: „Kde sme už videli veľa vody?“ Počíta sa vaňa, rybník, mláka aj more. Dieťa vo veku troch až šiestich rokov si nevie predstaviť, aké veľké je more, a ani nemusí. Stačí povedať: „Je tam viac vody než vo všetkých vaniach na svete.“\n\nVeľa detí si myslí, že dážď sa vyrába na oblohe, zakaždým nový. Tento krok nenápadne zasieva opačnú myšlienku: dážď sa začína tu dole, v mori.\n\nČo si môžete vyskúšať: napustite z vodovodu pohár vody a povedzte: „Táto voda bola kedysi v mori a raz tam bude zase.“"
+        },
+        "up": {
+          "title": "Hore na oblohu",
+          "text": "Slniečko more pekne zohreje. Kvapôčka je zrazu ľahučká ako pierko. A už sa vznáša hore, vysoko na oblohu! Teraz je taká maličká, že ju nikto nevidí.",
+          "alt": "Na more dopadá slnečný lúč. Kvapôčka sa vznáša hore do vzduchu a zmenšuje sa; vyššie stúpajú drobné iskričky tam, kde sú ostatné kvapôčky už také malé, že ich nevidno.",
+          "deep": "Scéna ukazuje more zaliate slnkom a kvapôčku, ktorá sa vznáša nahor a zmenšuje sa, až z nej zostanú iba iskričky. Iskričkami kreslíme to, čo nikto nevidí: vodu, ktorá prešla do vzduchu.\n\nToto je najťažší krok zo všetkých šiestich. Malé deti veria, že voda z vyschnutej mláky prestala existovať. Že tam stále je, len neviditeľná, je veľká myšlienka a nemusí sa uchytiť hneď dnes. Hovorte „voda odišla hore do vzduchu“, nikdy nie „voda zmizla“.\n\nJedno zjednodušenie: kvapka nevyletí nahor celá. Voda odchádza z mora po čiastočkách, ktoré sú priveľmi malé na to, aby ich bolo vidieť. Pre malé dieťa je vznášajúca sa kvapôčka dosť blízko k pravde.\n\nČo si môžete vyskúšať: v teplý deň maľujte čistou vodou na chodník, na ktorý svieti slnko. Pozorujte, ako sa obrázok stráca, a opýtajte sa: „Kam sa to podelo?“"
+        },
+        "cloud": {
+          "title": "Kamarátky spolu urobia obláčik",
+          "text": "Vysoko hore je zima. Brr! Kvapôčky sa pritúlia tesne k sebe. A pozri: spolu je z nich nadýchaný biely obláčik.",
+          "alt": "Vysoko na modrej oblohe sa zo všetkých strán zlietajú drobné kvapôčky a vkĺznu do nadýchaného bieleho obláčika s veselou tvárou. Vedľa neho sa usmieva Slniečko.",
+          "deep": "Scéna ukazuje drobné kvapôčky, ktoré sa vysoko na oblohe zlietajú a menia sa na biely oblak s tvárou. Posolstvo: oblak je z vody. Je to obrovský zástup kvapiek a každá z nich je taká malá, že ju samu nevidno.\n\nNajprv sa opýtajte: „Z čoho je podľa teba oblak?“ Deti často odpovedajú, že z vaty, z dymu alebo z cukrovej vaty, a pri pohľade zo zeme sú to rozumné odhady. Neopravujte ich príliš rýchlo. Povedzte: „Naozaj tak vyzerá. V skutočnosti je to veľa, veľa maličkých kvapôčok vody.“\n\nTo, že vysoko hore je zima, dieťa prijme ľahko, najmä ak už videlo sneh na horách. Prečo sa kvapky v chlade zhlukujú, môže počkať: „pritúlia sa k sebe“ úplne stačí.\n\nČo si môžete vyskúšať: dýchnite na studené okno. Zarosené miesto tvoria drobné kvapôčky, tak ako oblak, a vzniklo zo vzduchu, ktorý vyzeral prázdny."
+        },
+        "rain": {
+          "title": "Obláčik je čoraz ťažší",
+          "text": "Do obláčika prilieta viac a viac kvapôčok. Obláčik je už veľký, sivý a ťažký. Kvapôčky sú také ťažké, že sa nevládzu vznášať. Kvap, kvap, padajú dolu. Prší!",
+          "alt": "Nad zeleným kopcom visí veľký sivý oblak a padajú z neho bacuľaté dažďové kvapky; kvietky tancujú. Tlačidlom sa z mora posielajú do oblaku ďalšie kvapky, až kým sa nerozprší.",
+          "deep": "Scéna ukazuje veľký sivý oblak nad kopcom, padajúce dažďové kvapky a tancujúce kvety. Tlačidlo posiela z mora nahor ďalšie kvapky. Nechajte dieťa, nech ho stláča: oblak rastie, sivie a potom sa rozprší, a to všetko spôsobilo vaše dieťa.\n\nOpýtajte sa: „Prečo kvapky padajú dolu?“ Odpoveď, na ktorú čakáte, je „lebo sú už ťažké“. Maličké kvapky sa vznášajú a veľké padajú. To je celé tajomstvo dažďa a malé dieťa ho dokáže pochopiť.\n\nDvom predstavám sa radšej vyhnite: oblak nepraskne a nemá ani diery. Kvapky v ňom nič „nedrží“ ako vo vreci. Jednoducho oťažejú natoľko, že sa už nedokážu vznášať. Oblak vyzerá sivý, lebo je hrubý a prejde cezeň len málo slnečného svetla.[^metoffice-clouds]\n\nČo si môžete vyskúšať: pri najbližšej prehánke chytajte kvapky na tmavý papier a porovnajte škvrny."
+        },
+        "river": {
+          "title": "Dolu riekou naspäť do mora",
+          "text": "Dážď dá napiť kvietkom aj stromom. Ostatné kvapôčky stečú do potôčika. Potôčik tečie do rieky a rieka tečie až domov, do mora.",
+          "alt": "Na kopec padá dážď. Od prameňa steká potôčik, na lúke sa z neho stane rieka a tá sa vlieva do mora; kvapôčka a jej kamarátky sa vezú na vode.",
+          "deep": "Scéna ukazuje dážď na kopci a potôčik, ktorý sa začína pri prameni, rozrastie sa na rieku a vteká do mora, a kvapôčka sa vezie s ním. Dážď urobil dve veci: dal napiť rastlinám a vydal sa na cestu domov.\n\nOpýtajte sa: „Kam ide voda, keď prestane pršať?“ Deti často povedia, že vsiakne a je preč. Sledujte ju spolu: zo strechy do odkvapu, popri obrubníku a dolu do kanála. Voda vždy tečie dolu kopcom a more je zo všetkých miest najnižšie.\n\nDieťa v tomto veku sleduje vodu len tak ďaleko, kam dovidí. To, že každá rieka sa končí v mori, vám musí jednoducho uveriť, a to je v poriadku. Voda pod zemou, ktorá napája prameň, môže počkať.\n\nČo si môžete vyskúšať: na prechádzke v daždi alebo po ňom pustite lístok dolu jarčekom pri obrubníku alebo potôčikom a choďte za ním."
+        },
+        "remember": {
+          "title": "Čo si zapamätať",
+          "text": "Dážď je voda na cestách. Z mora hore do obláčika, z obláčika dolu ako dážď a riekou naspäť do mora. A tak stále dookola, znova a znova.",
+          "alt": "Celý ostrovček s tromi veľkými šípkami do kruhu: z mora hore k obláčiku, z obláčika ako dážď dolu na kopec a riekou naspäť do mora.",
+          "deep": "Scéna ukazuje celý ostrovček s tromi veľkými šípkami do kruhu: z mora hore k oblaku, ako dážď dolu a riekou naspäť. Toto je to jediné, čo si treba odniesť: voda chodí dookola. Nikdy sa neminie a žiadna nová nevzniká.\n\nNechajte dieťa, nech vám príbeh porozpráva samo a prstom pritom ide po šípkach. Práve rozprávaním si ho zapamätá. Ak nejaká časť chýba, opýtajte sa: „A čo sa stalo potom?“\n\nNečakajte, že dieťa pochopí kruh ako kruh. Väčšina malých detí si zapamätá príbeh so začiatkom a koncom a to „znova“ príde až neskôr. Kvíz, ktorý nasleduje, overuje iba tri veci: kto zohrieva more, odkiaľ padá dážď a kam tečie rieka.\n\nČo si môžete vyskúšať: keď bude najbližšie pršať, pozrite sa z okna a opýtajte sa: „Kde boli tieto kvapky predtým?“ Správna je každá zastávka na ich ceste."
+        }
+      },
+      "strings": {
+        "moreDrops": "Viac kvapiek!",
+        "rainHint": "Stlač gombík a naplň obláčik."
+      },
+      "article": {
+        "title": "Ako malému dieťaťu vysvetliť dážď",
+        "lead": "Čo povedať, ako si vyrobiť dážď vo vlastnej kuchyni, a poctivé odpovede na otázky, ktoré prídu potom.",
+        "body": "## Vysvetlenie v troch vetách\n\nSlnko zohrieva more a trocha vody z neho stúpa do vzduchu po čiastočkách takých drobných, že ich nikto nevidí. Vysoko hore je zima a tam sa tieto čiastočky spájajú do kvapiek a kvapky do oblakov. Keď kvapky narastú a oťažejú, padajú ako dážď a rieky odnesú vodu naspäť do mora.\n\n{{fig:drop-journey}}\n\n## Dážď v kuchyni\n\nPotrebujete hrniec, trochu vody a pokrievku alebo veľký tanier. Pokrievku dajte najprv na desať minút do mrazničky.\n\n> **Tento pokus robíte vy.** Horúca voda a para dokážu obariť. Vodu zohrievate vy a pokrievku držíte vy, v kuchynskej rukavici. Dieťa sa pozerá z odstupu jedného kroku a nikdy sa nenakláňa nad hrniec.\n\n1. Zohrejte vodu, až kým sa z nej nezačne jemne pariť, a potom vypnite sporák: „Toto je more a Slniečko ho zohrialo.“\n2. Podržte studenú pokrievku na šírku dlane nad hrncom a trochu ju nakloňte: „Vysoko na oblohe je zima, ako na tejto pokrievke.“\n3. Pozorujte spodnú stranu. Zarosí sa, rosa sa zbieha do kvapiek a kvapky stekajú k nižšiemu okraju: „Rastie obláčik.“\n4. Počkajte. Keď je kvapka dosť ťažká, pustí sa a spadne: „Prší!“\n\n{{fig:kitchen-rain}}\n\nPotom sa opýtajte: „Na pokrievku sme žiadnu vodu nedali. Odkiaľ sa teda tie kvapky vzali?“ Vystúpili z hrnca cez vzduch a nikto ich cestou nevidel.\n\n## Dva pokusy bez zohrievania\n\n**Odtlačok dlane.** V slnečný deň namočte dlaň do vody a pritlačte ju na teplú dlažbu alebo na múr. Pozorujte, ako sa odtlačok zmenšuje a stráca, a opýtajte sa, kam sa voda podela. Mláka ukáže to isté, len pomalšie: obkreslite ju kriedou a každú hodinu sa k nej vráťte.\n\n**Tanierik na parapete.** Nalejte do tanierika vodu, postavte ho na slnko a každé ráno označte fixkou, pokiaľ voda siaha. Nikto z neho nepije, a predsa je vody každý deň menej. Druhý tanierik postavte na chladné, tienisté miesto. Voda z neho ubúda pomalšie, a to ukazuje, kto ju dvíha: teplo Slnka.\n\n## Otázky, ktoré prídu potom\n\n### Kam sa podeje voda, keď mláka vyschne?\n\nDo vzduchu. Voda sa rozpadne na čiastočky, ktoré sú priveľmi malé na to, aby ich bolo vidieť, a tie odletia. Časť mláky aj vsiakne do zeme. Nič z nej sa nestratilo: voda je len inde.\n\n### Z čoho sú oblaky?\n\nZ vody a z ničoho iného, čo by ste si všimli. Oblak je obrovský zástup kvapiek takých malých, že sa vznášajú vo vzduchu. Nie je z vaty a nie je to ani dym.\n\n### Je hmla oblak?\n\nÁno. Hmla je oblak, ktorý leží na zemi.[^metoffice-fog] V hmlisté ráno môžete dieťaťu celkom pravdivo povedať: „Dnes sa prechádzame vnútri oblaku.“\n\n### Prečo sú dažďové oblaky sivé?\n\nOblak je biely, lebo jeho kvapky rozptyľujú slnečné svetlo na všetky strany. Dažďový oblak je hrubý a má väčšie kvapky, takže k jeho spodnej strane prenikne len veľmi málo svetla a my sa zdola pozeráme na jeho tienistú stranu.[^metoffice-clouds] Pre dieťa: „Ten oblak je taký hrubý, že cezeň Slniečko nepresvieti.“ Pri pohľade z lietadla zhora je ten istý oblak oslnivo biely.\n\n### Praskne oblak? Má diery?\n\nAni jedno. Oblak nie je vrece s vodou a nič nemusí prasknúť. Drobné kvapky do seba vnútri oblaku narážajú a spájajú sa, až kým nie sú priťažké na to, aby sa vznášali.\n\n### Prečo dážď nie je slaný, keď pochádza z mora?\n\nLebo stúpa iba voda. Soľ zostáva v mori. Môžete to ukázať: rozmiešajte v tanieriku s vodou soľ a nechajte ho na parapete vyschnúť. Voda odíde a soľ tam zostane ako biela kôrka.\n\n### Prší všade?\n\nTakmer všade, ale nie rovnako. Niekde prší skoro každý deň. Na niektorých púšťach prejdú roky bez jedinej kvapky. Kde je vzduch dosť studený, padá voda ako sneh.\n\n### Kam sa dážď podeje?\n\nČasť vypijú rastliny. Časť vsiakne do zeme. Zvyšok stečie do potokov, potoky do riek a rieky do mora. Aj voda z vášho vodovodu bola kedysi dažďom.\n\n### Minie sa raz dážď?\n\nNie. Voda sa nikdy neminie. Chodí stále dookola a robila to už dávno pred dinosaurami. Kvapky, ktoré vám padajú na dáždnik, boli dažďom už veľa, veľa ráz.\n\n## Čo dieťa ešte nemusí vedieť\n\nDospelí na to majú slová: [[evaporation|vyparovanie]], keď voda stúpa do vzduchu, [[water-vapour|vodná para]] pre neviditeľnú vodu vo vzduchu a [[condensation|kondenzácia]], keď sa para spája do kvapiek. Ani jedno z nich teraz netreba. Na celý príbeh stačia slová „stúpa“, „vznáša sa“ a „spája sa“.\n\nNajťažšia je myšlienka, že niečo môže niekde byť, a predsa to nevidno. Väčšina malých detí verí, že voda z vyschnutej mláky jednoducho prestala existovať. Netlačte na ne. Každá mláka, každý mokrý odtlačok dlane a každé zarosené okno je ďalším malým dôkazom a myšlienka vyrastie z mnohých takých.\n\nOblaky z vaty alebo z dymu, dážď z dier v oblohe, oblaky, ktoré praskajú ako balóny: to sú prvé detské teórie, nie chyby, ktoré by vás mali trápiť. Skôr než začnete vysvetľovať, opýtajte sa: „Čo si myslíš ty?“\n\n## Čo hovoriť a čomu sa vyhnúť\n\n- Hovorte „voda ide hore do vzduchu“. Vyhnite sa vetám „voda zmizne“ a „voda je preč“.\n- Hovorte „Slniečko zohrieva more“. Vyhnite sa vetám „Slniečko pije vodu“ a „Slniečko vodu vysáva“: nič ju neťahá.\n- Hovorte „oblak je z maličkých kvapôčok“. Vyhnite sa vetám „oblak je plný vody“ a „oblak praskne“, ktoré z oblaku robia vrece.\n- Biela „para“ nad hrncom alebo kanvicou je už malý obláčik drobných kvapiek. Skutočná para je priezračná medzera tesne nad vodou, kde nevidíte vôbec nič."
+      },
+      "quiz": {
+        "who-warms": {
+          "q": "Kto zohrieva more, aby kvapôčky mohli vyletieť hore? Ťukni!",
+          "targets": {
+            "sun": "Slniečko",
+            "cloud": "Obláčik"
+          },
+          "right": "Áno! Slniečko zohrieva more a kvapôčky letia hore.",
+          "wrong": "To je obláčik. Ten prináša dážď. Skús to ešte raz!"
+        },
+        "where-rain": {
+          "q": "Odkiaľ padá dážď? Ťukni!",
+          "targets": {
+            "cloud": "Obláčik",
+            "sea": "More"
+          },
+          "right": "Áno! Dážď padá z obláčika.",
+          "wrong": "To je more. Tam sa cesta kvapôčok začína. Skús to ešte raz!"
+        },
+        "where-home": {
+          "q": "Kam rieka nesie kvapôčky? Ťukni!",
+          "targets": {
+            "sea": "More",
+            "hill": "Kopec"
+          },
+          "right": "Áno! Rieka nesie kvapôčky naspäť domov, do mora.",
+          "wrong": "To je kopec. Tam hore sa rieka začína. Skús to ešte raz!"
+        }
+      }
+    },
+    "2": {
+      "steps": {
+        "cycle": {
+          "title": "Voda putuje stále dookola",
+          "text": "Dážď, ktorý na teba dnes padá, už padal veľakrát predtým. Voda sa nikdy neminie: putuje v kruhu, ktorému hovoríme kolobeh vody. Z mora stúpa do vzduchu, vytvára oblaky, padá ako dážď alebo sneh a tečie naspäť do mora. Celú túto cestu poháňa Slnko.",
+          "alt": "Model krajiny na bielom podstavci, po stranách prerezaný: more, pobrežie s dedinou, jazero, rieky a pohorie, za ktorým je suchá krajina. Hore svieti Slnko, z oblakov prší na hory. Štyri šípky ukazujú okružnú cestu: z mora hore, ponad krajinu k oblakom, ako dážď dolu a riekou naspäť do mora. Na reze vidno pôdu, horninu a modrú podzemnú vodu.",
+          "deep": "Je to naozaj tá istá voda? Áno. Zem má svoju vodu už miliardy rokov a takmer žiadna nepribúda ani neubúda. Dážď nevyrába novú vodu: presúva starú vodu z miesta na miesto a [[water-cycle|kolobeh vody]] je jej trasa.\n\nMnožstvá poznáme. Každý rok vystúpi do vzduchu asi 500 000 km³ vody a rovnaké množstvo spadne naspäť ako [[precipitation|zrážky]].[^nasa-water-cycle] Rovnomerne rozložené po celej zemeguli by to bola vrstva hlboká asi jeden meter. Vo vzduchu je však v každej chvíli vody iba na vrstvu asi 25 mm. Jeho voda sa teda vymení asi 40-krát za rok a molekula vody strávi vo vzduchu len asi deväť dní.\n\nInde sú zastávky oveľa dlhšie: dni alebo týždne v rieke, roky v jazere, tisíce rokov v hlbinách mora alebo v ľadovcovom štíte. Kolobeh je rýchly vo vzduchu a pomalý takmer všade inde.\n\nSkús si to vypočítať: asi 1 000 mm dažďa za rok pochádza zo zásoby 25 mm. Koľkokrát za rok sa musí zásoba doplniť a koľko dní vydrží jedno naplnenie?\n\nČastou chybou je predstaviť si jeden úhľadný okruh z mora na pevninu a naspäť. V skutočnosti väčšina dažďa padá rovno naspäť do mora. Kvapka môže obehnúť dookola mnohokrát, kým dopadne na kontinent."
+        },
+        "evaporation": {
+          "title": "Slnko dvíha vodu do vzduchu",
+          "text": "Keď Slnko zohrieva vodu, jej drobné čiastočky unikajú do vzduchu ako vodná para, plyn, ktorý nevidíš. Volá sa to vyparovanie. Takto zmizne mláka a takto schne bielizeň. Aj rastliny vypúšťajú paru cez listy. Posuň posúvač: čím je teplejšie, tým rýchlejšie sa voda vyparuje.",
+          "alt": "Tá istá krajina. Z mora, z jazera a z lesa stúpajú biele bodky; popisok hovorí, že vodná para je neviditeľná a bodky ju iba znázorňujú. Posúvačom sa nastavuje teplota vzduchu od 0 do 35 °C: čím je teplejšie, tým je Slnko väčšie a tým viac bodiek stúpa. Údaje ukazujú príklad, koľko milimetrov vody sa vyparí za deň a ako dlho vydrží mláka.",
+          "deep": "Voda sa skladá z molekúl, častíc priveľmi malých na to, aby ich bolo vidieť, a tie sa nikdy neprestanú hýbať. Na hladine sa tie najrýchlejšie odtrhnú a odletia do vzduchu: to je [[evaporation|vyparovanie]]. Teplo ich zrýchľuje, takže ich unikne viac. Pomáha vietor, ktorý odnáša vlhký vzduch preč, a pomáha aj suchý vzduch. Pri [[relative-humidity|relatívnej vlhkosti]] 100 % sa do vody vracia toľko molekúl, koľko ju opúšťa, a bielizeň neuschne.\n\nČísla v scéne sú príkladom pre slabý vietor a pomerne vlhký vzduch: asi 2 mm vody za deň pri 10 °C, 4 mm pri 20 °C a 8 mm pri 30 °C. Za celý rok more stratí vrstvu hrubšiu ako meter.\n\nAsi deväť desatín pary vo vzduchu pochádza z morí, jazier a riek. Väčšina zvyšku pochádza z rastlín, ktoré koreňmi nasávajú vodu a cez listy ju vypúšťajú: to je [[transpiration|transpirácia]].[^nasa-water-cycle]\n\nDva časté omyly. Voda nemusí vrieť, aby sa vyparovala: mláka vyschne aj pri 5 °C, len pomaly. A biely opar nad hrncom nie je [[water-vapour|vodná para]]. Para je neviditeľná a opar tvoria kvapôčky, ktoré sa už premenili naspäť na kvapalinu.\n\nVyskúšaj si to: na slnku uviaž na olistenú vetvičku priehľadné igelitové vrecko a po niekoľkých hodinách sa pozri dovnútra."
+        },
+        "cloud": {
+          "title": "Ako sa rodí oblak",
+          "text": "Teplý vzduch stúpa a čím je vyššie, tým je chladnejší: s každým kilometrom asi o 6 °C. Keď sa vzduch dosť ochladí, časť jeho pary sa musí premeniť naspäť na kvapalnú vodu. Volá sa to kondenzácia. Voda sa zachytáva na zrnkách prachu a tvorí kvapôčky také malé, že sa vznášajú. Miliardy takých kvapôčok spolu vidíme ako oblak.",
+          "alt": "Malý okrúhly kúsok krajiny a vedľa neho vysoká meracia tyč. Značky na tyči: 20 °C pri zemi, 14 °C vo výške 1 km, 8 °C vo výške 2 km, 2 °C vo výške 3 km. Popri oranžovej šípke stúpa bublina teplého vzduchu. Vo výške 2 km sa začína oblak s plochou základňou. Lupa ukazuje vnútro oblaku: kvapôčky vody, každá okolo zrnka prachu.",
+          "deep": "Prečo je vyššie chladnejšie? Vzduch pri zemi stláča váha všetkého vzduchu nad ním. Keď vzduch stúpa, tlak okolo neho klesá a vzduch sa rozpína. Rozpínanie stojí energiu a vzduch ju platí vlastným teplom. Pumpa na bicykel ukazuje opak: stlačený vzduch sa zohrieva. Hodnota 6 °C na kilometer v scéne je zaokrúhlený priemer. Stúpajúci vzduch, v ktorom nie je oblak, sa ochladzuje takmer o 10 °C na kilometer.\n\nDo chladnejšieho vzduchu sa zmestí menej pary. Teplota, pri ktorej je vzduch parou plný, je jeho [[dew-point|rosný bod]], a pod ňou sa para musí meniť na kvapalinu: to je [[condensation|kondenzácia]]. Preto majú oblaky často plochý spodok: ukazuje výšku, v ktorej stúpajúci vzduch dosiahne svoj rosný bod.\n\nPara potrebuje niečo, na čom sa môže usadiť: zrnká prachu, peľ, dym a morskú soľ, čiže [[condensation-nucleus|kondenzačné jadrá]].[^ucar-clouds] Kvapôčka má priemer asi 0,02 mm a klesá rýchlosťou asi 1 cm za sekundu, takže ju udrží aj ten najslabší stúpajúci vzduch. Hmla je to isté, len pri zemi.[^metoffice-fog]\n\nSkús si to vypočítať: spodok oblakov leží asi o 125 m vyššie za každý stupeň rozdielu medzi teplotou vzduchu a rosným bodom pri zemi.[^lawrence-2005] Je 20 °C a rosný bod je 12 °C. V akej výške sa začínajú oblaky?"
+        },
+        "falling": {
+          "title": "Dážď, sneh alebo krúpy?",
+          "text": "Oblačné kvapôčky sú priveľmi malé na to, aby padali: na jednu dažďovú kvapku ich treba asi milión. Vnútri oblaku do seba narážajú a splývajú, alebo zamŕzajú na ľadové kryštáliky, z ktorých vyrastú snehové vločky. Keď sú dosť ťažké, padajú. Či dopadnú ako dážď alebo ako sneh, závisí od toho, aká zima je cestou dolu. Na krúpy treba búrkový oblak, v ktorom stúpajúci vzduch drží ľad hore, kým rastie. Skús oboje.",
+          "alt": "Prerezaný oblak nad malým kúskom krajiny, vedľa tyče vysokej 12 km. Modrá čiara označuje výšku, v ktorej je 0 °C: nad ňou sú ľadové kryštáliky a snehové vločky, pod ňou kvapôčky a dažďové kvapky. Posúvačom sa nastavuje teplota pri zemi od −10 do 30 °C; čiara sa posúva a na zem dopadá dážď, dážď so snehom alebo sneh. Dá sa zvoliť aj druhý oblak, búrkový, vysoký 11 km: oranžové šípky ukazujú jeho stúpajúci vzduch, vnútri oblaku víri krúpa a rastie a okrúhly výrez ukazuje krúpu rozrezanú napoly s vrstvami ľadu.",
+          "deep": "Oblačná kvapôčka má priemer asi 0,02 mm a dažďová kvapka asi 2 mm. Stokrát väčší priemer znamená 100 × 100 × 100-krát viac vody: milión kvapôčok na jednu kvapku. V teplých oblakoch padajú väčšie kvapôčky o niečo rýchlejšie, dobiehajú menšie a pohlcujú ich: to je [[coalescence|koalescencia]]. V studených oblakoch vyrastajú z ľadových kryštálikov snehové vločky. Mimo trópov sa veľká časť dažďa začína ako ľad alebo sneh, dokonca aj v lete, a cestou dolu sa roztopí.[^nasa-gpm-faq]\n\nO tom, čo dopadne na zem, teda rozhoduje vzduch pod oblakom: dážď, ak je teplejší ako 0 °C, sneh, ak mrzne po celej ceste, a medzi tým dážď so snehom, teda napoly roztopený sneh zmiešaný s dažďom. Dažďové kvapky majú priemer 0,5 až 6 mm.[^metoffice-rain] Nemajú tvar slzy: malé sú guľaté a veľké sú zospodu sploštené.\n\nNa krúpy treba búrkový oblak, v ktorom môže [[updraft|výstupný prúd]] fúkať rýchlosťou vyše 100 km/h. Scéna ukazuje krúpu, ktorá v oblaku úhľadne krúži. Skutočné krúpy sa pohybujú menej usporiadane a ich vrstvy vznikajú, keď prelietajú vlhšími a suchšími, chladnejšími a teplejšími časťami oblaku.[^nssl-hail]\n\nSkús si to vypočítať: pri zemi je 12 °C a vzduch je s každým kilometrom asi o 6 °C chladnejší. V akej výške sa snehové vločky začínajú topiť?"
+        },
+        "mountains": {
+          "title": "Prečo v horách prší viac",
+          "text": "Vietor od mora nesie vlhký vzduch k horám. Vzduch musí vystúpiť nahor, a tak sa ochladí a jeho para sa na strane privrátenej k vetru zmení na oblaky a dážď. Kým vzduch zostúpi na druhej strane, stratí veľkú časť svojej vody a krajina tam zostáva suchá. Tejto suchej strane sa hovorí zrážkový tieň. Zmeň vietor a pozri sa, kde bude pršať.",
+          "alt": "Krajina, ponad ktorú vedú šípky vetra. Pri vetre od mora sa oblaky kopia a dážď padá na tú stranu hôr, ktorá je privrátená k moru a je zelená, kým krajina za horami je suchá a žltá. Pri vetre z pevniny je to naopak a celkovo prší menej. Posúvačom sa nastavuje sila vetra. Údaje ukazujú príklad, koľko dažďa spadne na jednej a na druhej strane.",
+          "deep": "Dážď, ktorý padá preto, že vzduch musí vystúpiť ponad vyvýšený terén, sa volá orografický dážď, podľa gréckeho slova, ktoré znamená hora.[^metoffice-rain] Vzduch sa pri výstupe ochladzuje a na strane privrátenej k vetru vznikajú oblaky a dážď.\n\nStrata vody je len polovica dôvodu, prečo je [[rain-shadow|zrážkový tieň]] suchý. Cestou dolu sa vzduch stláča a zohrieva. Do teplého vzduchu sa zmestí viac pary, takže posledné oblačné kvapôčky sa vyparia a obloha sa vyjasní. Vzduch často dorazí teplejší, než keď sa vydal na cestu, pretože vnútri oblaku sa ochladzoval pomaly a v jasnom vzduchu sa zohrieva rýchlo. V Alpách sa tento teplý, suchý vietor volá föhn.[^metoffice-foehn]\n\nSkutočný príklad: v údolí rieky Hoh na tichomorskej strane pohoria Olympic Mountains v Spojených štátoch spadne asi 3 600 mm dažďa za rok. V meste Sequim za horami spadne asi 410 mm.[^nps-olympic] Čísla v scéne sú príklad, nie skutočné miesto.\n\nSkús si to vypočítať: koľkokrát viac dažďa spadne v údolí rieky Hoh než v Sequime? Potom si vezmi mapu sveta a hľadaj púšte, ktoré ležia za pohoriami.\n\nČastý omyl: „Oblaky sa cez hory nedostanú.“ Vzduch hory prekoná. Veľkú časť svojej vody však nechá cestou nahor."
+        },
+        "ground": {
+          "title": "Kam sa voda podeje",
+          "text": "Časť dažďa stečie po povrchu do potokov a riek. Časť vsiakne do pôdy, kde ju pijú korene. A časť presiakne hlbšie a vyplní medzery v hornine: to je podzemná voda, ktorá napája pramene a studne. Skôr či neskôr sa takmer všetka dostane do mora. Cesta môže trvať niekoľko dní v rieke alebo tisíce rokov hlboko pod zemou.",
+          "alt": "Pohľad zblízka na predný rez krajinou počas dažďa. Voda steká po povrchu do potoka. Pod trávou je tenký pás pôdy s koreňmi stromov a pod ním hornina plná medzier: vyššie je svetlá a suchá a tam, kde medzery vypĺňa podzemná voda, je modrá. Do podzemnej vody siaha studňa, na mieste, kde podzemná voda vychádza na povrch, vyviera prameň a malé šípky ukazujú, ako sa voda pomaly posúva k moru. Naspodku leží celistvá sivá skala.",
+          "deep": "Dažďová kvapka, ktorá dopadne na zem, má tri možnosti. Môže sa znova vypariť, často cez rastlinu. Môže odtiecť po povrchu. Alebo môže vsiaknuť, čomu sa hovorí vsakovanie. Na všetkých pevninách dokopy sa asi dve tretiny dažďa a snehu vrátia do vzduchu. Iba asi jedna tretina sa dostane do mora ako [[runoff|odtok]].\n\n[[groundwater|Podzemná voda]] nie je podzemné jazero. Je to voda v medzerách medzi zrnkami piesku a štrku a v puklinách hornín, podobne ako voda v špongii. Vrchná hranica nasiaknutej vrstvy sa volá hladina podzemnej vody. Studňa vykopaná pod ňu sa naplní vodou. Tam, kde táto hladina vychádza na povrch, vyviera prameň. Podzemná voda sa posúva oveľa pomalšie než ktorákoľvek rieka, a preto rieky tečú ešte týždne po poslednom daždi: voda ich napája zospodu.\n\nJe jej viac, než by sa mohlo zdať. Zo všetkej sladkej vody tvorí takmer 70 % ľad a asi 30 % podzemná voda. To je asi stokrát viac, než je vo všetkých sladkovodných jazerách a riekach dokopy.[^shiklomanov-1993]\n\nVyskúšaj si to: naplň pohár suchým pieskom a z odmerky doň nalievaj vodu, až kým nevystúpi po vrch piesku. Voda, ktorá sa doň zmestila, vypĺňa medzery medzi zrnkami a často je jej asi tretina pohára. Potom zisti, odkiaľ pochádza voda z tvojho vodovodu: z rieky, z vodnej nádrže alebo zo studne?"
+        },
+        "remember": {
+          "title": "Čo si zapamätať",
+          "text": "Slnko mení vodu na neviditeľnú paru. Stúpajúci vzduch sa ochladzuje a z pary vznikajú drobné kvapôčky oblaku. Keď kvapôčky alebo ľadové kryštáliky dosť oťažejú, padajú ako dážď, sneh alebo krúpy. Rieky a podzemná voda odnášajú vodu naspäť do mora. Žiadna voda sa nestratí a žiadna nevznikne: iba je stále v pohybe.",
+          "alt": "Ešte raz celá krajina so Slnkom, oblakmi, dažďom nad horami a štyrmi šípkami kolobehu vody: vyparovanie, kondenzácia, dážď a sneh a rieky, ktoré odnášajú vodu naspäť do mora.",
+          "deep": "Jednotlivé kroky majú mená, ktoré sa oplatí poznať: [[evaporation|vyparovanie]], [[condensation|kondenzácia]], [[precipitation|zrážky]] a odtok. Každý z nich má doma príbuzného. Bielizeň, ktorá schne na šnúre, je vyparovanie. Kvapky na studenej fľaši z chladničky sú kondenzácia. Rosa je kondenzácia, ktorá nepotrebuje oblak: studená tráva ochladí vzduch tesne pri sebe pod jeho rosný bod.\n\nTri veci, na ktorých si môžeš overiť, či všetkému rozumieš. Oblak nie je para a nie je ľahký: malý oblak nesie asi 500 ton vody.[^usgs-cloud-weight] Dážď sa meria ako výška vrstvy vody: jeden milimeter je jeden liter na každý štvorcový meter. A vodu dvíha Slnko, kým vietor oblaky iba posúva.\n\nAko vieme, že dážď stačí na to, aby naplnil rieky? Niekto to zmeral. Okolo roku 1670 porovnal Pierre Perrault dážď a sneh, ktoré spadli v okolí horného toku Seiny, s vodou v rieke. Rieka odnášala iba asi šestinu z toho.[^perrault-dsb]\n\nSkús si to vypočítať: strecha s plochou 100 m² stojí v meste, kde za rok spadne 600 mm dažďa. Koľko litrov na ňu spadne za rok? Potom si vyhľadaj údaj pre svoje mesto. Na najsuchšom mieste, kde sa zrážky merajú, v Arice v Čile, spadne menej ako 1 mm za rok, a na najdaždivejšom, v Mawsynrame v Indii, takmer 12 000 mm.[^wmo-extremes]"
+        }
+      },
+      "labels": {
+        "sun": "Slnko\npoháňa celý kolobeh",
+        "evaporation": "Vyparovanie\nvoda sa mení na paru",
+        "condensation": "Kondenzácia\npara sa mení na oblaky",
+        "precipitation": "Dážď a sneh",
+        "runoff": "Rieky nesú vodu späť",
+        "sea": "More",
+        "groundwater": "Podzemná voda",
+        "vapour": "Vodná para\nneviditeľná: tu ako bodky",
+        "fromSea": "Z mora",
+        "fromLake": "Z jazier a riek",
+        "fromLeaves": "Z listov rastlín",
+        "sunHeat": "Teplo Slnka",
+        "moistAir": "Vlhký vzduch od mora",
+        "dryAir": "Suchší vzduch z pevniny",
+        "wetSide": "Daždivá strana\nasi {mm} mm za rok",
+        "rainShadow": "Zrážkový tieň\nasi {mm} mm za rok",
+        "overland": "Odtok\npo povrchu do potokov",
+        "soil": "Pôda\ntu pijú korene",
+        "waterTable": "Podzemná voda\nvypĺňa medzery v hornine",
+        "spring": "Prameň",
+        "well": "Studňa",
+        "solidRock": "Celistvá skala\nvodu neprepustí",
+        "toSea": "Späť do mora",
+        "rainfall": "Dážď",
+        "groundTemp": "Pri zemi · {temp} °C",
+        "heightTemp": "Vo výške {km} km · {temp} °C",
+        "risingAir": "Teplý vzduch stúpa\na cestou sa ochladzuje",
+        "cloudBase": "Základňa oblaku\ntu začína para kondenzovať",
+        "cloudIs": "Oblak\nmiliardy kvapôčok",
+        "dust": "Zrnko prachu",
+        "droplet": "Oblačná kvapôčka\npriemer asi 0,02 mm",
+        "vapourDots": "Vodná para",
+        "groundIs": "Pri zemi · {temp}",
+        "zeroLevel": "0 °C",
+        "crystals": "Ľadové kryštáliky\nrastú z nich vločky",
+        "droplets": "Kvapôčky splývajú\nmilión na jednu dažďovú kvapku",
+        "asRain": "Dážď",
+        "asSleet": "Dážď so snehom",
+        "asSnow": "Sneh",
+        "updraft": "Stúpajúci vzduch\naj vyše 100 km/h",
+        "hailstone": "Krúpa",
+        "hailLayers": "Rozrezaná napoly\nvrstvy číreho a mliečneho ľadu",
+        "cloudTop": "Vrchol oblaku\nvo výške asi 11 km"
+      },
+      "strings": {
+        "airTemperature": "Teplota vzduchu",
+        "degrees": "{t} °C",
+        "evaporationRate": "Z mora sa vyparí",
+        "mmPerDay": "asi {mm} mm za deň",
+        "puddleGone": "Mláka hlboká 1 cm vyschne za",
+        "aboutDays": "asi {n, plural, one {# deň} few {# dni} other {# dní}}",
+        "windFrom": "Vietor fúka",
+        "windFromSea": "od mora",
+        "windFromLand": "z pevniny",
+        "windStrength": "Sila vetra",
+        "kmPerHour": "{v} km/h",
+        "rainSeaSide": "Dážď na strane pri mori",
+        "rainFarSide": "Dážď za horami",
+        "mmPerYear": "asi {mm} mm za rok",
+        "exampleNote": "Tieto čísla",
+        "exampleOnly": "príklad, nie skutočné miesto",
+        "degreesBelow": "−{t} °C",
+        "cloudKind": "Druh oblaku",
+        "rainCloud": "Dažďový oblak",
+        "thunderCloud": "Búrkový oblak",
+        "groundTemperature": "Teplota pri zemi",
+        "reachesGround": "Čo dopadne na zem",
+        "fallsRain": "dážď",
+        "fallsSleet": "dážď s mokrým snehom",
+        "fallsSnow": "sneh",
+        "fallsHailRain": "krúpy a dážď",
+        "fallsHailSleet": "krúpy a dážď so snehom",
+        "fallsHailSnow": "krúpy a sneh",
+        "zeroLevelAt": "Je 0 °C",
+        "kmUp": "vo výške {km} km",
+        "frostAllTheWay": "alebo menej až po zem",
+        "hailReadout": "Krúpa",
+        "noHail": "žiadna: stúpajúci vzduch je príliš slabý",
+        "hailTrip": "rastie · priemer asi {mm} mm",
+        "hailFalls": "priťažká: padá · asi {mm} mm"
+      },
+      "article": {
+        "title": "Kolobeh vody: odkiaľ to vieme a čo z toho vyplýva",
+        "lead": "Dážď vyzerá jednoducho, a predsa si pred 350 rokmi väčšina učencov bola istá, že rieky by nikdy nenaplnil. Tu sa dozvieš, ako ľudia cestu vody zmerali, koľko vody je a kde, a tiež prečo môže byť na jednej strane hôr dažďový prales a na druhej takmer púšť.",
+        "body": "## Krátka odpoveď\n\nTeplo Slnka mení vodu z morí, jazier, pôdy a listov na [[water-vapour|vodnú paru]], neviditeľný plyn: to je [[evaporation|vyparovanie]]. Tam, kde vzduch stúpa, sa ochladzuje a para sa mení naspäť na drobné kvapôčky: [[condensation|kondenzáciou]] vznikajú oblaky. Keď kvapôčky alebo ľadové kryštáliky dosť oťažejú, padajú ako [[precipitation|zrážky]]: dážď, sneh alebo krúpy. Rieky a [[groundwater|podzemná voda]] odnášajú vodu naspäť do mora. Celý tento okruh je [[water-cycle|kolobeh vody]].\n\n{{fig:water-cycle}}\n\n## Ako na to ľudia prišli\n\nDvetisíc rokov sa odpoveď, ktorá sa ponúka sama, zdala nesprávna. Prší len občas, ale rieky tečú stále, takže dážď na ne určite nestačí. Aristoteles učil, že riečna voda vzniká vnútri Zeme, kde sa v studených jaskyniach ochladzuje para. Neskorší učenci verili, že morská voda tečie skrytými kanálmi do hôr a cestou stráca soľ.[^barontini-2020]\n\nPotom to niekto zmeral. V rokoch 1668 až 1671 zaznamenával Francúz Pierre Perrault dážď a sneh padajúce na územie, z ktorého voda steká do horného toku Seiny, a odhadol, koľko vody rieka odnáša. Rieke stačila iba asi šestina toho, čo spadlo z oblohy.[^perrault-dsb] Jeho krajan Edme Mariotte zopakoval túto prácu dôkladnejšie pre Seinu v Paríži a znova zistil, že dažďa je niekoľkokrát viac než vody v rieke.\n\nZostávala jedna otázka: dokáže more dodať toľko vody? V roku 1687 zohrial anglický astronóm Edmond Halley nádobu so slanou vodou na teplotu letného dňa a odvážil, koľko vody z nej ubudlo. Po prepočte na Stredozemné more bol úbytok väčší než všetka voda, ktorú doň privádzajú rieky.[^halley-1687] Kruh sa uzavrel.\n\n## Koľko vody je a kde\n\nNa Zemi je asi 1,4 miliardy km³ vody.[^shiklomanov-1993] Takmer všetka je slaná.[^nasa-water-cycle]\n\n| Kde | Podiel zo všetkej vody |\n| Oceány | asi 96,5 % |\n| Ľadové čiapky, ľadovce a trvalý sneh | asi 1,7 % |\n| Podzemná voda, jazerá, rieky a pôda | asi 1,7 % |\n| Vzduch | asi 0,001 % |\n\nSladká voda tvorí iba asi 2,5 % všetkej vody a viac než dve tretiny z nej sú zamrznuté.[^shiklomanov-1993] Vo vzduchu nie je takmer nič: keby všetka jeho para naraz spadla, pokryla by zemeguľu vrstvou hlbokou asi 25 mm. A predsa vzduchom každý rok prejde takmer 500 000 km³, takže jeho voda sa vymení asi 40-krát za rok. Molekula vody, ktorá opustí more, zostane vo vzduchu priemerne deväť dní.\n\n## Oblak váži stovky ton\n\nMalý oblak pekného počasia, 1 km dlhý, široký aj vysoký, obsahuje v každom kubickom metri asi pol gramu vody. To je miliarda kubických metrov, teda asi 500 ton vody.[^usgs-cloud-weight] Vznáša sa preto, lebo voda je rozdelená do kvapôčok s priemerom asi 0,02 mm, ktoré klesajú vzduchom rýchlosťou zhruba 1 cm za sekundu. Akýkoľvek [[updraft|výstupný prúd]], aj slabý, ich vynáša nahor rýchlejšie, než padajú. A vzduch v tom kubickom kilometri váži asi milión ton: voda je len malý náklad navyše.\n\n## Dážď, sneh, dážď so snehom a krúpy\n\nNa jednu dažďovú kvapku treba asi milión oblačných kvapôčok. V teplých oblakoch sa kvapôčky zrážajú a splývajú, čomu sa hovorí [[coalescence|koalescencia]]. V studených oblakoch vyrastajú z ľadových kryštálikov snehové vločky. Mimo trópov sa veľká časť dažďa začína ako ľad alebo sneh a cestou dolu sa roztopí.[^nasa-gpm-faq]\n\n{{fig:rain-snow-hail}}\n\nDažďové kvapky majú priemer 0,5 až 6 mm a menším kvapkám sa hovorí mrholenie.[^metoffice-rain] Dážď so snehom je sneh, ktorý sa čiastočne roztopil. Na krúpy treba búrkový oblak. V ňom vzduch stúpa dosť rýchlo na to, aby udržal kúsky ľadu vo výške, kým na ne primŕza voda. Voda, ktorá zamrzne okamžite, uväzní vzduch a vytvorí mliečny, nepriehľadný ľad, kým voda, ktorá mrzne pomaly, vytvorí číry ľad, a preto vidno na rozrezanej krúpe vrstvy.[^nssl-hail] Keď je krúpa pre stúpajúci vzduch priťažká, spadne. Krúpy veľké 5 až 10 cm dopadajú rýchlosťou asi 70 až 115 km/h.\n\n## Hory a zrážkové tiene\n\nHory vyrábajú dážď. Vzduch, ktorý vietor tlačí hore svahom, sa ochladzuje a svoju vodu zhodí na strane privrátenej k vetru. Na druhej strane klesá, zohrieva sa a vysušuje a krajina tam leží v [[rain-shadow|zrážkovom tieni]].\n\n{{fig:rain-shadow}}\n\nNa severozápade Spojených štátov spadne v údolí rieky Hoh na tichomorskej strane pohoria Olympic Mountains asi 3 600 mm dažďa za rok a rastie tam dažďový prales. V meste Sequim, ktoré leží za horami a je vzdialené menej ako 100 km, spadne asi 410 mm.[^nps-olympic] V Indii pohorie Západný Ghát rovnakým spôsobom zachytáva letný monzún a náhorná plošina za ním je oveľa suchšia. Púšť Atacama v Čile leží za Andami: z dažďa, ktorý prichádza od východu, sa cez hory dostane len zopár kvapiek. Studený oceánsky prúd a klesajúci vzduch zasa nepustia dážď ani zo strany od mora.[^noaa-atacama] V Alpách má suchý, teplý vietor, ktorý zostupuje na strane za horami, vlastné meno: föhn.[^metoffice-foehn]\n\n## Rekordy\n\n| Rekord | Kde | Koľko |\n| Najdaždivejšie miesto v priemere | Mawsynram, India | 11 872 mm za rok |\n| Najviac dažďa za 12 mesiacov | Cherrapunji, India, 1860–1861 | 26 470 mm |\n| Najviac dažďa za 24 hodín | Foc-Foc, Réunion, 1966 | 1 825 mm |\n| Najviac dažďa za jednu minútu | Unionville, USA, 1956 | 31,2 mm |\n| Najsuchšie miesto v priemere | Arica, Čile | 0,76 mm za rok |\n| Najťažšia krúpa | Gopalganj, Bangladéš, 1986 | 1,02 kg |\n\nVšetky tieto údaje pochádzajú z archívu extrémov, ktorý vedie Svetová meteorologická organizácia.[^wmo-extremes] V Arice raz nepršalo viac ako 14 rokov. Najširšia krúpa nameraná v Spojených štátoch, s priemerom 20 cm, spadla v roku 2010 pri meste Vivian v Južnej Dakote.[^nssl-hail]\n\n## Prečo na tom záleží\n\nJeden milimeter dažďa je jeden liter vody na každý štvorcový meter. Dážď a sneh sú jediným zdrojom sladkej vody na pevnine: dopĺňajú rieky, jazerá, pôdu aj podzemnú vodu a závisí od nich všetko, čo pijeme alebo pestujeme. Keď prší rýchlejšie, než zem stíha vodu prijímať, [[runoff|odtok]] rozvodní rieky a prídu povodne. Keď dážď celé mesiace neprichádza, nastáva sucho. Teplý vzduch dokáže udržať viac pary, asi o 7 % viac na každý stupeň, takže v otepľujúcom sa svete sú najsilnejšie lejaky ešte silnejšie.\n\n## Časté omyly\n\n- **„Oblaky sú vodná para.“** Para je neviditeľná. Oblak tvoria kvapôčky kvapalnej vody alebo ľadové kryštáliky.\n- **„Voda sa vyparuje, iba keď vrie.“** Voda sa vyparuje pri každej teplote. Mláka vyschne aj v chladný deň, len pomalšie.\n- **„Oblak je špongia, z ktorej prší, keď je plná.“** Žiadna nádoba neexistuje. Pršať začne vtedy, keď kvapôčky narastú natoľko, že padajú.\n- **„Dažďové kvapky majú tvar slzy.“** Malé kvapky sú guľaté. Väčšie sú zospodu sploštené ako žemľa na hamburger.\n\n## Čo si môžeš vyskúšať\n\n### Kolobeh vody vo vrecku\n\nNalej trochu vody do priehľadného vrecka so zipsom, zatvor ho a prilep lepiacou páskou na okno, do ktorého svieti slnko. Do niekoľkých hodín sa vnútro zarosí, rosa sa zbehne do kvapiek a kvapky stečú naspäť dolu. Nič sa nedostane dnu ani von: dookola chodí tá istá voda. Druhé vrecko prilep na okno v tieni a porovnaj ich.\n\n### Zrážkomer\n\nPostav pohár s rovnými stenami na voľné priestranstvo, ďalej od múrov a stromov. Po daždi odmeraj pravítkom výšku vody. To je množstvo zrážok v milimetroch a môžeš ho porovnať s údajom, ktorý uvádzajú meteorológovia.\n\n### Nájdi rosný bod\n\nLesklú plechovku naplň do polovice vodou a vlož do nej teplomer. Po troche pridávaj ľad a miešaj. Odčítaj teplotu vo chvíli, keď sa plechovka zvonka zarosí. To je [[dew-point|rosný bod]] vzduchu v tvojej izbe: teplota, pri ktorej jeho para začína kondenzovať."
+      },
+      "quiz": {
+        "cloud-made": {
+          "q": "Z čoho je oblak?",
+          "options": [
+            "Z dymu a prachu",
+            "Z drobných kvapôčok vody alebo z kryštálikov ľadu",
+            "Z vodnej pary, teda z plynu"
+          ],
+          "explain": "Vodná para je neviditeľná. Oblak sa objaví až vtedy, keď sa para premení na miliardy drobných kvapôčok alebo ľadových kryštálikov, ktoré sa vznášajú vo vzduchu."
+        },
+        "engine": {
+          "q": "Čo poháňa kolobeh vody?",
+          "options": [
+            "Teplo Slnka",
+            "Vietor",
+            "Príliv a odliv"
+          ],
+          "explain": "Teplo Slnka spôsobuje, že sa voda vyparuje a teplý vzduch stúpa. Vietor oblaky iba prenáša a príliv s odlivom hýbu morskou vodou, nie dažďom."
+        },
+        "rain-shadow": {
+          "q": "Vietor fúka od mora cez pohorie. Kde spadne najviac dažďa?",
+          "options": [
+            "Na strane odvrátenej od vetra",
+            "Na oboch stranách rovnako",
+            "Na strane privrátenej k vetru"
+          ],
+          "explain": "Vzduch musí vystúpiť nahor po strane privrátenej k vetru. Tam sa ochladí a stratí vodu v podobe dažďa. Druhá strana leží v zrážkovom tieni a zostáva suchá."
+        },
+        "hail": {
+          "q": "Prečo krúpy padajú najmä z búrkových oblakov?",
+          "options": [
+            "Lebo búrkové oblaky sú zo všetkých oblakov najstudenšie",
+            "Lebo ich silný stúpajúci vzduch drží ľad hore, kým rastie",
+            "Lebo blesky dážď zmrazia"
+          ],
+          "explain": "V búrkovom oblaku sa vzduch ženie nahor tak rýchlo, že udrží kúsky ľadu vo výške. Primŕzajú na ne kvapôčky veľmi studenej vody, vrstva za vrstvou, až kým krúpa nie je priťažká na to, aby ju vzduch udržal."
+        },
+        "old-water": {
+          "q": "Aká stará je voda v tvojom pohári?",
+          "options": [
+            "Vznikla v oblaku, z ktorého spadla",
+            "Niekoľko dní: je taká stará ako posledný dážď",
+            "Miliardy rokov: dookola chodí stále tá istá voda"
+          ],
+          "explain": "Takmer všetka voda na Zemi je tu už miliardy rokov. Mení iba miesto a podobu. Vodu z tvojho pohára možno kedysi pil dinosaurus."
+        }
+      }
+    },
+    "3": {
+      "steps": {
+        "budget": {
+          "title": "Planéta, ktorá destiluje svoj oceán",
+          "text": "Zo zemského povrchu sa každý rok vyparí asi 505 000 km³ vody a v podobe zrážok spadne späť: je to takmer metrová vrstva na celej zemeguli. Asi 86 % tohto množstva stúpa z oceánov a 79 % padá rovno späť do nich. V samotnej atmosfére je pritom v každom okamihu len asi 12 900 km³ vody, čo by planétu pokrylo vrstvou hrubou 25 mm. Keď zásobu vydelíme tokom, dostaneme dobu zdržania: molekula vody strávi vo vzduchu asi deväť dní, kým spadne. Dážď je rýchly, tenký a viditeľný koniec obrovského stroja poháňaného slnečným svetlom.",
+          "alt": "Zem pri pohľade z vesmíru; Južná Amerika, Atlantik a Afrika sú na dennej strane. Svietiace šípky rôznej šírky znázorňujú ročný kolobeh vody: široká šípka stúpa z oceánu, ďalšia široká padá späť doň, tenká prenáša paru nad pevninu, nad Amazóniou prší, z pevniny sa voda vyparuje a rieka tečie späť do mora. Pri každej šípke je uvedený objem vody.",
+          "deep": "[[residence-time|Doba zdržania]] z tohto kroku je najjednoduchší výpočet v hydrológii: zásoba vydelená tokom, ktorý ňou prechádza.\n\n= τ = M / F = 12 900 km³ ÷ 505 000 km³ za rok ≈ 0,026 roka ≈ 9 dní\n\nRovnaké delenie dáva pre oceány asi 3 100 rokov (1,34 × 10⁹ km³ oproti 434 000 km³ za rok) a pre 2 120 km³ vody vo svetových riekach dva až tri týždne.[^shiklomanov-1993] Je to priemer a nič viac: časť [[water-vapour|pary]] spadne už o niekoľko hodín, časť putuje celé týždne.\n\n{{fig:water-budget}}\n\nTri veci na schéme si zaslúžia pozornejší pohľad. Po prvé, oceány strácajú [[evaporation|vyparovaním]] o 36 000 km³ viac, než dostávajú v daždi, a práve tento prebytok odnáša vietor nad kontinenty. Vracia sa späť ako [[runoff|odtok]], riekami a [[groundwater|podzemnou vodou]], a vďaka tomu zostáva hladina mora stála. Po druhé, [[precipitation|zrážok]] spadne na pevninu trikrát viac, než koľko sa takto doviezlo. Kontinenty využívajú svoju vodu viackrát: asi dve tretiny toho, čo na ne spadne, sa vracajú do vzduchu vyparovaním a [[transpiration|transpiráciou]] rastlín a čistý prísun z oceánov tvorí len asi tretinu toho, čo nad pevninou spadne ako dážď.[^dai-trenberth-2025] Po tretie, bilancia vody je zároveň bilanciou energie. Na vyparenie 505 000 km³ za rok treba 1,2 × 10²⁴ J, čo je v priemere na celú zemeguľu tok asi 80 W/m² a približne polovica všetkého slnečného žiarenia, ktoré povrch pohltí. [[water-cycle|Kolobeh vody]] je hlavný spôsob, akým Zem prenáša teplo zo svojho povrchu do atmosféry.\n\nAni jedno z týchto čísel sa nemeria priamo. Nad oceánmi, kde prebieha väčšina výmeny, nie sú takmer nijaké zrážkomery a výpar sa počíta z vetra, teploty a vlhkosti. Toky uvedené v kroku sú klasický súbor hodnôt.[^chahine-1992] Novšia bilancia, založená na družicových údajoch a meteorologických analýzach, dospela k 486 000 km³ za rok, z čoho sa 413 000 vyparí z oceánov, 113 000 spadne na pevninu a 40 000 odtečie.[^trenberth-2007] Odhady sa líšia o niekoľko percent, teda viac, než sa kolobeh doteraz zmenil vplyvom globálneho otepľovania, takže trend celosvetového úhrnu sa zatiaľ dá len ťažko preukázať. Doba zdržania je napriek tomu spoľahlivý údaj: každá moderná bilancia ju kladie medzi osem a desať dní."
+        },
+        "saturation": {
+          "title": "Koľko pary vzduch unesie",
+          "text": "Nad každou vodnou hladinou molekuly unikajú a zase sa vracajú. Oba deje sa vyrovnajú pri tlaku nasýtenej vodnej pary, ktorý závisí len od teploty, a to strmo: podľa Clausiovej–Clapeyronovej rovnice rastie asi o 7 % na každý stupeň Celzia a zhruba každých desať stupňov sa zdvojnásobí. Pri 30 °C môže kubický meter vzduchu obsahovať 30 g vodnej pary, pri 0 °C menej než 5 g. Relatívna vlhkosť udáva, aký podiel tejto hranice tvorí para, ktorá vo vzduchu naozaj je. Keď vzduch ochladíme, hranica klesá k tomu, čo vzduch už obsahuje; teplota, pri ktorej sa obe hodnoty stretnú, je rosný bod. Pod ním musí prebytok skondenzovať. V uzavretej nádobe je stále rovnaké množstvo vody: ochlaďte ju a sledujte, čo sa stane.",
+          "alt": "Uzavretá sklenená nádoba na tmavom podstavci v šerej sále. Vnútri poletujú bledomodré molekuly vody a graf ukazuje krivku nasýtenia a bod, ktorý vyjadruje stav vzduchu v nádobe. Keď sa nádoba ochladí pod rosný bod, zaplní ju hmla, na skle sa zrazí rosa a na dne sa zbiera voda.",
+          "deep": "Strmý rast [[saturation-vapour-pressure|tlaku nasýtenej vodnej pary]] E vyplýva z termodynamiky. Pre rovnováhu medzi kvapalinou a jej parou dáva Clausiova–Clapeyronova rovnica\n\n= d(ln E) / dT = L / (R T²)\n\nkde L = 2,5 × 10⁶ J/kg je [[latent-heat|latentné teplo]] vyparovania, R = 461,5 J/(kg·K) plynová konštanta vodnej pary a T absolútna teplota. Pri 15 °C (288 K) má pravá strana hodnotu 0,065 na kelvin: 6,5 % na stupeň. Pri 0 °C je to 7,3 % a pri 30 °C 5,9 %; okrúhlych 7 % zodpovedá teplotám spodnej atmosféry, kde je väčšina pary.[^held-soden-2006] Stály pomerný prírastok znamená exponenciálu, takže hranica sa zdvojnásobí každých ln 2 ÷ 0,065 ≈ 11 stupňov. Keďže samotné L s teplotou mierne klesá, v praxi sa používa krivka preložená nameranými hodnotami, Magnusov vzorec, s T v °C:[^wmo-8]\n\n= E = 6,112 hPa × exp(17,62 T / (243,12 + T))\n\nDáva 6,1 hPa pri 0 °C, 12,3 hPa pri 10 °C, 23,3 hPa pri 20 °C a 42,3 hPa pri 30 °C, čo sa od najlepších laboratórnych hodnôt nelíši o viac než pol percenta.\n\n{{fig:saturation-curve}}\n\nDve výhrady k zaužívaným formuláciám. Vzduch vodu „nedrží“ tak ako špongia. Tlak nasýtenej pary je vlastnosťou samotnej vody a bol by rovnaký, aj keby tam nijaký vzduch nebol; John Dalton v roku 1802 ukázal, že para sa správa nezávisle od ostatných plynov.[^middleton-1965] A [[relative-humidity|relatívna vlhkosť]] hovorí o množstve vody len málo. Púštny vzduch s teplotou 30 °C a vlhkosťou 30 % obsahuje 9 g pary na kubický meter, takmer dvakrát toľko ako hmla pri 0 °C, ktorá je nasýtená pri 4,8 g. Poctivejšou mierou je [[dew-point|rosný bod]], pretože závisí len od pary, ktorá vo vzduchu naozaj je. Obrátením Magnusovho vzorca ho dostaneme priamo:\n\n= rosný bod = 243,12 × ln(e / 6,112) / (17,62 − ln(e / 6,112))\n\nPre vzduch na obrázku je e = 15,8 hPa a rosný bod 13,9 °C.\n\nPod 0 °C existujú dve krivky. V ľade sú molekuly viazané pevnejšie než v kvapalnej vode (sublimácia vyžaduje 2,83 MJ/kg, vyparovanie 2,50), takže tlak nasýtenej pary nad ľadom je nižší: pri −10 °C o 9 % a pri −20 °C o 18 %. Rozdiel medzi oboma tlakmi je najväčší okolo −12 °C, a ani tam nepresahuje 0,28 hPa. Hoci je malý, závisí od neho väčšina dažďa miernych šírok, ako ukáže krok o raste kvapiek."
+        },
+        "lifting": {
+          "title": "Prečo sa vzduch pri výstupe ochladzuje",
+          "text": "Takmer každý oblak vzniká rovnako: niečo zdvihne vzduch do výšky. Tlak s výškou klesá, takže stúpajúci vzduch sa rozpína a prácu vynaloženú na rozpínanie platí z vlastného tepla: nenasýtený vzduch sa ochladzuje o 9,8 °C na kilometer, hoci si s okolím nevymieňa nijaké teplo. V určitej výške sa jeho teplota stretne s jeho rosným bodom. Táto výstupná kondenzačná hladina je plochou základňou kumulu a leží zhruba 125 m vysoko na každý stupeň rozdielu medzi prízemnou teplotou a rosným bodom. Vzduch dvíhajú tri veci: zohriaty zemský povrch (konvekcia), hory (orografický výstup) a klin chladnejšieho vzduchu na fronte.",
+          "alt": "Krajina pri pohľade zboku s výškovou stupnicou v kilometroch. Od zeme stúpa vyznačený objem vzduchu; prerušovaná čiara ukazuje hladinu, v ktorej dosiahne nasýtenie, a kumuly majú ploché základne presne na tejto čiare. Ovládacie prvky nastavujú prízemnú teplotu, rosný bod a to, čo vzduch dvíha: zohriaty zemský povrch, horský hrebeň alebo klin studeného vzduchu.",
+          "deep": "Hodnotu 9,8 °C na kilometer možno odvodiť na dvoch riadkoch. Objem vzduchu, ktorý stúpa bez výmeny tepla s okolím, sa riadi prvým zákonom termodynamiky v tvare c dT = dp / ρ, kde c je merná tepelná kapacita vzduchu pri stálom tlaku a ρ jeho hustota: jeho teplota sa mení len preto, že sa mení tlak, ktorý naň pôsobí. V pokojnej atmosfére klesá tlak s výškou podľa vzťahu dp = −ρ g dz. Spojením oboch dostaneme\n\n= c dT = −g dz,   teda   −dT/dz = g / c = 9,81 m/s² ÷ 1 004 J/(kg·K) = 9,8 K na km\n\nTo je [[adiabatic-cooling|adiabatické ochladzovanie]] a je to jediný dej v atmosfére, ktorý ochladzuje vzduch dosť rýchlo na to, aby vznikol dážď: [[updraft|výstupný prúd]] s rýchlosťou 1 m/s ochladí svoj vzduch každú minútu o 0,6 °C.\n\n[[dew-point|Rosný bod]] stúpajúceho vzduchu klesá tiež, pretože jeho para sa rozpína spolu s ním, no len asi o 1,8 °C na km. Obe teploty sa preto k sebe približujú o 8 °C na km a stretnú sa vo výške\n\n= z ≈ 125 m × (teplota − rosný bod)\n\nToto pravidlo pochádza od Jamesa Espyho z 30. rokov 19. storočia.[^lawrence-2005] Vzduch s teplotou 25 °C a rosným bodom 13,9 °C dosiahne [[lifting-condensation-level|výstupnú kondenzačnú hladinu]] vo výške asi 1 400 m. Kumuly majú ploché základne preto, lebo vzduch pod nimi je dobre premiešaný: každý jeho objem vychádza s takmer rovnakou teplotou a rosným bodom.\n\nNad touto hladinou uvoľňuje [[condensation|kondenzácia]] teplo a vzduch sa ochladzuje pomalšie: asi o 4 °C na km v teplom a vlhkom vzduchu pri zemi, asi o 6 v strednej troposfére a takmer suchoadiabatickým gradientom v studenom vzduchu vo veľkých výškach, v ktorom zostalo už len málo pary.[^wallace-hobbs] Okolitý vzduch je v priemere s každým kilometrom o 6,5 °C chladnejší. Táto hodnota leží medzi oboma gradientmi a má to dôsledok, ktorý formuje počasie: vzduch bez oblaku, vytlačený nahor, je čoskoro chladnejší a hustejší než okolie a klesne späť, kým vzduch v oblaku môže zostať teplejší a stúpať ďalej sám.\n\nTri spôsoby výstupu sa líšia najmä rýchlosťou. Pozdĺž frontu stúpa vzduch rýchlosťou niekoľkých centimetrov za sekundu, čo dáva vrstevnatú oblačnosť a hodiny vytrvalého dažďa. Konvekcia dosahuje 1 až 10 m/s aj viac. Pohorie dvíha všetko, čo vietor prinesie, a na odvrátenej strane zanecháva stopu. Vzduch, z ktorého cestou nahor pršalo, sa ochladzoval nasýtene adiabatickým gradientom, no cestou nadol sa otepľuje o plných 9,8 °C na km. Za hrebeňom vysokým 2 000 m je až o 8 °C teplejší, než keď vyrazil, a suchý. To je alpský föhn a príčina každého [[rain-shadow|zrážkového tieňa]]."
+        },
+        "nuclei": {
+          "title": "Bez zárodku niet kvapôčky",
+          "text": "Čistý vzduch sa kondenzácii bráni. Kvapôčka čistej vody s priemerom len niekoľkých molekúl má taký silno zakrivený povrch, že sa okamžite vyparí; aby vznikla sama od seba, potrebovala by relatívnu vlhkosť niekoľko sto percent. Skutočné oblaky vznikajú už pri 100,1 až 101 %, pretože vzduch nesie zárodky: kondenzačné jadrá, čiže častice morskej soli, síranov, sadzí a prachu veľké asi 0,1 µm, ktorých je v každom kubickom centimetri sto až niekoľko tisíc. Rozpustná častica znižuje tlak pary nad vodou, ktorá ju obklopuje, a to vyvažuje vplyv zakrivenia. Köhlerova teória spája oba javy a udáva prah, za ktorým kvapôčka voľne rastie.",
+          "alt": "Detailný pohľad na vzduch v mierke desatiny mikrometra: kocka morskej soli, malá síranová kvapôčka, retiazka guľôčok sadzí a zrnko prachu. Vedľa nich sa vznáša väčšia kvapôčka, v ktorej sa rozpúšťa posledné zrnko soli, a vpravo je zakrivený okraj oveľa väčšej kvapôčky, ktorá ďalej rastie. Drobná kvapôčka čistej vody sa zmenšuje, až celkom zanikne.",
+          "deep": "V každej kvapôčke súperia dva javy. Prvým je zakrivenie. Molekulu na povrchu malej kvapôčky drží menej susedov než molekulu na rovnej hladine, takže uniká ľahšie a tlak pary potrebný na rovnováhu rastie. Lord Kelvin tento jav odvodil v roku 1871:\n\n= e(r) / E = exp(A / r),   A = 2σ / (ρ R T) ≈ 1,2 nm\n\nE je tu tlak nasýtenej pary nad rovnou hladinou, σ povrchové napätie vody, ρ jej hustota, R plynová konštanta vodnej pary a r polomer kvapôčky. Kvapôčka s polomerom 1 µm potrebuje [[relative-humidity|relatívnu vlhkosť]] 100,12 %; kvapôčka s polomerom 1 nm, zhluk asi 140 molekúl, potrebuje 330 %. Vo vzduchu zbavenom všetkých častíc sa kvapôčky objavia až vtedy, keď para dosiahne niekoľkonásobok tlaku nasýtenia: C. T. R. Wilson so svojou expanznou komorou potreboval v 90. rokoch 19. storočia aspoň štvornásobok.[^pruppacher-klett]\n\nDruhým javom je rozpustená látka. Rozpustená soľ znižuje tlak pary nad vodou (Raoultov zákon) a čím je kvapôčka menšia, tým je roztok koncentrovanejší. Hilding Köhler oba javy spojil:[^kohler-1936]\n\n= e(r) / E ≈ 1 + A / r − B / r³\n\nKonštanta B rastie s hmotnosťou soli. Pre zrnko kuchynskej soli so suchým polomerom 0,05 µm je B = 1,7 × 10⁻²² m³ a krivka má vrchol pri kritickom polomere r* = √(3B / A) = 0,66 µm, kde presýtenie dosahuje √(4A³ / 27B) = 0,11 %.\n\n{{fig:kohler-curve}}\n\nNaľavo od vrcholu je kvapôčka v stabilnej rovnováhe: s vlhkosťou napúča a zase sa zmenšuje. Také kvapôčky tvoria zákal, a to aj pod 100 %. Kvapôčka, ktorá vrchol prekonala, potrebuje tým menšiu vlhkosť, čím je väčšia, a rastie dovtedy, kým má prísun [[water-vapour|pary]]. Bola aktivovaná.\n\nKritické presýtenie strmo klesá s veľkosťou častice: 1,3 % pri suchom polomere 0,01 µm, 0,04 % pri 0,1 µm. Vo vystupujúcom vzduchu sa preto ako prvé aktivujú najväčšie a najrozpustnejšie častice. Ich rast spotrebúva paru, presýtenie vrcholí v prvej stovke metrov nad základňou oblaku, zvyčajne pod 1 %, a menšie častice zostanú zákalom.[^rogers-yau] Počet kvapôčok sa tam určí na celý život oblaku: asi 100 na cm³ v oceánskom vzduchu, niekoľko sto až niekoľko tisíc nad pevninou.[^wallace-hobbs] Rovnaké množstvo kvapalnej vody rozdelené medzi viac [[condensation-nucleus|jadier]] dáva menšie kvapôčky. Pri 0,3 g vody na kubický meter vychádza pri 100 kvapôčkach na cm³ polomer 9 µm a pri 1 000 kvapôčkach 4 µm. Oblak z menších kvapôčok je belší a neskôr z neho začne pršať."
+        },
+        "sizes": {
+          "title": "Prečo sa oblaky vznášajú a dážď padá",
+          "text": "Typická oblačná kvapôčka má priemer asi 20 µm a v pokojnom vzduchu klesá rýchlosťou približne jeden centimeter za sekundu, takže ju vo výške udrží aj ten najslabší výstupný prúd. Dažďová kvapka s priemerom 2 mm obsahuje miliónkrát viac vody a padá rýchlosťou 6,5 m/s. Malé kvapky sú guľôčky, ktorým dáva tvar povrchové napätie. Od priemeru asi 1 mm tlak vzduchu splošťuje ich spodnú stranu: veľká dažďová kvapka vyzerá ako hamburgerová žemľa, nikdy nie ako slza. Nad zhruba 5 až 6 mm sa kvapka rozpadne, a preto nijaký dážď nepadá rýchlejšie než asi 9 m/s. Zmeňte veľkosť a sledujte tvar a rýchlosť.",
+          "alt": "Jediná kvapka čírej vody na tmavom pozadí, okolo ktorej nahor prúdia tenké pásiky vzduchu. Pri 2 mm je zospodu mierne sploštená; úsečka mierky a bodka vedľa nej, oblačná kvapôčka nakreslená v rovnakej mierke, ukazujú, aká je veľká. Menšie kvapky sú dokonalé gule, väčšie majú tvar žemle s plochým spodkom a nad 6 mm sa kvapka nafúkne do vaku a praskne.",
+          "deep": "Desaťkrát menšia kvapôčka padá stokrát pomalšie a vysvetľujú to dve sily. Tiaž gule rastie s jej objemom: (4/3)π r³ ρ g. Odpor pôsobiaci na veľmi malú guľu rastie len s jej polomerom: 6π η r v, ako ukázal George Stokes v roku 1851. Z rovnosti oboch síl vyplýva [[terminal-velocity|ustálená pádová rýchlosť]]\n\n= v = 2 r² g ρ / (9 η) ≈ 1,2 × 10⁸ m⁻¹s⁻¹ × r²\n\nkde ρ je hustota vody a η viskozita vzduchu. Kvapôčka s polomerom 10 µm klesá rýchlosťou 1,2 cm/s, kvapôčka s polomerom 1 µm rýchlosťou 0,1 mm/s. Zákon platí do polomeru asi 30 µm. Väčšie kvapky za sebou nechávajú turbulentný úplav, odpor rastie s plochou a s v² a rýchlosť stúpa už len ako √r. Napokon sa kvapka sploští, nastaví vzduchu väčšiu plochu a rýchlosť prestane rásť.[^rogers-yau] Merania, ktoré v roku 1949 urobili Ross Gunn a Gilbert Kinzer, sú dodnes štandardom:[^gunn-kinzer-1949]\n\n| Priemer | Pádová rýchlosť | Výška ÷ šírka |\n| 0,1 mm | 0,27 m/s | 1,00 |\n| 0,5 mm | 2,1 m/s | 1,00 |\n| 1 mm | 4,0 m/s | 0,98 |\n| 2 mm | 6,5 m/s | 0,93 |\n| 3 mm | 8,1 m/s | 0,85 |\n| 5 mm | 9,1 m/s | 0,71 |\n\nMedzi 0,6 a 5,8 mm ich vzorec v = 9,65 − 10,3 × exp(−0,6 D), v m/s s D v mm, vystihuje s presnosťou na 2 %.[^atlas-1973]\n\n{{fig:drop-sizes}}\n\nTvar je výsledkom súboja tlakov. Povrchové napätie stláča kvapku s polomerom r tlakom 2σ / r: pri kvapke s priemerom 2 mm je to 146 Pa. Vzduch, ktorým kvapka padá, tlačí na jej spodnú stranu tlakom rovným polovici jeho hustoty krát druhá mocnina rýchlosti, teda 25 Pa: to je primálo, aby ju výraznejšie zdeformoval. Pri kvapke s priemerom 5 mm sú to 58 Pa a 50 Pa a kvapka povolí: spodok sa sploští a tiaž vody ju roztlačí do strán. Tvary na obrázku a pomery v tabuľke sú rovnovážne tvary, ktoré v roku 1987 vypočítali Beard a Chuang.[^beard-chuang-1987]\n\nNad približne 6 mm sa priehlbina pod kvapkou prehĺbi a kvapka sa nafúkne do tenkého vaku s hrubým lemom, ktorý praskne a rozpráši sa na malé kvapky.[^villermaux-bossa-2009] V silnom daždi sa väčšina kvapiek rozbije oveľa skôr, už pri vzájomných nárazoch. Najväčšie, aké kedy boli zaznamenané, s priemerom najmenej 8,8 mm, zachytili výskumné lietadlá pod zadymeným kumulom v Brazílii a v čistom vzduchu nad Marshallovými ostrovmi.[^hobbs-rangno-2004]\n\nČísla odpovedajú aj na otázku z nadpisu: oblak sa nevznáša. Jeho kvapôčky neustále padajú, centimeter za sekundu, vzduchom, ktorý stúpa rýchlejšie."
+        },
+        "growth": {
+          "title": "Dve cesty k dažďovej kvapke",
+          "text": "Samotná kondenzácia je príliš pomalá: kým by kvapôčka dorástla do veľkosti dažďovej kvapky, trvalo by to celé dni, a predsa prehánky vznikajú za pol hodiny. V teplých oblakoch padajú väčšie kvapôčky rýchlejšie, narážajú do menších a splývajú s nimi: to je zrážanie a splývanie kvapiek. V studených oblakoch zostávajú kvapôčky kvapalné, prechladené, aj hlboko pod 0 °C a tých niekoľko ľadových kryštálikov medzi nimi má výhodu, pretože tlak nasýtenej vodnej pary nad ľadom je nižší než nad vodou. Kryštáliky rastú, kým sa kvapôčky vyparujú: to je Bergeronov proces. Mimo trópov sa takto začína väčšina dažďa, ako sneh, ktorý sa cestou nadol roztopí.",
+          "alt": "Dva obrázky vedľa seba, nakreslené v rovnakej mierke. Vľavo veľká kvapôčka, okolo ktorej prúdia menšie kvapôčky: niektoré do nej narazia a splynú s ňou, tie najmenšie ju spolu so vzduchom obtečú. Vpravo šesťramenný ľadový kryštálik medzi malými kvapôčkami; od kvapôčok ku kryštáliku vedú slabé prúdy pary a kryštálik rastie, kým sa kvapôčky zmenšujú.",
+          "deep": "Pomalosť [[condensation|kondenzácie]] sa dá vyjadriť presne. Para musí ku kvapôčke difundovať a kondenzačné teplo sa musí od nej odviesť; oba toky rastú s polomerom, kým hmotnosť, ktorú treba pridať, rastie s jeho treťou mocninou:\n\n= r × dr/dt = (S − 1) / F,   a   r² = r₀² + 2 (S − 1) t / F\n\nkde S − 1 je presýtenie a F závisí od difúzneho koeficientu pary a tepelnej vodivosti vzduchu.[^rogers-yau] Polomer rastie len s druhou odmocninou času. Pri presýtení 0,5 % dosiahne kvapôčka polomer 20 µm asi za desať minút a 50 µm asi za hodinu; dažďová kvapka s polomerom 1 mm by potrebovala viac než dva týždne.\n\nZachytávanie funguje opačne: čím je kvapka väčšia, tým rýchlejšie rastie. Kvapka s polomerom R, ktorá padá rýchlosťou v oblakom obsahujúcim v kubickom metri kvapalnú vodu s hmotnosťou w, zachytí podiel E kvapôčok, ktoré jej stoja v ceste, a\n\n= dR/dt = E w v / (4 ρ)\n\nPri w = 1 g/m³ a E blízkom 1 pribudne kvapke s polomerom 0,1 mm 10 µm za minútu a kvapke s polomerom 0,5 mm takmer šesťkrát toľko. Keďže v rastie s R, rast je zhruba exponenciálny, desaťnásobný asi za 20 minút: toľko času potrebuje prehánka. Ťažkosť je na začiatku. Pre zberné kvapôčky s polomerom menším než asi 20 µm je E blízke nule, pretože malé kvapôčky ich obtečú spolu so vzduchom. [[coalescence|Koalescencia]] sa začne až vtedy, keď sa niekoľko kvapôčok nejakým spôsobom stane väčšími než ostatné.[^grabowski-wang-2013]\n\nĽad ponúka druhú cestu k dažďu. Pri −15 °C je vzduch, ktorý je práve nasýtený vzhľadom na [[supercooled-water|prechladené kvapôčky]], vzhľadom na ľad presýtený o 16 %, čo je asi tridsaťnásobok presýtenia, s akým sa kvapôčky kedy stretnú. Kryštálik v takom oblaku môže asi za dvadsať minút dorásť na priemer jedného milimetra, a to na úkor kvapôčok, a potom naberá ďalšiu hmotu tým, že sa zráža s nimi a s inými kryštálikmi.[^rogers-yau] [[bergeron-process|Bergeronov proces]] stojí na tom, že ľadu je málo. Častíc, na ktorých môže vzniknúť kryštálik, je pri −20 °C asi jedna na liter vzduchu, kým kvapôčok sú v tom istom litri státisíce, takže každý kryštálik má obrovskú zásobu sám pre seba.[^wallace-hobbs]\n\nMechanizmus navrhol v roku 1911 Alfred Wegener, Tor Bergeron z neho v roku 1935 urobil teóriu dažďa a Walter Findeisen ju v roku 1938 rozpracoval.[^bergeron-1935][^findeisen-1938] Družice odvtedy ukázali, kde je ktorá cesta dôležitá. Nad tropickými oceánmi padá veľa dažďa z oblakov, ktoré neobsahujú nijaký ľad. Nad pevninou mimo trópov pochádza z takých oblakov len asi 1 % prípadov dažďa: takmer všetok tamojší dážď bol cestou ľadom.[^mulmenstadt-2015]"
+        },
+        "engine": {
+          "title": "Latentné teplo, motor búrok",
+          "text": "Na vyparenie jedného kilogramu vody treba asi 2,5 milióna joulov a kondenzácia ich všetky vráti. Preto sa stúpajúci vzduch v oblaku ochladzuje len asi o 6 °C na kilometer namiesto 9,8: ohrieva sa zvnútra, zostáva teplejší než okolie a stúpa ďalej. Búrka je tepelný stroj, ktorého palivom je vodná para. Jeden milimeter dažďa na jednom štvorcovom kilometri uvoľní 2,5 × 10¹² J, čo je energia asi 600 ton TNT. Zrelý hurikán uvoľňuje latentné teplo s výkonom asi 6 × 10¹⁴ W, čo je vyše stonásobok výkonu, akým svet vyrába elektrinu.",
+          "alt": "Mohutný búrkový oblak nad rovinou, ktorého vrchol sa vo výške asi dvanásť kilometrov rozširuje do plochej nákovy. Oranžové šípky ukazujú teplý vlhký vzduch, ktorý stúpa vežou oblaku a rozteká sa pod tropopauzou; modré šípky ukazujú studený vzduch, ktorý klesá spolu s dažďom a rozteká sa pri zemi. Pod základňou oblaku visí sivý stĺp dažďa.",
+          "deep": "Voda ukladá do zmien skupenstva teplo v rozsahu, aký pred nami každodenná skúsenosť skrýva. Ohriatie kilogramu vody z 0 na 100 °C vyžaduje 0,42 MJ; jeho vyparenie 2,5 MJ, šesťkrát viac. Toto [[latent-heat|latentné teplo]], nazývané aj skupenské, putuje s parou bez toho, aby ho bolo cítiť, a znova sa objaví všade tam, kde para skondenzuje. Pre kilogram vzduchu s mernou tepelnou kapacitou c približne 1 000 J/(kg·K), v ktorom skondenzuje Δq gramov pary, je oteplenie\n\n= ΔT = L × Δq / c ≈ 2,5 °C na každý gram\n\nVzduch stúpajúci z teplého mora nesie 15 až 20 g pary na kilogram, čo ho cestou nahor stačí ohriať o desiatky stupňov. Preto sa vzduch v oblaku ochladzuje asi o 6 °C na km, a nie o 9,8, a preto môže zostať teplejší než okolie.\n\nTeplejší znamená ľahší a vztlak koná prácu. Vzduch, ktorý je o 2 °C teplejší než jeho okolie s teplotou 273 K, je tlačený nahor so zrýchlením g × ΔT / T = 0,07 m/s². Keby pôsobilo na dráhe 5 km, dalo by to w = √(2 × 0,07 × 5 000) ≈ 27 m/s. Premiešavanie so suchším vzduchom a tiaž skondenzovanej vody túto hodnotu zmenšia zhruba na polovicu, no [[updraft|výstupné prúdy]] s rýchlosťou 10 až 20 m/s sú v búrkach bežné a v tých najprudších presahujú 50 m/s.[^wallace-hobbs]\n\nTieto množstvá sú veľké preto, lebo dážď je ťažký. Prehánka, ktorá na 50 km² zanechá 10 mm, skondenzovala 5 × 10⁸ kg vody a uvoľnila 1,25 × 10¹⁵ J, energiu 300 000 ton TNT, neškodne rozloženú na pol hodiny a niekoľko kubických kilometrov vzduchu. Z priemerného hurikánu spadne denne asi 1,5 cm dažďa v kruhu s polomerom 665 km. To je 5,2 × 10¹⁹ J za deň, čiže 6 × 10¹⁴ W, a len asi štvrť percenta z toho sa premení na vietor.[^noaa-hurricane-energy] Svetové elektrárne dodávajú v priemere 3,5 × 10¹² W, asi 170-⁠krát menej.[^ember-2025]\n\nV meradle planéty je to isté teplo hlavným palivom počasia. Ročné [[precipitation|zrážky]] uvoľnia v atmosfére asi 80 W/m², toľko, koľko vzduch pohltí priamo zo slnečného žiarenia, a väčšinu z toho v trópoch, v oblačných vežiach pri rovníku. Vzduch, ktorý sa tam ohreje, stúpa, vo výške 10 až 15 km prúdi k pólom a klesá v subtrópoch, kde vysušuje veľké púšte. Teplo musí napokon odísť ako infračervené žiarenie do vesmíru. To, ako rýchlo ho atmosféra dokáže vyžiariť, určuje hranicu, koľko dažďa môže planéta mať, a k tejto hranici sa vráti posledný krok.[^allen-ingram-2002]"
+        },
+        "measuring": {
+          "title": "Meranie dažďa",
+          "text": "Zrážkomer je lievik a pravítko: jeden milimeter dažďa znamená jeden liter na každý štvorcový meter. Každý zrážkomer však zachytí dážď len z plochy niekoľkých stoviek štvorcových centimetrov, a tak dážď medzi nimi meria radar. Meteorologický radar vysiela mikrovlnné impulzy a zaznamenáva ich odraz od kvapiek, odrazivosť Z, na logaritmickej stupnici v dBZ. Odraz rastie so šiestou mocninou priemeru kvapky: jedna kvapka s priemerom 3 mm vráti toľko ako 729 kvapiek s priemerom 1 mm. Slabý dážď sa ukáže okolo 20 dBZ, lejak okolo 50, krúpy nad 60. Prepočet Z na intenzitu dažďa vyžaduje predpoklad o veľkostiach kvapiek, a to je hlavný zdroj chýb.",
+          "alt": "Zrážkomer na lúke v daždi: lievik nad úzkou sklenenou trubicou, v ktorej stúpa hladina vody. Na obzore stojí vzdialená búrka, ktorou prechádza zvislý radarový rez sfarbený od modrej a zelenej na okrajoch po žltú a červenú v jadre. Posúvač nastavuje intenzitu dažďa; údaje ukazujú radarovú odrazivosť a podiel veľkých kvapiek.",
+          "deep": "Mýli sa aj jednoduchý zrážkomer. Vietor unáša kvapky popri lieviku, takže zrážkomery zachytia o 2 až 10 % menej dažďa a zo snehu ešte oveľa menej.[^wmo-8] A je ich málo: záchytné plochy všetkých zrážkomerov sveta by dokopy nepokryli ani polovicu futbalového ihriska.[^kidd-2017]\n\nRadar meria niečo iné. Pri kvapkách oveľa menších, než je jeho vlnová dĺžka 3 až 10 cm, rozptýli každá kvapka späť výkon úmerný šiestej mocnine svojho priemeru (Rayleighov rozptyl), takže odraz z určitého objemu vzduchu meria [[radar-reflectivity|faktor radarovej odrazivosti]]\n\n= Z = Σ D⁶ na jednotku objemu,   dBZ = 10 log₁₀ (Z ÷ 1 mm⁶/m³)\n\nIntenzita dažďa R je iný súčet cez tie isté kvapky: ich objemy krát ich pádové rýchlosti, čo rastie zhruba s D umocneným na 3,7. V Z prevládajú nemnohé najväčšie kvapky, v R množstvo stredne veľkých. Obe veličiny spája len znalosť tejto zmesi. V roku 1948 Stewart Marshall a Walter Palmer v Montreale, ktorí zachytávali dažďové kvapky na zafarbený filtračný papier, zistili, že počet kvapiek s rastúcou veľkosťou exponenciálne klesá, a to tým pozvoľnejšie, čím je dážď silnejší:[^marshall-palmer-1948]\n\n= N(D) = N₀ exp(−Λ D),   N₀ = 8 000 m⁻³ mm⁻¹,   Λ = 4,1 R^−0,21 mm⁻¹\n\nPríslušný vzťah Z = 200 R^1,6 prevádza 23 dBZ na 1 mm/h, 39 dBZ na 10 mm/h a 55 dBZ na 100 mm/h. Každých 10 dBZ znamená desaťkrát silnejší odraz a asi štyrikrát silnejší dážď.\n\nZmes však nie je vždy rovnaká. Meteorologické služby používajú pre búrky Z = 300 R^1,4 a pre tropický dážď Z = 250 R^1,2 a odraz 40 dBZ potom znamená v prvom prípade 12 mm/h a v druhom 22 mm/h. Sú aj ďalšie nástrahy. Topiace sa snehové vločky, zvonka mokré a stále veľké ako vločky, vracajú pás prehnane silného odrazu. A lúč sa od zakriveného zemského povrchu vzďaľuje: 200 km od radaru prechádza asi 4 km nad zemou.\n\nModerné radary využívajú sploštenie veľkých kvapiek. Vysielajú vodorovne aj zvislo polarizované vlny; plochá kvapka vráti viac z tej vodorovnej a rozdiel prezradí veľkosť kvapiek.[^wmo-8] Nad oceánmi a všade tam, kde radar nie je, sa dážď meria z obežnej dráhy. Družica Tropical Rainfall Measuring Mission niesla v rokoch 1997 až 2015 prvý zrážkový radar vo vesmíre. Jej nástupca, Global Precipitation Measurement Core Observatory, vypustený vo februári 2014, nesie dvojfrekvenčný radar, pokrýva pásmo medzi 65° severnej a 65° južnej šírky a slúži ako referencia pre flotilu mikrovlnných družíc. Spolu poskytujú každú polhodinu mapu dažďa a snehu na celom svete.[^skofronick-jackson-2017]"
+        },
+        "open": {
+          "title": "Čo ešte nevieme",
+          "text": "Fyzike jedinej kvapky rozumieme dobre; správaniu celého oblaku nie. Modely stále len ťažko vysvetľujú, ako kvapôčky dosť rýchlo prekonajú medzeru medzi polomermi asi 15 a 40 µm: tam nefunguje dobre ani kondenzácia, ani zrážanie kvapôčok a hlavným podozrivým je turbulencia. To, ako aerosólové častice menia oblaky a dážď, zostáva najväčšou neistotou v odhadoch vplyvu človeka na klímu. A hoci teplejší vzduch unesie asi o 7 % viac pary na každý stupeň, globálne zrážky rastú len o 1–3 %: najsilnejšie lejaky silnejú, kým suché obdobia sa predlžujú. Kam dodatočná voda spadne, je otvorený problém.",
+          "alt": "Celá Zem sa pomaly otáča vo vesmíre, spolovice osvetlená, s víriacimi oblačnými systémami nad oceánmi. Dva popisky: teplejší vzduch unesie asi o 7 % viac pary na každý stupeň, kým globálne zrážky rastú len o 1 až 3 %, a vplyv aerosólov na oblaky je najväčšou neistotou.",
+          "deep": "Každý z troch problémov z tohto kroku sa dá vymedziť presnejšie a patrí k nim aj štvrtý: ľad.\n\n**Medzera.** Malé kumuly nad teplými morami dávajú dážď asi do pol hodiny od svojho vzniku. Výpočty, ktoré zahŕňajú len kondenzáciu a zrážanie kvapôčok vplyvom tiaže, potrebujú dlhší čas, pretože medzi polomermi asi 15 a 40 µm sú oba procesy pomalé.[^grabowski-wang-2013] Súperia tri vysvetlenia. Turbulencia spôsobuje, že sa kvapôčky zhlukujú a zrážajú častejšie, no o koľko, o tom sa stále vedú spory. Niekoľko obrích [[condensation-nucleus|jadier]], väčších než 1 µm, môže hneď na začiatku dať kvapky dosť veľké na to, aby zachytávali ostatné. A suchý vzduch primiešaný na okrajoch umožňuje niektorým kvapôčkam rásť na úkor susedných. Ťažkosť je v mierke: najmenšie víry merajú milimeter, oblak kilometer a nijaká simulácia nepokryje šesť rádov medzi nimi.\n\n**Ľad.** Oblaky len niekoľko stupňov pod 0 °C môžu obsahovať tisíckrát viac ľadových kryštálikov než častíc, na ktorých môžu vzniknúť. Kryštáliky sa množia, a to trieštením, keď na ne primŕzajú kvapôčky, no nijaká teória nepredpovie, koľko ich bude.[^wallace-hobbs]\n\n**Aerosóly.** Viac častíc znamená viac menších kvapôčok, belší oblak a pravdepodobne aj neskorší nástup dažďa. Ochladenie, ktoré to od roku 1750 spôsobilo, sa odhaduje na 0,84 W/m², môže však ležať kdekoľvek medzi 0,25 a 1,45, oproti otepleniu 2,16 W/m² od oxidu uhličitého: je to najširší interval neistoty v celej bilancii ľudského vplyvu.[^ipcc-ar6-wg1] Či znečistenie aj zosilňuje búrky, alebo len odďaľuje ich dážď, nie je rozhodnuté.\n\n**Dážď v teplejšom svete.** Hodnota 7 % na stupeň platí pre paru. Globálne [[precipitation|zrážky]] sú viazané na energetickú bilanciu: teplo uvoľnené [[condensation|kondenzáciou]] sa musí vyžiariť a táto schopnosť rastie len o 1 až 3 % na stupeň.[^allen-ingram-2002][^held-soden-2006] Para teda zostáva vo vzduchu dlhšie a dážď sa skôr prerozdeľuje, než by ho pribúdalo. Najvyššie denné úhrny rastú asi o 7 % na stupeň, rovnako ako para, a hodinové extrémy v niektorých oblastiach ešte viac; slabý dážď je čoraz zriedkavejší.[^ipcc-ar6-wg1] Jednoduché pravidlo, že vlhké oblasti budú vlhšie a suché suchšie, vystihuje dobre oceány, no kontinenty zle.[^byrne-ogorman-2015] Pre mnohé oblasti pevniny sa modely nezhodnú ani na znamienku zmeny, pretože tá závisí od posunov vetrov a od búrok menších, než sú bunky ich siete, široké asi sto kilometrov."
+        }
+      },
+      "labels": {
+        "evapOcean": "Výpar z oceánov\n434 000 km³ za rok",
+        "rainOcean": "Zrážky nad oceánmi\n398 000 km³ za rok",
+        "transport": "Prenos pary nad pevninu\n36 000 km³ za rok",
+        "rainLand": "Zrážky nad pevninou\n107 000 km³ za rok",
+        "evapLand": "Výpar z pevniny\n71 000 km³ za rok",
+        "runoff": "Rieky a podzemná voda\n36 000 km³ za rok späť do mora",
+        "inTheAir": "Vo vzduchu v každom okamihu\n12 900 km³ · vrstva 25 mm · 9 dní",
+        "moreVapour": "Teplejší vzduch: +7 % pary na °C\nglobálne zrážky len +1–3 %",
+        "aerosols": "Aerosóly a oblaky\nnajväčšia neistota vplyvu človeka",
+        "cloudBase": "Základňa oblaku {h} m\nvzduch sa ochladil na {t}",
+        "fogBase": "Nasýtený už pri zemi\nhmla",
+        "parcelDry": "Stúpajúci vzduch {t}\nrosný bod {td} · −9,8 °C na km",
+        "parcelWet": "Vzduch v oblaku {t}\nnasýtený · asi −6 °C na km",
+        "parcelNoCloud": "Stúpajúci vzduch {t}\nrosný bod {td} · nenasýtený",
+        "heatedGround": "Zohriaty povrch\nteplý vzduch sa odtrhne ako termika",
+        "windwardSlope": "Náveterný svah\nvietor musí stúpať do kopca",
+        "coldAir": "Studený vzduch\npodsúva sa pod teplý a dvíha ho",
+        "tropopause": "Tropopauza, asi 12 km\nnad ňou je vzduch stabilný: oblak sa rozteká do nákovy",
+        "updraft": "Výstupný prúd\n10 až 50 metrov za sekundu",
+        "latentHeat": "Kondenzácia\nuvoľní 2,5 MJ na kg vody",
+        "rainEnergy": "1 mm dažďa na 1 km²\n2,5 × 10¹² J latentného tepla",
+        "downdraft": "Zostupný prúd\nvzduch ochladený vyparovaním dažďa",
+        "gaugeLevel": "{mm} mm\npo {min} min takéhoto dažďa",
+        "radar": "Meteorologický radar\nmikrovlnné impulzy, vlnová dĺžka 3 až 10 cm",
+        "echo": "Odraz od dažďa: {dbz} dBZ\nzvislý rez búrkou",
+        "levelOnly": "Kondenzačná hladina {h} m\ntento výstup sa končí pod ňou: bez oblaku",
+        "jarVapour": "Vodná para · {rho}\nrelatívna vlhkosť {rh} %",
+        "jarClear": "Sklo zostáva číre\nrosa by vznikla pri {dew}",
+        "jarDew": "Hmla a rosa\n{n} muselo skondenzovať",
+        "jarFrost": "Hmla a srieň\n{n} muselo zo vzduchu odísť",
+        "jarLiquid": "Kvapalná voda\nmolekúl uniká toľko, koľko sa vracia",
+        "jarFrozen": "Pod 0 °C mrzne\nnad ľadom je hranica ešte nižšie",
+        "seaSalt": "Morská soľ · ≈ 0,1 µm\nrozpustná: dobrý zárodok",
+        "sulphate": "Síranová kvapôčka\nrozpustná",
+        "soot": "Sadze\nčerstvé odpudzujú vodu",
+        "mineralDust": "Minerálny prach\nnerozpustný",
+        "pureWater": "Čistá voda potrebuje relatívnu vlhkosť ≈ 400 %\ntáto kvapôčka sa vyparí",
+        "hazeDroplet": "Zakrivenie tlak pary zvyšuje, soľ znižuje\nv rovnováhe: zákalová kvapôčka",
+        "activated": "Aktivovaná kvapôčka · voľne rastie\npriemer {d} µm a ďalej rastie",
+        "microScaleMicron": "{n} µm",
+        "microScaleMillimetre": "{n} mm",
+        "shapeSphere": "Guľa\nokrúhly tvar jej dáva povrchové napätie",
+        "shapeFlattened": "Zospodu sploštená\nvýška : šírka = {ratio}",
+        "shapeBreaking": "Vakový rozpad\nvzduch kvapku roztrhá",
+        "fallSpeed": "Padá rýchlosťou {speed}\nvzduch ju obteká",
+        "twinDroplet": "Oblačná kvapôčka · 20 µm\nv rovnakej mierke",
+        "twinRaindrop": "Dažďová kvapka · 2 mm\nv rovnakej mierke",
+        "growthWarm": "Teplý oblak\nzrážanie a splývanie kvapiek",
+        "growthCold": "Studený oblak · −15 °C\nBergeronov proces",
+        "collector": "Zberná kvapôčka · {d} µm\nzachytené kvapôčky: {n}",
+        "followTheAir": "Najmenšie ju obtečú spolu so vzduchom",
+        "overWater": "Prechladená kvapôčka\nnad vodou: 1,91 hPa",
+        "overIce": "Ľadový kryštálik\nnad ľadom: len 1,65 hPa",
+        "growthScale": "100 µm\noba obrázky v rovnakej mierke"
+      },
+      "strings": {
+        "celsius": "{t} °C",
+        "km": "{n} km",
+        "metres": "{n} m",
+        "percent": "{n} %",
+        "millimetres": "{n} mm",
+        "litres": "{n} l",
+        "dbz": "{n} dBZ",
+        "mmPerHour": "{n} mm/h",
+        "liftWay": "Čo dvíha vzduch",
+        "wayConvection": "Zohriaty povrch",
+        "wayMountain": "Hory",
+        "wayFront": "Studený front",
+        "surfaceTemperature": "Teplota pri zemi",
+        "surfaceDewPoint": "Rosný bod pri zemi",
+        "baseHeight": "Kondenzačná hladina (základňa oblaku)",
+        "baseTemperature": "Teplota v tejto výške",
+        "groundHumidity": "Relatívna vlhkosť pri zemi",
+        "atGround": "pri zemi",
+        "statusCloud": "Vzniká oblak: vzduch cestou nahor dosiahne nasýtenie.",
+        "statusNone": "Bez oblaku: tento výstup sa končí asi vo výške {h} m, pod kondenzačnou hladinou.",
+        "statusFog": "Hmla: vzduch je nasýtený už pri zemi.",
+        "frontExaggerated": "Front je nakreslený príliš strmo: skutočný studený front stúpne asi o 1 km na vzdialenosti 50 až 100 km.",
+        "chartTitle": "Stúpajúci vzduch: teplota a rosný bod",
+        "chartTemperature": "Teplota",
+        "chartDewPoint": "Rosný bod",
+        "chartCloud": "Oblak",
+        "rainRate": "Intenzita dažďa",
+        "rateDrizzle": "Mrholenie",
+        "rateModerate": "Mierny dážď",
+        "rateDownpour": "Lejak",
+        "rateCloudburst": "Prietrž mračien",
+        "reflectivity": "Radarová odrazivosť",
+        "waterPerHour": "Voda na 1 m² za hodinu",
+        "typicalDrop": "Mediánová kvapka podľa objemu",
+        "bigDropsCount": "Kvapky nad 2 mm: podiel z počtu",
+        "bigDropsWater": "Ich podiel na vode",
+        "bigDropsEcho": "Ich podiel na odraze",
+        "scaleTitle": "Farby radarovej mapy, dBZ",
+        "marshallPalmer": "Predpokladá sa Marshallovo–Palmerovo rozdelenie veľkostí kvapiek, z ktorého vyplýva Z = 200 R^1,6 s R v mm/h. Skutočný dážď sa od neho odchyľuje: rovnaký odraz môže znamenať polovičný aj dvojnásobný dážď.",
+        "gaugeSpeed": "Zrážkomer je zobrazený {n}-krát rýchlejšie než v skutočnosti. Jeho trubica má desatinu plochy lievika, takže každý milimeter dažďa zdvihne hladinu o centimeter.",
+        "microCelsius": "{t} °C",
+        "microGramsPerCubicMetre": "{n} g/m³",
+        "microHectopascal": "{n} hPa",
+        "microPercent": "{n} %",
+        "jarTemperature": "Teplota",
+        "jarWater": "Voda v nádobe",
+        "jarCool": "Ochladiť nádobu",
+        "jarSaturationPressure": "Tlak nasýtenej vodnej pary",
+        "jarSaturationDensity": "Maximum pary, ktoré vzduch unesie",
+        "jarHumidity": "Relatívna vlhkosť",
+        "jarDewPoint": "Rosný bod",
+        "jarChart": "Krivka nasýtenia a vzduch v nádobe",
+        "jarChartCondenses": "kondenzuje",
+        "jarChartDewPoint": "rosný bod {t}",
+        "jarScale": "Každá nakreslená molekula zastupuje asi 3 × 10¹⁹ skutočných v nádobe s objemom 8 litrov. Dusík a kyslík vzduchu, ktorých je oveľa viac, nakreslené nie sú.",
+        "microMicrometres": "{n} µm",
+        "microMillimetres": "{n} mm",
+        "microCentimetresPerSecond": "{n} cm/s",
+        "microMetresPerSecond": "{n} m/s",
+        "microHoursMinutes": "{h} h {m} min",
+        "microMinutesSeconds": "{m} min {s} s",
+        "dropDiameter": "Priemer kvapky",
+        "dropPresetCloud": "Oblačná kvapôčka",
+        "dropPresetDrizzle": "Mrholenie",
+        "dropPresetRain": "Dažďová kvapka",
+        "dropPresetLarge": "Veľká kvapka",
+        "dropPresetTooLarge": "Priveľká",
+        "dropTerminalVelocity": "Ustálená pádová rýchlosť",
+        "dropFallTime": "Čas pádu o 1 km",
+        "dropVolume": "Oblačných kvapôčok v nej",
+        "dropRegime": "Správanie",
+        "dropRegimeCloud": "Udrží ju každý výstupný prúd",
+        "dropRegimeDrizzle": "Mrholenie",
+        "dropRegimeRain": "Dážď",
+        "dropRegimeBreaking": "Rozpadá sa",
+        "dropRescaled": "Mierka obrázka sa mení s veľkosťou kvapky: skutočnú mierku udáva úsečka a kvapky vedľa. Pásiky znázorňujú prúdenie vzduchu; ich rýchlosť tú skutočnú len naznačuje."
+      },
+      "article": {
+        "title": "Voda zo vzduchu: krátke dejiny dažďa",
+        "lead": "O tom, že dážď padá z oblakov, nikto nikdy nepochyboval. Odkiaľ však oblaky berú vodu, či dážď stačí na to, aby napájal rieky, a ako oblak vyrobí kvapku, sa riešilo vyše dvetisíc rokov a posledná z týchto otázok nie je uzavretá dodnes.",
+        "body": "## Aritmetika rieky\n\nRieka je trvalý argument proti dažďu. Seina tečie Parížom dňom i nocou, počas týždňov sucha aj mesiacov mrazu, kým dážď padá zhruba každý tretí deň a zdá sa, že mizne v zemi. Po väčšinu dejín bolo rozumné usúdiť, že rieky majú iný zdroj.\n\nAristoteles videl polovicu pravdy. V spise *Meteorologika*, napísanom okolo roku 340 pred n. l., Slnko vyťahuje vlhkosť z pevniny aj z mora, para pri výstupe chladne, mení sa na oblak a padá ako dážď. Dážď však pokladal za priskromný na to, aby zásoboval rieky, a predpokladal, že vzduch sa mení na vodu aj vnútri chladných hôr, z ktorých potom kvapká ako z obrovských špongií.[^biswas-1970] Neskorší autori dávali prednosť moru: jeho voda vraj prechádza skrytými kanálmi pod pevninou, cestou stráca soľ a vystupuje do hôr. Ešte v roku 1665 nakreslil Athanasius Kircher tieto kanály vo svojom diele *Mundus Subterraneus*; napájali ich víry v oceáne.\n\nFrancúzsky hrnčiar Bernard Palissy v roku 1580 tvrdil, že pramene napája výlučne dážď, a nikto si ho nevšímal. Vec rozhodlo až meranie. Pierre Perrault v knihe, ktorá vyšla anonymne v roku 1674, odhadol, koľko dažďa a snehu spadne za rok na povodie hornej Seiny, a porovnal to s množstvom vody, ktoré rieka odvedie. Rieka odviedla jednu šestinu.[^biswas-1970] Dážď teda nielenže stačil: bolo treba vysvetliť, kam sa podelo zvyšných päť šestín. Edme Mariotte výsledok potvrdil presnejšími meraniami prietoku v Paríži. V roku 1687 doplnil Edmond Halley druhú stranu účtovnej knihy. Zohrial nádobu so slanou vodou na teplotu letného dňa, odvážil, koľko z nej ubudlo, a úbytok prepočítal na Stredozemné more: 5 280 miliónov ton vody denne, takmer trojnásobok toho, čo doň podľa jeho odhadu privádza deväť veľkých riek.[^halley-1687] More stačilo na všetok dážď a dážď na všetky rieky. Na papieri bol [[water-cycle|kolobeh vody]] uzavretý ešte pred rokom 1700.\n\n## Čo dvíha vodu a čo je oblak\n\nOtázky, ako sa [[water-vapour|para]] dostane hore a z čoho sa skladá oblak, si vyžiadali viac času. Ešte hlboko v devätnástom storočí mnohí fyzici zastávali názor, že častice oblakov sú duté bublinky ľahšie než vzduch: ako inak by sa voda mohla vznášať?[^middleton-1965] Základy prišli odinakiaľ. V roku 1802 John Dalton ukázal, že vodná para je plyn ako každý iný a má vlastný tlak, ktorý pri nasýtení závisí iba od teploty. V 30. rokoch 19. storočia rozpoznal Američan James Espy, čo celý dej poháňa. Vzduch, ktorý stúpa, sa rozpína a ochladzuje. Keď jeho para kondenzuje, uvoľní sa teplo, ktoré Joseph Black nazval [[latent-heat|latentným]], takže vzduch zostáva teplejší než okolie a stúpa ďalej. Espy teóriu uverejnil v roku 1841 v knihe *The Philosophy of Storms*.[^middleton-1965] Vytlačila predstavu Jamesa Huttona, že dážď vzniká tam, kde sa mieša teplý a studený vzduch. Miešaním môže vzniknúť hmla, no nikdy sa pri ňom neuvoľní dosť vody na dážď; to dokáže iba [[adiabatic-cooling|adiabatické ochladzovanie]].\n\nJedna vec ešte chýbala a objavili ju dvakrát. Paul-Jean Coulier vo Francúzsku v roku 1875 a John Aitken v Škótsku v roku 1880 nechali vlhký vzduch rozpínať sa v sklenenej nádobe a uvideli hmlu. Keď vzduch najprv prefiltrovali, hmla sa neobjavila. Každá kvapôčka potrebuje časticu, na ktorej môže vzniknúť.[^middleton-1965] Aitken zostrojil prístroj na počítanie týchto častíc a našiel ich všade: niekoľko stoviek v kubickom centimetri najčistejšieho vidieckeho vzduchu a státisíce v meste. C. T. R. Wilson, ktorý v roku 1894 na vrchu Ben Nevis obdivoval farebné kruhy okolo vlastného tieňa na oblakoch, sa pokúsil vyrobiť také oblaky v laboratóriu. Zistil, že aj v dokonale čistom vzduchu para napokon kondenzuje, no až pri štvornásobku tlaku nasýtenej pary a viac, a to na elektricky nabitých molekulách. Jeho hmlová komora neskôr zviditeľnila stopy žiarenia a v roku 1927 mu vyniesla Nobelovu cenu. Začalo sa to ako pokus s hmlou. V roku 1936 dal švédsky meteorológ Hilding Köhler teórii [[condensation-nucleus|kondenzačného jadra]] konečnú podobu.[^kohler-1936]\n\n## Ľad v letnom daždi\n\nDo roku 1930 sa hádanka presunula dovnútra oblaku. Kvapôčky s priemerom stotiny milimetra nepadajú a nikto nevedel povedať, ako sa z nich v priebehu hodiny stane dážď. Švédsky meteorológ Tor Bergeron si v roku 1922 na prechádzkach lesom na svahu neďaleko Osla čosi všimol. V dňoch nad bodom mrazu siahal oblak, ktorý zahaľoval kopec, až dolu medzi stromy. V dňoch pod bodom mrazu sa končil pri korunách stromov. Usúdil, že ľad na konároch odoberá paru, a kvapôčky sa preto vyparujú. V nadväznosti na myšlienku Alfreda Wegenera Bergeron v roku 1933 v Lisabone vyslovil hypotézu, že prakticky každý dážď sa začína ako ľadové kryštáliky rastúce medzi [[supercooled-water|prechladenými kvapôčkami]] a že letný dážď je roztopený sneh.[^bergeron-1935] Walter Findeisen teóriu v roku 1938 podrobne rozpracoval.[^findeisen-1938]\n\nTeória tvrdila priveľa. V trópoch padá dážď z oblakov, ktoré nikdy nedosiahnu výšku nulovej izotermy, a pozornosť sa obrátila k druhému mechanizmu, ku [[coalescence|koalescencii]] zrážajúcich sa kvapôčok.[^rogers-yau] Ľadová teória však mala veľkolepý dôsledok. Ak oblak prechladených kvapôčok čaká iba na ľad, niekto mu ho môže dodať. V júli 1946 vložil Vincent Schaefer, ktorý pracoval s Irvingom Langmuirom v spoločnosti General Electric v Schenectady, kúsok suchého ľadu do mrazničky naplnenej prechladenou hmlou a videl, ako sa hmla okamžite zmenila na ľadové kryštáliky.[^schaefer-1946] Dňa 13. novembra rozsypal z lietadla drvený suchý ľad do vrstvy oblakov nad západným Massachusetts a z oblaku sa spustili pásy snehu. O niekoľko týždňov jeho kolega Bernard Vonnegut zistil, že to isté dokáže dym jodidu strieborného, ktorého kryštály sa podobajú ľadu. Ovládnutie počasia sa zdalo na dosah. Po osemdesiatich rokoch sú výsledky skromné. Až v roku 2017 sa podarilo radarom sledovať pásy osiateho oblaku nad horami Idaha až dovtedy, kým z nich nezačal padať sneh, a jeho množstvo bolo malé.[^french-2018]\n\n## Počítanie kvapiek rádiovými vlnami\n\nVojna dala meteorológii nový prístroj. Operátori radarov začiatkom 40. rokov 20. storočia zistili, že im obrazovky zahlcujú odrazy od prehánok, a po vojne sa z rušenia stal signál. V Montreale ukázali Stewart Marshall a Walter Palmer v roku 1948, ako veľkosti dažďových kvapiek spájajú [[radar-reflectivity|radarový odraz]] s intenzitou dažďa.[^marshall-palmer-1948] O rok neskôr Ross Gunn a Gilbert Kinzer merali čas, za ktorý elektricky nabité kvapky prepadnú sústavou prstencov, a určili [[terminal-velocity|pádové rýchlosti]], ktoré dodnes uvádza každá učebnica.[^gunn-kinzer-1949] Od roku 1997 sa zrážkové radary pozerajú aj nadol z obežnej dráhy a od roku 2014 flotila družíc mapuje každú polhodinu dážď a sneh takmer na celej zemeguli.[^skofronick-jackson-2017] Oceány, na ktoré padajú štyri pätiny všetkého dažďa a kde nie sú takmer nijaké zrážkomery, sú konečne pod dohľadom.\n\n## Reťaz, ako ju poznáme dnes\n\nKeď sa to všetko poskladá, vznik dažďa je reťaz piatich článkov a každý z nich musí vydržať.\n\n| Článok | Čo sa deje | Čo na to treba |\n| Prísun | Voda sa vyparuje, najmä z mora | 2,5 MJ na každý kilogram |\n| Výstup | Vzduch stúpa a ochladzuje sa o 9,8 °C na km, až kým nie je nasýtený | front, pohorie alebo prehriaty zemský povrch |\n| Zárodok | Para kondenzuje na jadrách do kvapôčok s priemerom asi 20 µm | presýtenie niekoľkých desatín percenta |\n| Rast | Kvapôčky sa zrážajú a splývajú, alebo ľadové kryštáliky rastú a zachytávajú ich | asi pol hodiny a oblak hrubý niekoľko kilometrov |\n| Pád | Kvapky veľké 1 až 5 mm dopadnú na zem | pod oblakom dosť vlhký vzduch, aby sa v ňom nevyparili |\n\nVäčšina oblakov zlyhá pri štvrtom článku. Vzniknú, plávajú oblohou a znova sa vyparia bez toho, aby z nich spadla jediná kvapka, a aj z búrkového oblaku sa veľká časť dažďa cestou nadol vyparí. Na daždi je prekvapujúce to, že dej, ktorý na každom kroku tak plytvá, vráti každý rok na zemský povrch pol milióna kubických kilometrov vody, a to približne [[residence-time|deväť dní]] po tom, čo ho opustila.\n\n## Čo robí otepľovanie s dažďom\n\nTeplejšia atmosféra mení reťaz na oboch koncoch. Prvá zmena sa týka prísunu. [[saturation-vapour-pressure|Tlak nasýtenej vodnej pary]] rastie približne o 7 % na každý stupeň a merania potvrdzujú, že vodnej pary nad oceánmi pribúda zhruba týmto tempom.[^dai-trenberth-2025] Keby sa tým dážď jednoducho riadil, bol by svet s každým stupňom o 7 % daždivejší.\n\nNeriadi sa, pretože dážď je zároveň prenos tepla. Každý kilogram vody, ktorý skondenzuje, zanechá v atmosfére 2,5 MJ a atmosféra musí toto teplo z dlhodobého hľadiska vyžiariť do vesmíru. Jej schopnosť robiť to rastie len o 1 až 3 % na každý stupeň oteplenia a globálne [[precipitation|zrážky]] nemôžu rásť rýchlejšie.[^allen-ingram-2002][^held-soden-2006]\n\nTieto dve čísla majú spolu dôsledok, ktorý sa ľahko vysloví a ťažko sa s ním žije. Ak vzduch nesie o 7 % viac vody a celkový úhrn dažďa vzrastie o 2 %, každý dážď prinesie viac vody a pršať musí zriedkavejšie. Jednotlivý lejak čerpá z pary, ktorá je práve poruke, a najvyššie denné úhrny naozaj rastú približne o 7 % na stupeň; hodinové extrémy rastú v niektorých oblastiach ešte rýchlejšie.[^ipcc-ar6-wg1] Medzi dažďami teplejší vzduch rýchlejšie vyťahuje vodu z pôdy. Viac povodní aj viac súch vyplýva z tej istej fyziky.\n\nŤažšie je povedať, kde bude pršať. Vetry prenášajú paru z oblastí, kde [[evaporation|vyparovanie]] prevyšuje dážď, do oblastí, kde dážď prevyšuje vyparovanie, a keď je pary viac, prenesú jej viac: vlhké oblasti by mali byť vlhšie a suché suchšie. Nad oceánmi toto pravidlo platí. Nad pevninou väčšinou zlyháva, pretože pevnina sa otepľuje rýchlejšie než more a nemôže vyparovať vodu, ktorú nemá.[^byrne-ogorman-2015] Tam výsledok závisí od malých posunov dráh cyklón a dosahu monzúnov, v ktorých sa modely zatiaľ nezhodujú.\n\n## V čom sa vzdelaní dospelí často mýlia\n\n- **„Oblaky sú z vodnej pary.“** Para je neviditeľná. Oblak tvoria kvapôčky kvapalnej vody alebo ľadové kryštáliky a je ťažký: kumulus pekného počasia široký jeden kilometer obsahuje asi 500 ton vody.\n- **„Oblaky sa vznášajú.“** Každá kvapôčka padá, rýchlosťou asi centimeter za sekundu. Oblak sa drží hore preto, lebo vzduch v ňom stúpa rýchlejšie, vo [[updraft|výstupnom prúde]], a preto, lebo kvapôčky, ktoré vypadnú pod jeho základňu, sa vyparia, kým nové vznikajú.\n- **„Teplý vzduch udrží viac vody.“** Vzduch s tým nemá nič spoločné. Táto hranica je vlastnosťou vody a bola by rovnaká aj v prázdnej nádobe. Teplá para môže byť jednoducho hustejšia, skôr než začne kondenzovať.\n- **„Z oblaku prší, keď je plný.“** Nijaký oblak sa nenaplní. Prší z neho vtedy, keď niektoré kvapôčky narastú natoľko, že padajú rýchlejšie, než stúpa vzduch, a mnohé oblaky s množstvom vody sa tak ďaleko nikdy nedostanú.\n- **„Dažďové kvapky majú tvar slzy.“** Malé sú guľaté, veľké sú zospodu sploštené a špičku nemá ani jedna.\n- **„Môže byť príliš zima na to, aby snežilo.“** Nemôže. Vzduch s teplotou −20 °C však môže niesť len šestinu pary, ktorú nesie pri 0 °C, takže najvýdatnejšie sneží vtedy, keď je chladno len natoľko, aby vôbec snežilo.\n\n## Čo si vyskúšať\n\n1. **Nájdite základňu oblakov.** V deň s kopovitými oblakmi si z meteorologickej správy zistite teplotu a [[dew-point|rosný bod]]. Ich rozdiel vynásobte hodnotou 125 m. Výsledkom je [[lifting-condensation-level|výstupná kondenzačná hladina]]; porovnajte ju s výškou základne oblakov, ktorú hlási najbližšie letisko.\n2. **Vyrobte oblak vo fľaši.** Priehľadnú plastovú fľašu vypláchnite teplou vodou, zatvorte ju, silno stlačte a pustite. Nič sa nestane. Teraz do fľaše vpustite dym zo sfúknutej zápalky a postup zopakujte. Pri každom uvoľnení sa objaví hmla: rozpínajúci sa vzduch sa ochladí a dym dodá jadrá. To je Aitkenov pokus.\n3. **Chyťte kvapky.** Na niekoľko sekúnd vystavte dažďu tácku s múkou. Každá kvapka vytvorí guľôčku cesta. Nechajte guľôčky vyschnúť, oddeľte ich sitkom od múky a porovnajte mrholenie s búrkovou prehánkou.\n4. **Zostrojte si zrážkomer.** Poslúži akákoľvek nádoba s rovnými zvislými stenami. Výška hladiny v milimetroch udáva dážď v litroch na meter štvorcový. Porovnajte týždeň meraní s najbližšou oficiálnou stanicou.\n5. **Čítajte radar.** Keď prší, otvorte si mapu meteorologického radaru. Podľa Marshallovho–Palmerovho vzťahu znamená 30 dBZ približne 3 mm/h, 40 dBZ asi 12 mm/h a 50 dBZ asi 50 mm/h. Prvý údaj si overte svojím zrážkomerom.\n\n## Stále otvorené\n\nViac než tri storočia po tom, čo Halley vyrovnal účty Stredozemného mora, sú veľké veličiny isté, a malé nie. Nikto zatiaľ nedokáže z prvých princípov vypočítať, ako kvapôčky za pol hodiny narastú z polomeru 15 µm na polomer 40 µm, koľko ľadových kryštálikov bude obsahovať studený oblak ani nakoľko sa oblaky zmenili vplyvom častíc, ktoré do ovzdušia vypúšťajú ľudia.[^grabowski-wang-2013] Modely používané na klimatické projekcie nedokážu rozlíšiť jedinú prehánku a tie, ktoré to dokážu, ešte len začínajú pokrývať celú zemeguľu. Posledný článok reťaze je najslabší: či z konkrétneho oblaku bude pršať, je stále ľahšie pozorovať než predpovedať."
+      },
+      "quiz": {
+        "residence": {
+          "q": "Odhadnite: koľko dní strávi molekula vody v priemere v atmosfére od vyparenia do chvíle, keď spadne ako dážď alebo sneh?",
+          "unit": "dní",
+          "explain": "V atmosfére je asi 12 900 km³ vody a každý rok ňou prejde asi 505 000 km³. Zásoba vydelená tokom dáva asi deväť dní. Pre oceán vychádza z rovnakého výpočtu asi tritisíc rokov."
+        },
+        "clausius": {
+          "q": "Približne o koľko vzrastie tlak nasýtenej vodnej pary, keď sa vzduch oteplí o 1 °C?",
+          "options": [
+            "Asi o 1 %",
+            "Asi o 7 %",
+            "Asi o 25 %"
+          ],
+          "explain": "To je Clausiova–Clapeyronova rovnica pri bežných teplotách: asi 7 % na stupeň, takže hranica sa zhruba každých 10 °C zdvojnásobí. Preto tropické lejaky nesú oveľa viac vody než polárne sneženie."
+        },
+        "shape": {
+          "q": "Aký tvar má pri páde dažďová kvapka s priemerom 4 mm?",
+          "options": [
+            "Slza so špicatým chvostíkom",
+            "Dokonalá guľa",
+            "Sploštená žemľa s takmer rovným spodkom"
+          ],
+          "explain": "Malým kvapkám dáva guľatý tvar povrchové napätie. Pri veľkej kvapke tlak vzduchu, ktorým padá, splošťuje jej spodnú stranu. Nijaká padajúca kvapka nemá špicatý chvostík: slza je len výtvarná konvencia."
+        },
+        "no-nuclei": {
+          "q": "Čo by sa stalo, keby vo vzduchu neboli vôbec nijaké častice, na ktorých by para mohla kondenzovať?",
+          "options": [
+            "Oblaky by vznikali pri rovnakej vlhkosti, len pomalšie",
+            "Nijaký oblak by nevznikol, kým by relatívna vlhkosť nedosiahla niekoľko sto percent",
+            "Pršalo by nepretržite, pretože vodu by hore nič neudržalo"
+          ],
+          "explain": "Kvapôčka čistej vody, ktorá vzniká z niekoľkých molekúl, má taký silno zakrivený povrch, že sa okamžite znova vyparí. Bez kondenzačných jadier sa kvapôčky objavia až pri vlhkosti niekoľko sto percent, akú atmosféra nikdy nedosiahne."
+        },
+        "bergeron": {
+          "q": "V oblaku s teplotou −15 °C existujú vedľa seba ľadové kryštáliky a prechladené kvapôčky. Čo sa stane?",
+          "options": [
+            "Kryštáliky rastú, kým sa kvapôčky vyparujú",
+            "Kvapôčky rastú, kým sa kryštáliky zmenšujú",
+            "Oboje rastie rovnako rýchlo"
+          ],
+          "explain": "Tlak nasýtenej vodnej pary je nad ľadom nižší než nad kvapalnou vodou s rovnakou teplotou. Vzduch, ktorý je práve nasýtený vzhľadom na kvapôčky, je vzhľadom na ľad presýtený, a tak para prúdi od kvapôčok ku kryštálikom. To je Bergeronov proces."
+        }
+      }
+    }
+  },
+  "figures": {
+    "kitchen-rain": {
+      "caption": "Dážď v kuchyni. Teplá voda hrá more, studená pokrievka hrá studenú oblohu a kvapky, ktoré sa pod pokrievkou zbierajú a padajú, sú dážď.",
+      "alt": "Hrniec s teplou vodou. Stúpajú z neho pramienky pary k studenej pokrievke, ktorú nad hrncom drží ruka v kuchynskej rukavici. Pod pokrievkou visia kvapky vody a padajú naspäť do hrnca.",
+      "water": "Teplá voda: more",
+      "vapour": "Voda stúpa do vzduchu",
+      "lid": "Pokrievka: studená obloha",
+      "drops": "Kvapky sa zbierajú a padajú: dážď",
+      "adult": "Pokrievku drží dospelý"
+    },
+    "drop-journey": {
+      "caption": "Cesta kvapky vody. Nikdy sa nekončí: z mora sa kvapka vydáva na cestu znova.",
+      "alt": "Päť okrúhlych obrázkov v kruhu, spojených šípkami v smere hodinových ručičiek: more, kvapka stúpajúca na oblohu, biely oblak, sivý oblak s dažďom a rieka, ktorá tečie naspäť do mora. Uprostred svieti usmiate Slnko.",
+      "sun": "Slnko zohrieva more",
+      "sea": "More",
+      "up": "Hore na oblohu",
+      "cloud": "Oblak",
+      "rain": "Dážď",
+      "river": "Rieka"
+    },
+    "water-cycle": {
+      "caption": "Kolobeh vody. Oranžové šípky: voda stúpajúca vzduchom ako neviditeľná para. Modré šípky: kvapalná voda. Bodkovaná šípka je vietor, ktorý nesie oblaky nad pevninu. Výšky sú výrazne zväčšené.",
+      "alt": "Krajina prerezaná spredu: vľavo more, rovina so stromami a riekou, vpravo hory. Šípky ukazujú vyparovanie z mora, transpiráciu zo stromov, kondenzáciu do oblakov, zrážky nad horami, odtok riekou, vsakovanie do zeme a pomalé prúdenie podzemnej vody naspäť do mora.",
+      "evaporation": "Vyparovanie",
+      "transpiration": "Transpirácia",
+      "condensation": "Kondenzácia",
+      "precipitation": "Zrážky",
+      "runoff": "Odtok",
+      "infiltration": "Vsakovanie",
+      "groundwater": "Tok podzemnej vody"
+    },
+    "rain-shadow": {
+      "caption": "Zrážkový tieň. Čísla sú príklad: stúpajúci vzduch sa ochladzuje asi o 10 °C na kilometer, kým nevznikne oblak, a vnútri oblaku asi o 6 °C na kilometer; klesajúci vzduch sa po celej ceste dolu zohrieva asi o 10 °C na kilometer.",
+      "alt": "Pohorie v priereze, vľavo more. Vietor od mora tlačí vlhký vzduch hore svahom, kde sa ochladí z 20 stupňov na 4 stupne na vrchole vo výške 2 000 metrov a vytvorí oblak a dážď. Na druhej strane vzduch klesá, zohreje sa na 24 stupňov a je suchý: krajina tam leží v zrážkovom tieni.",
+      "wind": "Vietor od mora",
+      "rising": "Vlhký vzduch stúpa a chladne",
+      "sinking": "Suchý vzduch klesá a zohrieva sa",
+      "wet": "Daždivá strana",
+      "dry": "Zrážkový tieň",
+      "wetRain": "{mm} mm dažďa za rok",
+      "dryRain": "{mm} mm dažďa za rok",
+      "temp": "{t} °C",
+      "height": "{h} m"
+    },
+    "rain-snow-hail": {
+      "caption": "Čo dopadne na zem, závisí od vzduchu cestou dolu. Prerušovaná čiara označuje výšku, v ktorej je teplota 0 °C; nad ňou, kde je modrá tmavšia, je vzduch chladnejší. Rozrezaná krúpa ukazuje vrstvy mliečneho a číreho ľadu, ktoré na ňu primrzli jedna po druhej, kým ju stúpajúci vzduch držal hore.",
+      "alt": "Štyri stĺpce vzduchu, každý s oblakom nad zemou a prerušovanou čiarou vo výške, kde je 0 stupňov. V prvom je celý oblak teplejší než 0 stupňov a kvapky padajú ako dážď. V druhom padá zo studeného oblaku sneh a pod čiarou sa topí na dážď. V treťom mrzne po celej ceste dolu a na zem dopadá sneh. Vo štvrtom má vysoký búrkový oblak silný stúpajúci prúd vzduchu; krúpy sa v ňom vezú nahor, rastú, a keď sú priťažké, vypadnú vedľa neho. Vedľa je krúpa rozrezaná napoly, na ktorej vidno vrstvy.",
+      "zero": "0 °C",
+      "rainTitle": "Dážď",
+      "rainNote": "Teplý oblak: kvapôčky splývajú do kvapiek.",
+      "meltTitle": "Dážď zo snehu",
+      "meltNote": "Vločky sa cestou dolu roztopia.",
+      "snowTitle": "Sneh",
+      "snowNote": "Mrzne až po zem.",
+      "hailTitle": "Krúpy",
+      "hailNote": "Stúpajúci vzduch drží ľad hore, kým naň primŕza voda, vrstva za vrstvou.",
+      "updraft": "Stúpajúci vzduch"
+    },
+    "saturation-curve": {
+      "caption": "Hore: vzduch s teplotou 25 °C, ktorý obsahuje polovicu pary, akú by mohol. Keď sa ochladzuje a nestráca pritom paru, posúva sa doľava, až kým v rosnom bode nenarazí na krivku. Dole: pod 0 °C sú krivky dve a ľad sa uspokojí s menším množstvom pary než prechladená voda. Obe krivky sú vypočítané podľa Magnusovho vzorca.",
+      "alt": "Dva grafy tlaku vodnej pary v závislosti od teploty. V hornom grafe krivka nasýtenia nad vodou stúpa čoraz strmšie, od približne 1 hektopascala pri mínus 20 stupňoch po 56 pri 35 stupňoch; bod pri 25 stupňoch a 15,8 hektopascala, čo je polovica hodnoty nasýtenia 31,6, spája šípka s krivkou v rosnom bode 13,9 stupňa. Dolný graf zväčšuje rozsah od mínus 25 do 0 stupňov, kde krivka nad ľadom leží pod krivkou nad prechladenou vodou; rozdiel je najväčší, 0,28 hektopascala, v blízkosti mínus 12 stupňov.",
+      "axisE": "Tlak vodnej pary (hPa)",
+      "axisT": "Teplota (°C)",
+      "curve": "Nasýtenie nad kvapalnou vodou",
+      "regions": "Nad krivkou para kondenzuje. Pod ňou sa voda vyparuje.",
+      "saturated": "Nasýtenie pri {t} °C: {e} hPa",
+      "dew": "Rosný bod: {t} °C",
+      "parcel": "Vzduch: {t} °C, relatívna vlhkosť {rh} %",
+      "zoom": "Pod 0 °C, zväčšené",
+      "gap": "Medzi krivkami je vzduch nasýtený voči ľadu, ale nie voči vode: kryštáliky rastú, kvapôčky sa vyparujú.",
+      "water": "nad prechladenou vodou",
+      "ice": "nad ľadom",
+      "widest": "Najväčší rozdiel, {e} hPa, pri {t} °C",
+      "cooling": "ochladzovanie"
+    },
+    "kohler-curve": {
+      "caption": "Vypočítané pre zrnko kuchynskej soli so suchým polomerom 0,05 µm pri teplote 10 °C. Naľavo od vrcholu potrebuje kvapôčka, ktorá trochu narastie, vyššiu vlhkosť než predtým, a tak sa zmenší naspäť. Napravo od neho potrebuje nižšiu, a tak rastie ďalej. Oblak vzniká tam, kde vlhkosť prekročí vrchol, tu pri 100,11 %.",
+      "alt": "Graf relatívnej vlhkosti, pri ktorej kvapôčka nerastie ani sa nezmenšuje, v závislosti od jej polomeru od 0,2 do 10 mikrometrov na logaritmickej stupnici. Prerušovaná krivka pre samotné zakrivenie klesá z hodnôt nad 100 percent smerom k 100; prerušovaná krivka pre samotnú rozpustenú soľ stúpa z hodnôt pod 100 percent smerom k 100. Ich súčin, Köhlerova krivka, vystúpi k vrcholu 100,11 percenta pri polomere 0,66 mikrometra a potom pomaly klesá k 100. Naľavo od vrcholu je kvapôčka stabilnou zákalovou kvapôčkou, napravo od neho je aktivovaná.",
+      "axisY": "Relatívna vlhkosť v rovnováhe s kvapôčkou",
+      "axisX": "Polomer kvapôčky (µm)",
+      "percent": "{v} %",
+      "kelvin": "Len zakrivenie: kvapôčka čistej vody potrebuje viac než 100 %",
+      "raoult": "Len rozpustená soľ: kvapôčke stačí menej než 100 %",
+      "kohler": "Oboje spolu: Köhlerova krivka",
+      "haze": "Zákalová kvapôčka: stabilná",
+      "activated": "Za vrcholom je kvapôčka aktivovaná: rastie, aj keď vlhkosť už ďalej nestúpa"
+    },
+    "drop-sizes": {
+      "caption": "Päť veľkostí, od jadra po veľkú dažďovú kvapku, a rýchlosť, akou každá z nich padá pokojným vzduchom pri zemi. Horné obrázky nie sú v mierke, pás dole áno. Tvary oboch dažďových kvapiek zodpovedajú výpočtu Bearda a Chuanga (1987): zospodu sploštené, nikdy nie slza.",
+      "alt": "Logaritmická stupnica priemerov od 0,1 mikrometra po 5 milimetrov s piatimi značkami: kondenzačné jadro s priemerom 0,1 mikrometra, ktoré klesne asi o 10 centimetrov za deň, oblačná kvapôčka s priemerom 20 mikrometrov padajúca rýchlosťou 1,2 centimetra za sekundu, kvapka mrholenia s priemerom 0,2 milimetra a rýchlosťou 0,7 metra za sekundu, dažďová kvapka s priemerom 2 milimetre a rýchlosťou 6,5 metra za sekundu a veľká dažďová kvapka s priemerom 5 milimetrov a rýchlosťou 9,1 metra za sekundu, zospodu sploštená ako žemľa. Pás pod stupnicou ukazuje štyri kvapky v rovnakej mierke: oblačná kvapôčka je popri dažďových kvapkách sotva viditeľná bodka.",
+      "axis": "Priemer na stupnici, kde je každý dielik desaťkrát väčší",
+      "um": "{v} µm",
+      "mm": "{v} mm",
+      "nucleus": "Kondenzačné jadro",
+      "droplet": "Oblačná kvapôčka",
+      "drizzle": "Kvapka mrholenia",
+      "rain": "Dažďová kvapka",
+      "large": "Veľká dažďová kvapka",
+      "perDay": "klesne asi o {v} cm za deň",
+      "cms": "{v} cm/s",
+      "ms": "{v} m/s",
+      "oneScale": "Štyri kvapky v rovnakej mierke"
+    },
+    "water-budget": {
+      "caption": "Voda na Zemi v priebehu jedného roka. Bilancia je vyrovnaná: 434 + 71 sa vyparí a 398 + 107 spadne. Pevnina dostane o 36 viac, než vráti, a presne toľko odvedú jej rieky späť do mora. Toky podľa Chahina (1992), zásoby podľa Shiklomanova (1993).",
+      "alt": "Schéma oceánu, pevniny a atmosféry nad nimi, ktoré spájajú šípky; ich šírka ukazuje tok v tisícoch kubických kilometrov za rok: 434 sa vyparí z oceánu a 398 naň spadne späť, 107 spadne na pevninu a 71 sa z nej vráti, 36 sa prenesie ako para z mora nad pevninu a 36 odtečie riekami späť. Atmosféra obsahuje 12,9, oceán 1 338 000, ľad a sneh 24 100 a podzemná voda 23 400 tisíc kubických kilometrov.",
+      "air": "Atmosféra",
+      "residence": "{stock} ÷ {flow} za rok ≈ {days} dní vo vzduchu",
+      "transport": "prenos nad pevninu",
+      "evaporation": "Výpar",
+      "precipitation": "Zrážky",
+      "evapotranspiration": "Výpar a transpirácia",
+      "runoff": "Odtok",
+      "ocean": "Oceán",
+      "land": "Pevnina",
+      "ice": "Ľad a sneh",
+      "ground": "Podzemná voda",
+      "units": "Zásoby v tisícoch km³, toky v tisícoch km³ za rok. Šírka šípky ukazuje veľkosť toku.",
+      "number": "{v}"
+    }
+  }
+}

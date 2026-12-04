@@ -134,7 +134,8 @@
       "title": "Prečo more stúpa a klesá?"
     },
     "rain": {
-      "title": "Odkiaľ sa berie dážď?"
+      "title": "Odkiaľ sa berie dážď?",
+      "short": "Slnko dvíha vodu z morí do vzduchu ako neviditeľnú paru. Vysoko v chlade sa para zhlukuje do oblakov, a keď kvapky oťažejú, padajú ako dážď. Rieky odnesú vodu naspäť do mora a cesta sa začína odznova."
     },
     "salty-sea": {
       "title": "Prečo je more slané?"

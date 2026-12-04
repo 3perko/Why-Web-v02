@@ -124,6 +124,121 @@
       "term": "Zirkadianer Rhythmus",
       "l2": "Die innere Uhr der Lebewesen, die sich etwa alle 24 Stunden wiederholt. Sie macht uns nachts müde und tagsüber wach, auch ohne Uhr.",
       "l3": "Ein biologischer Zyklus von etwa 24 Stunden, der im Organismus selbst erzeugt wird und unter konstanten Bedingungen weiterläuft. Beim Menschen liegt der zentrale Schrittmacher im Nucleus suprachiasmaticus des Hypothalamus; seine freilaufende Periode beträgt im Mittel etwa 24,2 Stunden, und er wird vor allem durch Licht mit dem Sonnentag synchronisiert. Der Rhythmus steuert Schlaf, Körpertemperatur und die Ausschüttung von Hormonen wie Melatonin."
+    },
+    "water-cycle": {
+      "term": "Wasserkreislauf",
+      "l2": "Die endlose Reise des Wassers zwischen Meer, Luft und Land. Wasser verdunstet, bildet Wolken, fällt als Regen oder Schnee und fließt zurück ins Meer.",
+      "l3": "Die ständige Zirkulation des Wassers zwischen Ozean, Atmosphäre und Land, angetrieben von der Sonnenwärme und der Schwerkraft. Jedes Jahr verdunsten etwa 505.000 km³ Wasser, etwa 86 % davon aus den Ozeanen, und fallen wieder. Über Land übersteigt der Niederschlag die Verdunstung um etwa 36.000 km³ pro Jahr, und dieser Überschuss kehrt als Abfluss ins Meer zurück."
+    },
+    "evaporation": {
+      "term": "Verdunstung",
+      "l2": "Der Übergang von flüssigem Wasser in Wasserdampf, ein unsichtbares Gas. So verschwindet eine Pfütze, und so trocknet nasse Wäsche auf der Leine.",
+      "l3": "Der Übergang von der flüssigen in die gasförmige Phase an einer Oberfläche unterhalb des Siedepunkts, bei dem Moleküle mit genügend Energie entweichen. Er erfordert bei 20 °C etwa 2,45 MJ pro Kilogramm, Wärme, die der Oberfläche entzogen wird, und seine Rate wächst mit der Differenz zwischen dem Sättigungsdampfdruck an der Oberfläche und dem Dampfdruck der Luft darüber. Die Ozeane verlieren auf diese Weise eine Schicht von etwa 1,2 m im Jahr."
+    },
+    "transpiration": {
+      "term": "Transpiration",
+      "l2": "Die Abgabe von Wasserdampf durch Pflanzen über winzige Öffnungen in ihren Blättern. Ein großer Baum kann an einem Sommertag mehrere Hundert Liter Wasser an die Luft abgeben.",
+      "l3": "Die Abgabe von Wasserdampf durch Pflanzen über die Spaltöffnungen (Stomata) ihrer Blätter, der Preis für die Aufnahme von Kohlendioxid. Zusammen mit der Verdunstung von Böden und nassen Oberflächen bildet sie die Evapotranspiration, die etwa zwei Drittel des Niederschlags über Land an die Luft zurückgibt. Die Transpiration macht den größeren Teil davon aus, nach den meisten Schätzungen rund 60 %."
+    },
+    "water-vapour": {
+      "term": "Wasserdampf",
+      "l2": "Wasser in Form eines unsichtbaren Gases, das der Luft beigemischt ist. Der weiße Nebel über einem Wasserkocher ist kein Dampf: Er besteht aus winzigen Tröpfchen, die schon wieder flüssig geworden sind.",
+      "l3": "Wasser in der Gasphase. Sein Volumenanteil an der Luft reicht von nahezu null bis etwa 4 %, sein Anteil an der Masse der Atmosphäre beträgt etwa 0,25 %, was einer 25 mm hohen Schicht flüssigen Wassers entspricht. Seine molare Masse von 18 g/mol liegt unter den 29 g/mol trockener Luft, daher ist feuchte Luft bei gleicher Temperatur und gleichem Druck leichter als trockene. Wasserdampf ist das wichtigste Treibhausgas."
+    },
+    "condensation": {
+      "term": "Kondensation",
+      "l2": "Der Übergang von Wasserdampf zurück in flüssiges Wasser, wenn die Luft abkühlt. So entstehen die Tropfen an einem kalten Glas, der Tau auf dem Gras und die Tröpfchen einer Wolke.",
+      "l3": "Der Übergang von der gasförmigen in die flüssige Phase; er tritt ein, wenn der Dampfdruck den Sättigungsdampfdruck über einer verfügbaren Oberfläche übersteigt. Dabei wird die bei der Verdunstung aufgenommene latente Wärme frei, etwa 2,5 MJ/kg. In der Atmosphäre beginnt die Kondensation an Kondensationskernen, bei einer relativen Luftfeuchtigkeit, die Bruchteile eines Prozents über 100 % liegt."
+    },
+    "precipitation": {
+      "term": "Niederschlag",
+      "l2": "Alles Wasser, das aus Wolken zu Boden fällt: Regen, Nieselregen, Schnee, Schneeregen und Hagel. Niederschlag wird in Millimetern gemessen: Ein Millimeter ist ein Liter auf jedem Quadratmeter.",
+      "l3": "Flüssiges oder festes Wasser, das aus der Atmosphäre fällt und die Oberfläche erreicht: Regen (Tropfen ab 0,5 mm), Nieselregen (kleinere Tropfen), Schnee, Eiskörner, Graupel und Hagel. Niederschlag wird als Höhe gemessen, wobei 1 mm 1 kg/m² entspricht. Das globale Mittel liegt bei etwa 990 mm im Jahr oder 2,7 mm am Tag."
+    },
+    "relative-humidity": {
+      "term": "Relative Luftfeuchtigkeit",
+      "l2": "Sie gibt in Prozent an, wie viel Wasserdampf die Luft enthält, verglichen mit der Menge, die sie bei dieser Temperatur höchstens enthalten könnte. Bei 100 % ist die Luft gesättigt, und es können sich Nebel oder Tau bilden.",
+      "l3": "Das Verhältnis des Dampfdrucks e zum Sättigungsdampfdruck E bei gleicher Temperatur, RH = e / E, in Prozent. Weil E um etwa 7 % pro Grad steigt, erreicht Luft von 20 °C und 50 % die 100 %, wenn sie auf 9,3 °C abgekühlt wird, ohne dass sich ihr Wassergehalt ändert. In Wolken übersteigt die relative Luftfeuchtigkeit 100 % um höchstens etwa 1 %."
+    },
+    "dew-point": {
+      "term": "Taupunkt",
+      "l2": "Die Temperatur, auf die Luft abkühlen muss, damit ihr Wasserdampf beginnt, sich in Tröpfchen zu verwandeln. In einer klaren Nacht kühlt das Gras unter den Taupunkt ab, und es bildet sich Tau.",
+      "l3": "Die Temperatur, auf die Luft bei konstantem Druck und konstantem Wassergehalt abgekühlt werden muss, damit sie in Bezug auf flüssiges Wasser gesättigt ist. Die Umkehrung der Magnus-Formel ergibt einen Taupunkt von 243,12 × ln(e / 6,112) / (17,62 − ln(e / 6,112)) in °C, mit dem Dampfdruck e in hPa. Nahe der Sättigung liegt der Taupunkt für je 5 % relativer Luftfeuchtigkeit unter 100 % etwa 1 °C unter der Lufttemperatur."
+    },
+    "saturation-vapour-pressure": {
+      "term": "Sättigungsdampfdruck",
+      "l2": "Der höchste Druck, den Wasserdampf bei einer bestimmten Temperatur erreichen kann, bevor er zu kondensieren beginnt. Je wärmer es ist, desto höher liegt diese Grenze: Warme Luft kann viel mehr Dampf enthalten als kalte.",
+      "l3": "Der Druck des Wasserdampfs im Gleichgewicht mit einer ebenen Oberfläche aus reinem Wasser oder Eis. Er hängt allein von der Temperatur ab, gemäß der Clausius-Clapeyron-Gleichung d(ln E)/dT = L / (R T²), wobei L die latente Verdampfungswärme und R die Gaskonstante des Wasserdampfs ist. Die Magnus-Formel E = 6,112 hPa × exp(17,62 T / (243,12 + T)), mit T in °C, ergibt 6,1 hPa bei 0 °C, 23,3 hPa bei 20 °C und 42,3 hPa bei 30 °C. Über Eis ist er bei gleicher Temperatur niedriger als über unterkühltem Wasser."
+    },
+    "condensation-nucleus": {
+      "term": "Kondensationskern",
+      "l2": "Ein Körnchen Staub, Salz oder Rauch, das in der Luft schwebt und an dem Wasserdampf zu einem Tröpfchen kondensiert. Jedes Wolkentröpfchen hat an einem solchen Kern begonnen.",
+      "l3": "Ein Aerosolpartikel, an dem Wasserdampf kondensiert. Wolkenkondensationskerne, also jene, die bei den Übersättigungen realer Wolken (unter etwa 1 %) aktiviert werden, haben typischerweise einen Durchmesser von 0,05 bis 1 µm und bestehen aus Meersalz, Sulfaten, organischem Material, Staub oder Ruß. Ihre Anzahl reicht von etwa 100 pro cm³ in sauberer Meeresluft bis zu mehreren Tausend über Land. Die Köhler-Theorie liefert die kritische Übersättigung eines Partikels aus seiner Größe und Löslichkeit."
+    },
+    "adiabatic-cooling": {
+      "term": "Adiabatische Abkühlung",
+      "l2": "Die Abkühlung von Luft, die aufsteigt und sich ausdehnt, ohne von außen Wärme zu bekommen. Das Gegenteil geschieht in einer Fahrradpumpe: Luft, die zusammengedrückt wird, erwärmt sich.",
+      "l3": "Das Absinken der Temperatur eines Gases, das sich ausdehnt, ohne Wärme mit seiner Umgebung auszutauschen: Die Ausdehnungsarbeit wird seiner inneren Energie entnommen. Aufsteigende ungesättigte Luft kühlt mit dem trockenadiabatischen Temperaturgradienten von 9,8 °C pro km ab, der Schwerebeschleunigung geteilt durch die spezifische Wärmekapazität der Luft. In gesättigter Luft verringert die latente Wärme der Kondensation diese Rate auf etwa 4 °C pro km in warmer, feuchter Luft in Bodennähe und auf etwa 6 °C pro km in der mittleren Troposphäre."
+    },
+    "lifting-condensation-level": {
+      "term": "Hebungskondensationsniveau",
+      "l2": "Die Höhe, in der aufsteigende Luft so weit abgekühlt ist, dass ihr Wasserdampf zu kondensieren beginnt. Man sieht sie an der flachen Unterseite der Haufenwolken an einem Sommertag.",
+      "l3": "Die Höhe, in der ein adiabatisch vom Boden gehobenes Luftpaket gesättigt wird; sie markiert die Untergrenze von Cumuluswolken. Die Temperatur des Luftpakets sinkt um 9,8 °C pro km und sein Taupunkt um etwa 1,8 °C pro km, sodass beide bei rund 125 m je Grad Differenz zwischen Temperatur und Taupunkt am Boden zusammentreffen, eine Regel, die auf James Espy zurückgeht. Bei einer Differenz von 8 °C liegt die Wolkenuntergrenze bei etwa 1.000 m."
+    },
+    "coalescence": {
+      "term": "Koaleszenz",
+      "l2": "Das Verschmelzen zweier Wassertropfen zu einem größeren Tropfen, wenn sie sich berühren. In einer Wolke wachsen fallende Tropfen, indem sie kleinere auf ihrem Weg einsammeln.",
+      "l3": "Das Verschmelzen von Tropfen, die zusammenstoßen. Ein Tropfen, der schneller fällt als seine Nachbarn, überstreicht ein Wolkenvolumen und sammelt einen Bruchteil der darin enthaltenen Tröpfchen ein; dieser Bruchteil, die Sammeleffizienz, ist für Sammeltropfen mit weniger als etwa 20 µm Radius vernachlässigbar und steigt oberhalb dieser Größe steil an. Das Wachstum durch Kollision und Koaleszenz beschleunigt sich, je größer der Tropfen wird, und es ist der einzige Weg, auf dem in Wolken, die wärmer als 0 °C sind, Regen entsteht."
+    },
+    "bergeron-process": {
+      "term": "Bergeron-Findeisen-Prozess",
+      "l2": "Das Wachstum von Eiskristallen in einer Wolke auf Kosten der Wassertröpfchen um sie herum. Die Kristalle werden zu Schneeflocken, und wenn sie auf dem Weg nach unten schmelzen, kommen sie als Regen am Boden an.",
+      "l3": "Das Wachstum von Eiskristallen durch Deposition von Wasserdampf in einer Mischwolke, während die unterkühlten Tröpfchen um sie herum verdunsten (Wegener 1911, Bergeron 1935, Findeisen 1938). Der Prozess funktioniert, weil der Sättigungsdampfdruck über Eis niedriger ist als über flüssigem Wasser: um 9 % bei −10 °C und um 18 % bei −20 °C, mit der größten absoluten Differenz bei etwa −12 °C. So beginnt der meiste Regen über den Kontinenten außerhalb der Tropen."
+    },
+    "supercooled-water": {
+      "term": "Unterkühltes Wasser",
+      "l2": "Flüssiges Wasser, das kälter als 0 °C ist und trotzdem noch nicht gefroren ist. Wolkentröpfchen bleiben oft weit unter dem Gefrierpunkt flüssig, und sie gefrieren in dem Augenblick, in dem sie Eis oder die Tragfläche eines Flugzeugs berühren.",
+      "l3": "Flüssiges Wasser unterhalb seines Schmelzpunkts. Das Gefrieren muss von einem Eisembryo ausgehen, und ein kleines, reines Tröpfchen enthält selten einen; deshalb bleiben Wolkentröpfchen bei −15 oder −20 °C gewöhnlich flüssig und gefrieren von selbst erst bei etwa −38 °C (homogenes Gefrieren). Bei höheren Temperaturen braucht das Gefrieren ein eisnukleierendes Partikel, und solche Partikel sind selten: etwa eines pro Liter Luft bei −20 °C."
+    },
+    "terminal-velocity": {
+      "term": "Endgeschwindigkeit",
+      "l2": "Die gleichbleibende Geschwindigkeit, die ein fallender Körper erreicht, wenn der Luftwiderstand sein Gewicht ausgleicht. Ein Wolkentröpfchen sinkt mit etwa 1 cm pro Sekunde, ein großer Regentropfen fällt mit etwa 9 m pro Sekunde.",
+      "l3": "Die konstante Geschwindigkeit, bei der der Strömungswiderstand eines fallenden Körpers gleich seinem Gewicht abzüglich seines Auftriebs ist. Für Tröpfchen bis etwa 60 µm Durchmesser liefert das Gesetz von Stokes v = 2 r² g ρ / (9 η), etwa 1,2 cm/s bei einem Radius von 10 µm. Für Regentropfen gibt die Näherungsformel v = 9,65 − 10,3 × exp(−0,6 D), in m/s mit D in mm, die Messwerte wieder; diese nähern sich bei 5 mm einem Grenzwert nahe 9 m/s, weil große Tropfen sich abplatten."
+    },
+    "latent-heat": {
+      "term": "Latente Wärme",
+      "l2": "Die Wärme, die Wasser aufnimmt, wenn es verdunstet oder schmilzt, und wieder abgibt, wenn es kondensiert oder gefriert, ohne dass sich dabei seine Temperatur ändert. Deshalb kühlt Schweiß die Haut.",
+      "l3": "Die Wärme, die bei einem Phasenübergang bei konstanter Temperatur aufgenommen oder abgegeben wird. Für Wasser: 2,50 MJ/kg für das Verdampfen bei 0 °C (2,26 MJ/kg bei 100 °C), 0,334 MJ/kg für das Schmelzen und ihre Summe, 2,83 MJ/kg, für die Sublimation. Verdunstung an der Oberfläche und anschließende Kondensation in Wolken tragen im globalen Mittel etwa 80 W/m² von der Erdoberfläche in die Atmosphäre."
+    },
+    "rain-shadow": {
+      "term": "Regenschatten",
+      "l2": "Das trockene Gebiet auf der Seite eines Gebirges, die dem Wind abgewandt ist. Die Luft hat ihren Regen schon verloren, als sie auf der anderen Seite aufgestiegen ist.",
+      "l3": "Das Gebiet verminderten Niederschlags im Lee eines Gebirges. Luft, die am Luvhang zum Aufsteigen gezwungen wird, kühlt ab, ihr Wasserdampf kondensiert und regnet aus; beim Absinken auf der Leeseite erwärmt sie sich mit dem trockenadiabatischen Temperaturgradienten von 9,8 °C pro km, und ihre relative Luftfeuchtigkeit sinkt. Beispiele sind die Steppe Patagoniens östlich der Anden und das Große Becken östlich der Sierra Nevada."
+    },
+    "groundwater": {
+      "term": "Grundwasser",
+      "l2": "Wasser, das im Boden versickert ist und die Hohlräume in Erde und Gestein füllt. Es speist Quellen und Brunnen und kann Tausende von Jahren unter der Erde bleiben.",
+      "l3": "Wasser in der gesättigten Zone unterhalb des Grundwasserspiegels, wo es die Poren und Klüfte des Gesteins füllt. Mit etwa 23 Millionen km³, davon etwa 10,5 Millionen km³ Süßwasser, ist es der mit Abstand größte Speicher flüssigen Süßwassers. Es bewegt sich mit Geschwindigkeiten zwischen Metern pro Tag und Metern pro Jahr, und das meiste Grundwasser in mehr als 250 m Tiefe ist älter als 12.000 Jahre."
+    },
+    "runoff": {
+      "term": "Abfluss",
+      "l2": "Der Teil des Regens und des geschmolzenen Schnees, der über den Boden oder durch ihn hindurch in Bäche und Flüsse fließt und am Ende ins Meer.",
+      "l3": "Der Teil des Niederschlags über Land, der nicht durch Evapotranspiration an die Luft zurückgegeben wird und über Flüsse und Grundwasser das Meer erreicht: je nach Schätzung zwischen 36.000 und 46.000 km³ pro Jahr, etwa ein Drittel des Niederschlags über Land. Allein der Amazonas führt etwa ein Sechstel davon."
+    },
+    "updraft": {
+      "term": "Aufwind",
+      "l2": "Eine Strömung aufsteigender Luft. Schwache Aufwinde halten Wolkentröpfchen in der Schwebe; in einer Gewitterwolke sind sie so stark, dass sie Hagelkörner tragen.",
+      "l3": "Eine aufwärts gerichtete Luftströmung. Die Vertikalgeschwindigkeiten betragen Zentimeter pro Sekunde in Schichtwolken, 1 bis 5 m/s in Schönwetter-Cumuli und 10 bis 50 m/s in den Kernen schwerer Gewitter. Ein Teilchen bleibt dort in der Schwebe, wo der Aufwind seine Endgeschwindigkeit übersteigt: Ein Hagelkorn von 5 cm Durchmesser braucht etwa 30 m/s."
+    },
+    "radar-reflectivity": {
+      "term": "Radarreflektivität",
+      "l2": "Ein Maß dafür, wie stark Regentropfen, Schnee oder Hagel ein Radarsignal zurückwerfen. Die Farben einer Wetterradarkarte zeigen sie an: Je stärker das Echo, desto heftiger der Regen.",
+      "l3": "Der Radarreflektivitätsfaktor Z ist die Summe der sechsten Potenzen der Durchmesser der Tropfen in einem Einheitsvolumen, Z = Σ D⁶ in mm⁶/m³; das gilt, solange die Tropfen viel kleiner sind als die Wellenlänge (Rayleigh-Streuung). Angegeben wird er in Dezibel, dBZ = 10 log₁₀ Z. Die Marshall-Palmer-Beziehung Z = 200 R^1,6 rechnet ihn in eine Regenrate R in mm/h um: 23 dBZ für 1 mm/h, 39 dBZ für 10 mm/h und 55 dBZ für 100 mm/h."
+    },
+    "residence-time": {
+      "term": "Verweilzeit",
+      "l2": "Die durchschnittliche Zeit, die Wasser in einem Teil des Wasserkreislaufs bleibt, bevor es weiterzieht: etwa neun Tage in der Luft, einige Wochen in einem Fluss und Tausende von Jahren im Ozean.",
+      "l3": "Die mittlere Zeit, die ein Molekül in einem Reservoir im stationären Zustand verbringt: der Vorrat geteilt durch den Durchfluss, τ = M / F. Für Wasser in der Atmosphäre ergeben 12.900 km³ geteilt durch 505.000 km³ pro Jahr etwa 9 Tage; für die Ozeane ergeben 1,34 × 10⁹ km³ geteilt durch 434.000 km³ pro Jahr etwa 3.100 Jahre. Sie ist der Mittelwert einer breiten, schiefen Verteilung, nicht die Lebensdauer jedes einzelnen Moleküls."
     }
   }
 }

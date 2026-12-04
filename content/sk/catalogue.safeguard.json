@@ -1,13 +1,13 @@
 {
   "file": "catalogue.json",
   "language": "sk",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "method": "back-translation by an independent LLM instance that did not see the English source, compared for meaning",
-  "entries": 152,
+  "entries": 153,
   "findings": [
     {
       "key": "topics.bouncing-ball.title",
-      "problem": "\"Prečo sa lopta odrazí?\" is not a natural child's question: the perfective \"odrazí sa\" (bounces off / is reflected) needs a complement (off what?) and reads incomplete as a page heading. The natural Slovak question for \"Why does a ball bounce?\" is \"Prečo lopta skáče?\".",
+      "problem": "[2026-12-03] \"Prečo sa lopta odrazí?\" is not a natural child's question: the perfective \"odrazí sa\" (bounces off / is reflected) needs a complement (off what?) and reads incomplete as a page heading. The natural Slovak question for \"Why does a ball bounce?\" is \"Prečo lopta skáče?\".",
       "fix": "Prečo lopta skáče?"
     }
   ],
@@ -75,6 +75,7 @@
     "topics.round-earth.title": "13adb0eecfcc14",
     "topics.tides.title": "1e1e8527da41e2",
     "topics.rain.title": "072ca07afc29ca",
+    "topics.rain.short": "02887c9e0a395a",
     "topics.salty-sea.title": "1acfaf43239af2",
     "topics.deep-sea.title": "14e2fdf85ce559",
     "topics.blue-sky.title": "00c5e35419986e",

@@ -134,7 +134,8 @@
       "title": "Warum steigt und fällt das Meer?"
     },
     "rain": {
-      "title": "Woher kommt der Regen?"
+      "title": "Woher kommt der Regen?",
+      "short": "Die Sonne hebt Wasser aus den Meeren als unsichtbaren Dampf in die Luft. Hoch oben in der Kälte sammelt es sich zu Wolken, und wenn die Tropfen schwer werden, fallen sie als Regen. Flüsse tragen das Wasser zurück ins Meer, und die Reise beginnt von vorn."
     },
     "salty-sea": {
       "title": "Warum ist das Meer salzig?"
