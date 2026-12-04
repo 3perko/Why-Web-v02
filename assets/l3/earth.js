@@ -1,7 +1,8 @@
 // Level 3 Earth and Moon: photographic globes lit by a Sun direction of their own.
 // Units: radius 1 (scale the returned group), centre at the origin. The axis is +Y of `.tilt`; `.angle` turns the
 // surface about it, positive = eastwards (anticlockwise seen from the north). Longitude 0 is at +X of `.spin` (latLon()).
-// Media: NASA Blue Marble (day), Black Marble (night), Blue Marble clouds, LRO Moon; see topics/day-and-night/media/credits.json.
+// Media: NASA Blue Marble (day), Black Marble (night), Blue Marble clouds, LRO Moon; see media/credits.json of the topic
+// that shows them (the files are read from the topic's own media directory through L.media).
 import * as THREE from 'three';
 import { ball, group, anchor } from '../shared/shapes.js';
 import { latLon, RAD } from '../shared/util.js';
@@ -122,14 +123,17 @@ function texture(img, colour) {
  * Loads the maps of the Earth and the Moon. Resolves when the 2k set is ready (enough for a complete first frame);
  * on large screens with full effects the 4k day and night maps then replace the 2k ones (`.sharp` resolves when done).
  * Every earth() made from the result shares the same textures.
+ * opts: moon = false leaves the Moon map out (media.moon is then null), sharpNight = false keeps the 2k night map;
+ * a topic that shows only the Earth by day need not carry those files in its media directory.
  */
-export async function earthMedia(L) {
-  const [day, night, clouds, moon] = await Promise.all(['earth-day-2k.jpg', 'earth-night-2k.jpg', 'earth-clouds-2k.jpg', 'moon-1k.jpg'].map((f) => decoded(L.media(f))));
-  const media = { day: { value: texture(day, true) }, night: { value: texture(night, false) }, clouds: { value: texture(clouds, false) }, moon: { value: texture(moon, true) }, sharp: Promise.resolve(false) };
+export async function earthMedia(L, { moon = true, sharpNight = true } = {}) {
+  const [day, night, clouds, luna] = await Promise.all(['earth-day-2k.jpg', 'earth-night-2k.jpg', 'earth-clouds-2k.jpg', moon ? 'moon-1k.jpg' : null].map((f) => (f ? decoded(L.media(f)) : null)));
+  const media = { day: { value: texture(day, true) }, night: { value: texture(night, false) }, clouds: { value: texture(clouds, false) }, moon: luna ? { value: texture(luna, true) } : null, sharp: Promise.resolve(false) };
   const st = L.stage, big = !st.lowFx && Math.min(st.w, st.h) >= 560 && st.w >= 700 && L.renderer.capabilities.maxTextureSize >= 4096;
   if (big) {
-    media.sharp = Promise.all(['earth-day-4k.jpg', 'earth-night-4k.jpg'].map((f) => decoded(L.media(f)))).then((imgs) => {
-      [media.day, media.night].forEach((slot, i) => {
+    const slots = sharpNight ? [media.day, media.night] : [media.day];
+    media.sharp = Promise.all(['earth-day-4k.jpg', 'earth-night-4k.jpg'].slice(0, slots.length).map((f) => decoded(L.media(f)))).then((imgs) => {
+      slots.forEach((slot, i) => {
         const old = slot.value, t = texture(imgs[i], i === 0);
         L.renderer.initTexture(t); slot.value = t; old.dispose();
       });

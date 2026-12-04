@@ -25,6 +25,13 @@ const PRESETS = {
     sun: '#ffe9cf', sunI: 2.6, sky: '#3a4666', gnd: '#1a1410', hemiI: .16, rim: '#9fb8ff', rimI: 0, fog: '#0b0c12', fogD: .022, envI: .45, expo: 1 },
   dusk: { top: '#213c88', hor: '#f08a44', bot: '#2a1f28', glow: '#ff8c3a', glowAmt: 1.6, glowPow: 7, band: .85,
     sun: '#ff8a4a', sunI: 1.1, sky: '#5a6cae', gnd: '#3a2c30', hemiI: .5, rim: '#ffb080', rimI: 0, fog: '#a8705a', fogD: .011, envI: .12, expo: 1 },
+  // open-air weather, for landscapes measured in kilometres and seen from afar. day: a clear afternoon, the sky deep
+  // blue overhead and pale with haze along the horizon; the fog is that haze (aerial perspective).
+  day: { top: '#0b2f78', hor: '#9fb9d4', bot: '#9fb9d4', glow: '#fff2d8', glowAmt: .35, glowPow: 26, band: 0,
+    sun: '#fff0dc', sunI: 3.3, sky: '#8fb2ea', gnd: '#5c5a48', hemiI: .75, rim: '#ffffff', rimI: 0, fog: '#9fb9d4', fogD: .016, envI: .16, expo: 1 },
+  // overcast: the grey light under a deck of rain cloud, the far land lost in rain
+  overcast: { top: '#39424f', hor: '#77838f', bot: '#77838f', glow: '#aab4be', glowAmt: .12, glowPow: 3, band: 0,
+    sun: '#dfe6ee', sunI: .7, sky: '#93a2b4', gnd: '#3f463e', hemiI: 1.1, rim: '#ffffff', rimI: 0, fog: '#77838f', fogD: .03, envI: .14, expo: 1 },
 };
 
 const mats = new Map();
