@@ -39,7 +39,7 @@
     "round-earth": { "title": "Why don't we fall off the round Earth?" },
 
     "tides": { "title": "Why does the sea rise and fall?" },
-    "rain": { "title": "Where does rain come from?" },
+    "rain": { "title": "Where does rain come from?", "short": "The Sun lifts water from the seas into the air as invisible vapour. High up in the cold it gathers into clouds, and when the drops grow heavy they fall as rain. Rivers carry the water back to the sea, and the journey starts again." },
     "salty-sea": { "title": "Why is the sea salty?" },
     "deep-sea": { "title": "What lives at the bottom of the ocean?" },
 

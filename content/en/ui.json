@@ -113,7 +113,7 @@
     "chooseLevel": "Who is reading?",
     "levelNote": "You can change the level at any time, on every page.",
     "categories": "All categories",
-    "growing": "The encyclopedia is growing. One topic is complete; the others are on their way.",
+    "growing": "The encyclopedia is growing. {n, plural, one {One topic is complete} =2 {Two topics are complete} other {# topics are complete}}; the others are on their way.",
     "topicCount": "{n, plural, one {# question} other {# questions}}",
     "open": "Open: {title}",
     "search": {

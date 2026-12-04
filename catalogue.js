@@ -11,7 +11,7 @@ export const categories = [
     { id: 'crystals', emoji: '💎' }, { id: 'round-earth', emoji: '🙃' },
   ] },
   { id: 'water', emoji: '💧', accent: '#2f8fd3', topics: [
-    { id: 'tides', emoji: '🌊' }, { id: 'rain', emoji: '🌧️' },
+    { id: 'tides', emoji: '🌊' }, { id: 'rain', emoji: '🌧️', complete: true, accent: '#4fb6f0' },
     { id: 'salty-sea', emoji: '🧂' }, { id: 'deep-sea', emoji: '🐙' },
   ] },
   { id: 'weather-and-climate', emoji: '🌦️', accent: '#dc9a1e', topics: [

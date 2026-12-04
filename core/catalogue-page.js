@@ -329,7 +329,7 @@ function buildPage() {
   dom.list = el('ol.result-list');
   dom.results = el('div.results', { id: 'results', hidden: true }, el('h2.sr-only', { text: ui('catalogue.search.label') }), dom.line, dom.hint, dom.list);
   dom.cats = el('div.cats',
-    el('div.browse-head.reveal', el('h2.section-title', { id: 'browse-title', text: ui('catalogue.categories') }), el('p.section-lead', { text: ui('catalogue.growing') })),
+    el('div.browse-head.reveal', el('h2.section-title', { id: 'browse-title', text: ui('catalogue.categories') }), el('p.section-lead', { text: ui('catalogue.growing', { n: [...topics.values()].filter((t) => t.complete).length }) })),
     el('div.cat-grid', categories.map(categoryCard)));
   dom.browse = el('section.browse', { id: 'browse', 'aria-labelledby': 'browse-title' }, dom.results, dom.cats);
 
